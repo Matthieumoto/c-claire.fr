@@ -268,6 +268,42 @@ final class Pages
         View::page('pages/' . $which, ['seo' => $seo, 'page' => $which, 'legal' => Content::site()['legal']]);
     }
 
+    public static function blog(): never
+    {
+        $articles = Blog::published();
+        $seo = Seo::meta(
+            'Blog immobilier dans l\'Aube — Claire KREMER',
+            'Acheter, vendre, habiter dans l\'Aube : Claire KREMER, agent immobilier à Romilly-sur-Seine, répond aux questions que vous vous posez.',
+            '/blog',
+            ['noindex' => $articles === []]
+        );
+        $seo['jsonld'] = [Seo::breadcrumbs([['Accueil', '/'], ['Blog', '/blog']])];
+        View::page('pages/blog', ['seo' => $seo, 'page' => 'blog', 'articles' => $articles]);
+    }
+
+    public static function article(string $slug): never
+    {
+        $a = Blog::find($slug);
+        if (!$a) {
+            self::notFound();
+        }
+        $path = '/blog/' . $a['slug'];
+        $seo = Seo::meta($a['titre'], $a['description'], $path, ['type' => 'article']);
+        $seo['jsonld'] = [
+            [
+                '@context' => 'https://schema.org',
+                '@type' => 'BlogPosting',
+                'headline' => $a['titre'],
+                'description' => $seo['description'],
+                'datePublished' => $a['date'],
+                'mainEntityOfPage' => absolute_url($path),
+                'author' => ['@type' => 'Person', 'name' => 'Claire KREMER', 'url' => absolute_url('/claire')],
+            ],
+            Seo::breadcrumbs([['Accueil', '/'], ['Blog', '/blog'], [$a['titre'], $path]]),
+        ];
+        View::page('pages/article', ['seo' => $seo, 'page' => 'article', 'a' => $a]);
+    }
+
     public static function sitemap(): never
     {
         $urls = [['/', 'weekly', '1.0'], ['/biens', 'daily', '0.9'], ['/estimation', 'monthly', '0.9'], ['/claire', 'monthly', '0.7'],
@@ -275,6 +311,13 @@ final class Pages
         foreach (self::sector() as $c) {
             if (!empty($c['publie'])) {
                 $urls[] = ['/immobilier/' . $c['slug'], 'monthly', '0.7'];
+            }
+        }
+        $articles = Blog::published();
+        if ($articles !== []) {
+            $urls[] = ['/blog', 'weekly', '0.6'];
+            foreach ($articles as $a) {
+                $urls[] = ['/blog/' . $a['slug'], 'monthly', '0.6'];
             }
         }
         $xml = '<?xml version="1.0" encoding="UTF-8"?>' . "\n" . '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">' . "\n";

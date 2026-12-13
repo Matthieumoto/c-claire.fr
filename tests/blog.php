@@ -1,0 +1,58 @@
+<?php
+// php tests/blog.php
+declare(strict_types=1);
+require dirname(__DIR__) . '/app/bootstrap.php';
+
+use App\Blog;
+
+$fail = 0;
+$check = function (string $name, bool $ok) use (&$fail) {
+    echo ($ok ? 'ok    ' : 'ÉCHEC ') . $name . "\n";
+    $fail += $ok ? 0 : 1;
+};
+
+$valid = [
+    'titre' => 'Titre', 'description' => 'Description', 'date' => '2026-01-10', 'publie' => true,
+    'questions' => [['question' => 'Combien ça coûte ?', 'reponse' => ['Cela dépend.']]],
+];
+$dir = sys_get_temp_dir() . '/blog-' . bin2hex(random_bytes(4));
+mkdir($dir);
+$put = fn (string $f, array $a) => file_put_contents("$dir/$f.json", json_encode($a));
+$put('valide', $valid);
+$put('plus-recent', ['date' => '2026-02-01'] + $valid);
+$put('brouillon', ['publie' => false] + $valid);
+$put('futur', ['date' => '2027-01-01'] + $valid);
+$put('sans-question', ['questions' => []] + $valid);
+$put('sans-reponse', ['questions' => [['question' => 'Pourquoi ?', 'reponse' => ['  ']]]] + $valid);
+$put('pas-une-question', ['questions' => [['question' => 'Les prix', 'reponse' => ['Texte.']]]] + $valid);
+$put('date-fausse', ['date' => '2026-02-31'] + $valid);
+$put('_modele', $valid);
+file_put_contents("$dir/casse.json", '{');
+
+$slugs = array_column(Blog::published($dir, '2026-03-01'), 'slug');
+$check('garde les articles valides, du plus récent au plus ancien', $slugs === ['plus-recent', 'valide']);
+$check('publié le jour même', Blog::find('valide', $dir, '2026-01-10') !== null);
+$check('brouillon introuvable', Blog::find('brouillon', $dir, '2026-03-01') === null);
+$check('slug piégé refusé', Blog::find('../site', $dir, '2026-03-01') === null);
+$check('dossier absent', Blog::published($dir . '/absent', '2026-03-01') === []);
+$check('sans question : erreur expliquée', str_contains(implode(' ', Blog::errors(['questions' => []] + $valid)), 'question'));
+$check('article valide : aucune erreur', Blog::errors($valid) === []);
+$check('types faux : erreurs sans plantage', Blog::errors(['titre' => [], 'questions' => 'x']) !== []);
+
+$html = Blog::html(['<script>alert(1)</script>', 'Voir [GymLeague](https://gymleague.fr/) et [estimer](/estimation).', "- un\n- deux", '[x](javascript:alert(1))', '[y](//evil.test)']);
+$check('HTML échappé', !str_contains($html, '<script>'));
+$check('lien externe', str_contains($html, '<a href="https://gymleague.fr/" rel="noopener">GymLeague</a>'));
+$check('lien interne', str_contains($html, '<a href="/estimation">estimer</a>'));
+$check('liste', str_contains($html, '<ul><li>un</li><li>deux</li></ul>'));
+$check('liens dangereux non créés', !str_contains($html, 'href="javascript') && !str_contains($html, 'href="//'));
+
+$check('date avec caractère nul : erreur sans plantage', Blog::errors(['date' => "2026-01-10\0"] + $valid) !== []);
+foreach (["\u{00A0}", "\u{200B}"] as $vide) {
+    $check('réponse invisible refusée', Blog::errors(['questions' => [['question' => 'Pourquoi ?', 'reponse' => [$vide]]]] + $valid) !== []);
+}
+$check('question réduite à « ? » refusée', Blog::errors(['questions' => [['question' => '?', 'reponse' => ['Texte.']]]] + $valid) !== []);
+$check('lien avec antislash non créé', !str_contains(Blog::html(['[x](/\\evil.test)']), '<a '));
+
+array_map('unlink', glob("$dir/*"));
+rmdir($dir);
+exit($fail ? 1 : 0);

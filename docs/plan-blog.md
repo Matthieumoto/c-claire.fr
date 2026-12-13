@@ -45,8 +45,12 @@ Vérifier aussi `storage/content/` : il peut remplacer ce contenu.
 - Accord de Claire nécessaire.
 - Effet SEO modeste : c-claire.fr a une notoriété Ahrefs de 0/100.
 
-## À développer
-1. Mettre le projet sous git (aucun dépôt aujourd'hui).
-2. Pages `/blog` et `/blog/<article>`, sitemap, données structurées.
-3. Google Search Console.
-4. Tâche planifiée « brouillon ».
+## Écrire un article
+1. Copier `content/blog/_modele.json` vers `content/blog/<adresse-de-l-article>.json`.
+2. Au moins une question (finit par « ? ») avec sa réponse, sinon l'article reste invisible.
+3. Contrôler : `php bin/blog-check.php`.
+4. Après accord de Claire : `"publie": true`. Une date future attend ce jour-là.
+
+## Développement
+- Fait (branche `feat/blog`) : git, pages `/blog`, sitemap, données structurées. Tests : `php tests/blog.php`.
+- Reste : mise en ligne, Google Search Console, tâche planifiée « brouillon ».

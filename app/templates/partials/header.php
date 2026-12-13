@@ -6,7 +6,11 @@ $nav = [
     'secteur' => ['/secteur', 'Secteur'],
     'contact' => ['/contact', 'Contact'],
 ];
-$current = $page === 'bien' ? 'biens' : ($page === 'commune' ? 'secteur' : $page);
+// Le lien n'apparaît qu'à partir du premier article publié.
+if (App\Blog::published() !== []) {
+    $nav = array_slice($nav, 0, 4) + ['blog' => ['/blog', 'Blog']] + $nav;
+}
+$current = ['bien' => 'biens', 'commune' => 'secteur', 'article' => 'blog'][$page] ?? $page;
 $tel = $site['contact']['telephone'];
 ?>
 <header class="site-header" data-header>

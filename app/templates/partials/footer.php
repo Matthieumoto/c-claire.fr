@@ -16,6 +16,7 @@ $legal = $site['legal'];
         <li><a href="/claire">Claire</a></li>
         <li><a href="/secteur">Secteur</a></li>
         <li><a href="/immobilier/romilly-sur-seine">Immobilier à Romilly-sur-Seine</a></li>
+        <?php if (App\Blog::published() !== []): ?><li><a href="/blog">Blog</a></li><?php endif; ?>
         <li><a href="/contact">Contact</a></li>
       </ul>
     </nav>

@@ -1,0 +1,17 @@
+{
+  "titre": "Titre de l'article (60 caractères au plus)",
+  "description": "Résumé affiché dans Google, entre 120 et 155 caractères.",
+  "date": "2026-12-15",
+  "publie": false,
+  "intro": ["Une ou deux phrases d'introduction."],
+  "questions": [
+    {
+      "question": "La question tirée d'AlsoAsked ?",
+      "reponse": [
+        "La première phrase répond directement.",
+        "- un point\n- un autre point",
+        "Un lien s'écrit ainsi : [faire estimer](/estimation)."
+      ]
+    }
+  ]
+}
