@@ -4,7 +4,7 @@ Une question n'est traitée que par un seul article (évite que deux pages se co
 
 | N° | Date | Adresse (slug) | Mot-clé principal | Questions réservées à cet article | Statut |
 |---|---|---|---|---|---|
-| 1 | 2026-12-15 | frais-de-notaire-aube | frais de notaire dans l'Aube | taux actuel, calcul dans l'ancien, qui paie, comment les faire baisser | brouillon (2026-12-13) |
+| 1 | 2026-12-13 | frais-de-notaire-aube | frais de notaire dans l'Aube | taux actuel, calcul dans l'ancien, qui paie, comment les faire baisser | publié (2026-12-13) |
 | 2 | 2026-12-18 | compromis-de-vente-delais | compromis de vente | déroulement, rétractation, clauses suspensives, délai jusqu'à l'acte | brouillon (2026-12-13) |
 | 3 | 2026-12-22 | diagnostics-vente-maison | diagnostics pour vendre | liste obligatoire, durée de validité, qui paie, DPE | brouillon (2026-12-13) |
 | 4 | 2026-12-25 | estimer-sa-maison | estimer sa maison | gratuit ou payant, ce qui fait le prix, calculer soi-même (DVF Romilly) | brouillon (2026-12-13) |
