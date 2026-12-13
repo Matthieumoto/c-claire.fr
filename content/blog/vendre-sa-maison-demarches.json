@@ -1,0 +1,68 @@
+{
+  "titre": "Vendre sa maison : les démarches et les impôts",
+  "description": "Vendre sa maison dans l'Aube : les étapes, la vente sans agence, la plus-value et la taxe foncière, avec les règles vérifiées en décembre 2026.",
+  "date": "2027-01-08",
+  "publie": false,
+  "intro": [
+    "Pour vendre, il faut fixer un prix, préparer les diagnostics, trouver un acheteur puis signer chez le notaire.",
+    "La vente de votre résidence principale est exonérée d'impôt sur la plus-value."
+  ],
+  "sources": [
+    { "titre": "Impôt sur le revenu : plus-value immobilière (Service-Public)", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10864" },
+    { "titre": "Je vends mon bien immobilier, vais-je payer de la plus-value ? (impots.gouv.fr)", "url": "https://www.impots.gouv.fr/particulier/questions/je-vends-mon-bien-immobilier-vais-je-payer-de-la-plus-value-immobiliere" },
+    { "titre": "Achat ou vente en cours d'année et taxe foncière (impots.gouv.fr)", "url": "https://www.impots.gouv.fr/particulier/questions/jai-achete-vendu-un-bien-immobilier-cette-annee-dois-je-payer-une-partie-de-la" },
+    { "titre": "Diagnostics à fournir en cas de vente (Service-Public)", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10798" },
+    { "titre": "Audit énergétique en cas de vente (Service-Public)", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F37110" },
+    { "titre": "Diagnostic de performance énergétique (ministère de la Transition écologique)", "url": "https://www.ecologie.gouv.fr/politiques-publiques/diagnostic-performance-energetique-dpe" },
+    { "titre": "Promesse de vente d'un logement existant (Service-Public)", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2965" },
+    { "titre": "Acte de vente d'un logement existant (Service-Public)", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2962" },
+    { "titre": "Vendre sa maison sans agence : conseils de notaires", "url": "https://lg-notaire.notaires.fr/vendre-maison-sans-agence-conseils-notaires/" }
+  ],
+  "questions": [
+    {
+      "question": "Quelles sont les démarches pour vendre sa maison ?",
+      "reponse": [
+        "La vente se prépare avant l'annonce et se termine par l'acte chez le notaire.",
+        "- Faites [estimer votre bien](/estimation).\n- Réunissez le titre de propriété, les plans et les autorisations de travaux.\n- Faites réaliser les diagnostics.\n- Publiez l'annonce avec la classe énergétique.\n- Organisez les visites et étudiez les offres.\n- Signez le compromis ou la promesse de vente.\n- Signez l'acte définitif devant le notaire.",
+        "Les diagnostics dépendent de l'âge et de la situation de la maison. Un audit énergétique est aussi exigé pour une maison classée E, F ou G.",
+        "Après l'avant-contrat, l'acheteur particulier dispose de 10 jours calendaires pour se rétracter."
+      ]
+    },
+    {
+      "question": "Est-il possible de vendre sa maison seul ?",
+      "reponse": [
+        "Oui, passer par un agent immobilier n'est pas obligatoire.",
+        "Le notaire reste en revanche indispensable : l'acte de vente doit être rédigé par lui.",
+        "Seul, vous gérez le prix, l'annonce, les visites et la négociation. Vos obligations sur les diagnostics restent les mêmes. Si vous préférez être accompagné, vous pouvez [contacter Claire](/contact)."
+      ]
+    },
+    {
+      "question": "Est-ce qu'on paie des impôts sur la vente d'une maison ?",
+      "reponse": [
+        "Non pour votre résidence principale, mais oui en général pour une résidence secondaire vendue avec un gain.",
+        "En décembre 2026, ce gain est taxé à 19 % d'impôt et 17,2 % de prélèvements sociaux. Une taxe de 2 % à 6 % s'ajoute si la plus-value imposable dépasse 50 000 euros.",
+        "Exemple simplifié : résidence secondaire détenue 10 ans, plus-value de 20 000 euros après calcul du notaire.",
+        "- Impôt : abattement de 30 %, soit 14 000 euros imposés à 19 %, donc 2 660 euros.\n- Prélèvements sociaux : abattement de 8,25 %, soit 18 350 euros taxés à 17,2 %, donc 3 156,20 euros.\n- Total : 5 816,20 euros.",
+        "Le notaire calcule la plus-value et fait la déclaration. D'autres exonérations existent, par exemple pour un prix de vente de 15 000 euros au plus."
+      ]
+    },
+    {
+      "question": "Quel délai pour ne pas payer de plus-value ?",
+      "reponse": [
+        "En décembre 2026, il faut 22 ans de détention pour l'impôt sur le revenu et 30 ans pour les prélèvements sociaux.",
+        "L'abattement commence après la cinquième année de détention. La résidence principale est exonérée quelle que soit la durée.",
+        "Une première vente d'un logement autre que la résidence principale peut aussi être exonérée. Il faut réemployer le prix dans sa résidence principale sous 2 ans.",
+        "Il faut aussi ne pas avoir possédé sa résidence principale durant les 4 années avant la vente. Cette exonération ne sert qu'une fois."
+      ]
+    },
+    {
+      "question": "Qui paie la taxe foncière après la vente d'une maison ?",
+      "reponse": [
+        "Pour l'année de la vente, c'est le propriétaire au 1er janvier, donc le vendeur, qui paie toute la taxe.",
+        "L'acheteur et le vendeur peuvent prévoir un partage dans le compromis ou l'acte. Cet accord reste privé : l'administration réclame toujours la somme au vendeur.",
+        "Exemple : taxe de 1 200 euros, acheteur propriétaire à partir du 1er juillet. Sa part vaut 1 200 × 184 / 365, soit environ 605 euros.",
+        "La méthode de partage dépend de la clause signée. Lisez-la avec votre notaire."
+      ]
+    }
+  ]
+}

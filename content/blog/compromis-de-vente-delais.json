@@ -1,0 +1,61 @@
+{
+  "titre": "Compromis de vente : délais, rétractation et clauses",
+  "description": "Compromis de vente : déroulement, 10 jours de rétractation, clauses suspensives et délai jusqu'à l'acte. Les règles en décembre 2026.",
+  "date": "2026-12-18",
+  "publie": false,
+  "intro": [
+    "En décembre 2026, après un compromis, l'acheteur particulier d'un logement a 10 jours pour se rétracter. Il faut ensuite compter environ trois mois pour signer l'acte définitif."
+  ],
+  "sources": [
+    { "titre": "Service-Public : promesse de vente d'un logement existant", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2965" },
+    { "titre": "ANIL : acheter un logement ancien", "url": "https://www.anil.org/votre-besoin/acheter/types-dachat/logement-existant/" },
+    { "titre": "Service-Public : condition suspensive de prêt", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F188" },
+    { "titre": "Service-Public : droit de préemption urbain", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16" },
+    { "titre": "Notaires de Paris : le délai de rétractation", "url": "https://paris.notaires.fr/fr/actualites/ventes-le-delai-de-retractation" }
+  ],
+  "questions": [
+    {
+      "question": "Comment se passe un compromis de vente ?",
+      "reponse": [
+        "Le vendeur et l'acheteur signent un contrat qui les engage tous les deux à conclure la vente.",
+        "Un notaire, une agence ou les deux parties peuvent le rédiger. Il mentionne notamment le bien, le prix, les conditions suspensives et la date limite de l'acte.",
+        "Voici les étapes habituelles :",
+        "- réunir les documents et les diagnostics ;\n- signer le compromis, sur papier ou en ligne ;\n- verser le dépôt de garantie, s'il est prévu ;\n- laisser courir le délai de rétractation ;\n- obtenir le prêt et remplir les autres conditions ;\n- signer l'acte définitif chez le notaire.",
+        "Le dépôt de garantie n'est pas obligatoire, mais il est fréquent. Il peut atteindre environ 10 % du prix et il est déduit lors de la vente.",
+        "Si vous achetez à un particulier sans intermédiaire, ne versez rien avant la fin du délai de rétractation.",
+        "Ne confondez pas avec la promesse unilatérale. Dans ce cas, le vendeur s'engage et l'acheteur garde le choix d'acheter."
+      ]
+    },
+    {
+      "question": "Quel est le délai de rétractation après un compromis de vente ?",
+      "reponse": [
+        "L'acheteur dispose de 10 jours calendaires, en décembre 2026. Les week-ends comptent donc dans le décompte.",
+        "Le délai démarre le lendemain de la première présentation de la lettre recommandée, ou de la remise en main propre.",
+        "Si le dernier jour tombe un samedi, un dimanche ou un jour férié, le délai court jusqu'au premier jour ouvrable suivant.",
+        "Exemple : la lettre est présentée le mercredi 6 janvier 2027. Le dixième jour tombe le samedi 16. Vous avez donc jusqu'au lundi 18 janvier.",
+        "Pour vous rétracter, écrivez au vendeur par lettre recommandée avec accusé de réception. Le vendeur n'a pas ce droit, sauf si le contrat le prévoit.",
+        "Après ce délai, renoncer sans cause légitime vous fait en principe perdre la somme versée."
+      ]
+    },
+    {
+      "question": "Quelles sont les conditions suspensives d'un compromis de vente ?",
+      "reponse": [
+        "Ce sont des événements qui doivent se réaliser pour que la vente ait lieu, comme l'obtention d'un prêt.",
+        "- obtention d'un prêt immobilier ;\n- obtention d'un certificat d'urbanisme ;\n- travaux promis par le vendeur avant la vente.",
+        "Si vous empruntez, la condition de prêt est obligatoire. Vous avez au moins un mois pour obtenir le financement. En pratique, le délai va souvent de 45 à 60 jours.",
+        "En cas de refus, prévenez le vendeur et le notaire dans le délai prévu, avec les justificatifs. La vente n'a alors pas lieu et vous récupérez les sommes versées, sans pénalité.",
+        "Relisez ces clauses avant de signer. Elles fixent vos délais et les preuves à fournir."
+      ]
+    },
+    {
+      "question": "Quel délai entre le compromis et l'acte de vente ?",
+      "reponse": [
+        "Comptez environ trois mois, le temps que le notaire accomplisse les formalités.",
+        "Les parties fixent la date limite dans le compromis. Elles peuvent la repousser d'un commun accord, par un avenant.",
+        "Dans certaines zones, la commune a un droit de préemption : elle peut acheter en priorité. Elle dispose de 2 mois pour répondre, et son silence vaut renonciation.",
+        "La durée réelle dépend surtout du prêt et des délais de la commune. Si la date limite approche, parlez-en vite au notaire. L'ADIL peut aussi vous informer.",
+        "Pour le budget, lisez [les frais de notaire dans l'Aube](/blog/frais-de-notaire-aube). Une question sur votre projet ? [Contactez Claire](/contact)."
+      ]
+    }
+  ]
+}

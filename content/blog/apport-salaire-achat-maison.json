@@ -1,0 +1,58 @@
+{
+  "titre": "Apport et salaire : quel budget pour acheter ?",
+  "description": "Quel apport pour acheter une maison, peut-on emprunter sans apport et quel salaire prévoir : les repères de décembre 2026, avec des exemples.",
+  "date": "2027-01-01",
+  "publie": false,
+  "intro": [
+    "La banque peut exiger un apport, mais certaines financent tout le prix. En principe, vos mensualités de crédit ne dépassent pas 35 % des revenus."
+  ],
+  "sources": [
+    { "titre": "Je veux obtenir un crédit immobilier (service-public.gouv.fr)", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16123" },
+    { "titre": "Optimiser son apport personnel (notaires.fr)", "url": "https://www.immobilier.notaires.fr/fr/articles/conseils-et-actualites/achat-vente/optimiser-son-apport-personnel-pour-bien-acheter-en-2025" },
+    { "titre": "Guide pour obtenir un prêt immobilier (notaires.fr)", "url": "https://www.immobilier.notaires.fr/fr/articles/conseils-et-actualites/financement/guide-complet-pour-obtenir-un-pret-immobilier-en-2024-7-etapes-cles" },
+    { "titre": "Acheter un bien immobilier sans apport (Notaires de Paris)", "url": "https://paris.notaires.fr/fr/actualites/acheter-un-bien-immobilier-sans-apport" },
+    { "titre": "Crédit immobilier : la règle des 35 % (notaires.fr)", "url": "https://authenticia.notaires.fr/actualite/30392/credit-immobilier-le-reste-a-vivre-pourrait-remplacer-la-regle-des-35-pourcent" },
+    { "titre": "Diagnostic de financement immobilier (ANIL)", "url": "https://www.anil.org/outils/outils-de-calcul/diagnostic-de-financement/" },
+    { "titre": "Demandes de valeurs foncières géolocalisées (data.gouv.fr)", "url": "https://www.data.gouv.fr/datasets/demandes-de-valeurs-foncieres-geolocalisees" }
+  ],
+  "questions": [
+    {
+      "question": "Quel apport pour acheter une maison ?",
+      "reponse": [
+        "Les banques demandent le plus souvent au moins 10 % du prix. C'est le repère cité par les [notaires en 2025](https://www.immobilier.notaires.fr/fr/articles/conseils-et-actualites/achat-vente/optimiser-son-apport-personnel-pour-bien-acheter-en-2025).",
+        "L'apport peut payer les frais de notaire, de garantie et de dossier. Il vient souvent d'une épargne ou d'une donation.",
+        "Exemple : à Romilly, le prix médian d'une maison vendue en 2025 était de 100 000 €. Un apport de 10 % représente alors 10 000 €.",
+        "Ce prix vient des [ventes publiées sur data.gouv.fr](https://www.data.gouv.fr/datasets/demandes-de-valeurs-foncieres-geolocalisees). Votre futur bien peut coûter plus ou moins."
+      ]
+    },
+    {
+      "question": "Est-ce que je peux emprunter sans apport ?",
+      "reponse": [
+        "Oui, c'est possible, mais la banque n'est pas obligée d'accepter. Elle a le droit d'exiger un apport.",
+        "Selon les [notaires](https://www.immobilier.notaires.fr/fr/articles/conseils-et-actualites/financement/guide-complet-pour-obtenir-un-pret-immobilier-en-2024-7-etapes-cles), financer 110 % reste possible, mais plus difficile.",
+        "La banque étudie alors vos revenus et vos charges.",
+        "Le [prêt à taux zéro](/blog/pret-taux-zero-aube) peut aider sous conditions. Il ne remplace pas le prêt principal."
+      ]
+    },
+    {
+      "question": "Quel salaire pour emprunter 100 000 euros ?",
+      "reponse": [
+        "Il n'y a pas de salaire unique : il faut environ 2,9 fois la mensualité. Cette mensualité comprend l'assurance emprunteur.",
+        "La mensualité dépend du taux, de la durée et de l'assurance. Demandez-la à votre banque, puis faites ce calcul.",
+        "- Prenez la mensualité annoncée, assurance comprise\n- Ajoutez vos autres crédits en cours\n- Divisez le total par 0,35",
+        "Exemple : une mensualité de 600 € sans autre crédit demande environ 1 715 € par mois. Avec 150 € de crédit auto, il faut environ 2 143 €.",
+        "Ces mensualités sont des exemples, pas une offre pour 100 000 €. La règle vaut aussi pour 200 000 €."
+      ]
+    },
+    {
+      "question": "Quelles sont les nouvelles conditions pour emprunter ?",
+      "reponse": [
+        "En décembre 2026, les repères sont 35 % des revenus et 25 ans en général. Le [seuil de 35 %](https://www.service-public.gouv.fr/particuliers/vosdroits/F16123) inclut l'assurance.",
+        "Les banques peuvent déroger pour 20 % de leurs dossiers. Une partie de cette marge est réservée aux premiers acheteurs.",
+        "Une proposition de loi veut aussi tenir compte du reste à vivre. En mai 2026, son adoption restait incertaine.",
+        "Votre dossier dépend de votre banque. Le [diagnostic de financement de l'ANIL](https://www.anil.org/outils/outils-de-calcul/diagnostic-de-financement/) donne un premier repère gratuit.",
+        "Pour situer les prix, voyez [Romilly-sur-Seine](/immobilier/romilly-sur-seine) ou [posez votre question](/contact)."
+      ]
+    }
+  ]
+}

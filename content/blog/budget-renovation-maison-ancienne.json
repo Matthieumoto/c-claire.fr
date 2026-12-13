@@ -1,0 +1,57 @@
+{
+  "titre": "Rénover une maison ancienne : budget et aides",
+  "description": "Rénover une maison ancienne dans l'Aube : comment bâtir son budget, quoi faire en premier et quelles aides existent en décembre 2026.",
+  "date": "2027-01-12",
+  "publie": false,
+  "intro": [
+    "Le budget d'une rénovation se construit sur des devis, après avoir fixé les travaux prioritaires.",
+    "Les aides ont changé en 2026."
+  ],
+  "sources": [
+    { "titre": "Les travaux de rénovation énergétique (France Rénov')", "url": "https://france-renov.gouv.fr/renovation/energetique" },
+    { "titre": "MaPrimeRénov' (Service-Public)", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35083" },
+    { "titre": "MaPrimeRénov' pour une rénovation d'ampleur (France Rénov')", "url": "https://france-renov.gouv.fr/aides/maprimerenov-renovation-ampleur" },
+    { "titre": "MaPrimeRénov' : conditions (ANIL)", "url": "https://www.anil.org/aj-prime-renov/" },
+    { "titre": "L'éco-prêt à taux zéro (France Rénov')", "url": "https://france-renov.gouv.fr/aides/eco-pret-taux-zero" },
+    { "titre": "ADIL de l'Aube", "url": "https://www.anil.org/adil-10/" }
+  ],
+  "questions": [
+    {
+      "question": "Quel budget pour rénover une vieille maison ?",
+      "reponse": [
+        "Il n'y a pas de montant valable pour toutes les maisons : votre budget dépend des devis.",
+        "La surface, l'état du toit, des murs, des fenêtres et du chauffage changent fortement la facture. Faites chiffrer chaque poste avant d'acheter ou de commencer.",
+        "Exemple : une rénovation d'ampleur de 30 000 euros hors taxes, avec un gain de deux classes énergétiques.",
+        "- Ménage aux revenus modestes : prime théorique de 60 %, soit 18 000 euros.\n- Reste avant autres aides : 12 000 euros hors taxes, plus la TVA.",
+        "Le montant réel dépend de votre dossier. Le cumul des aides est aussi plafonné selon vos revenus."
+      ]
+    },
+    {
+      "question": "Comment prioriser les travaux ?",
+      "reponse": [
+        "Appuyez-vous sur un audit énergétique, qui aide à classer les travaux par priorité.",
+        "Le toit et les murs sont les zones à isoler en priorité, car ils perdent le plus de chaleur. Prévoyez la ventilation, essentielle pour la qualité de l'air. Étudiez aussi le chauffage, premier poste de consommation.",
+        "L'audit et le conseiller France Rénov' vous aident à fixer l'ordre adapté à votre maison."
+      ]
+    },
+    {
+      "question": "Quelles sont les étapes de la rénovation d'une maison ?",
+      "reponse": [
+        "Il faut se faire conseiller, diagnostiquer, chiffrer, demander les aides, puis seulement faire les travaux.",
+        "- Contactez un conseiller France Rénov' au 0 808 800 700.\n- Faites réaliser l'audit énergétique.\n- Demandez des devis à des professionnels RGE (reconnus garants de l'environnement).\n- Déposez votre demande d'aide.\n- Attendez l'accusé de réception de l'Anah avant de commencer.",
+        "Commencer trop tôt peut vous priver de la prime. Des exceptions existent en cas de danger urgent ou de sinistre."
+      ]
+    },
+    {
+      "question": "Quelles sont les aides pour la rénovation d'une maison ?",
+      "reponse": [
+        "Les principales sont MaPrimeRénov', l'éco-prêt à taux zéro et la TVA réduite à 5,5 %.",
+        "En décembre 2026, la rénovation d'ampleur vise les logements classés E, F ou G, construits depuis au moins 15 ans. Il faut gagner deux classes et inclure au moins deux travaux d'isolation. Un accompagnateur Rénov' est obligatoire.",
+        "La prime couvre de 10 % à 80 % de la dépense hors taxes selon les revenus. La dépense retenue atteint 30 000 ou 40 000 euros selon le gain de classes.",
+        "En maison individuelle, depuis le 1er septembre 2026, garder un chauffage au gaz exclut cette aide. Le parcours par geste ne finance plus que certains travaux, comme certaines pompes à chaleur.",
+        "L'éco-prêt à taux zéro peut atteindre 50 000 euros, sur 20 ans au plus, sans condition de revenus. La banque vérifie toutefois que vous pouvez rembourser.",
+        "Ces règles peuvent changer en 2027. Pour un avis neutre, l'ADIL de l'Aube répond au 03 25 73 42 05. Avant d'acheter à rénover, vous pouvez aussi [contacter Claire](/contact) ou voir [le secteur](/secteur)."
+      ]
+    }
+  ]
+}

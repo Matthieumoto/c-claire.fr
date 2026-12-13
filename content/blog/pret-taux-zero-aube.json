@@ -1,0 +1,68 @@
+{
+  "titre": "Prêt à taux zéro dans l'Aube : qui y a droit ?",
+  "description": "PTZ dans l'Aube en décembre 2026 : logement ancien avec travaux, zones de Romilly et Troyes, plafonds de revenus, exemple chiffré et limites.",
+  "date": "2026-12-29",
+  "publie": false,
+  "intro": [
+    "Le prêt à taux zéro (PTZ) demande des revenus sous un plafond. En général, il faut aussi ne pas être propriétaire de sa résidence principale depuis 2 ans.",
+    "En décembre 2026, l'ancien exige en plus une commune en zone B2 ou C et des travaux."
+  ],
+  "sources": [
+    { "titre": "Prêt à taux zéro (service-public.gouv.fr)", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10871" },
+    { "titre": "PTZ pour l'achat d'un logement ancien avec travaux (ANIL)", "url": "https://www.anil.org/votre-besoin/acheter/financement/prets-reglementes/ptz/" },
+    { "titre": "Acheter votre premier logement avec le prêt à taux zéro (ecologie.gouv.fr)", "url": "https://www.ecologie.gouv.fr/acheter-investir-renover/pret-taux-zero" },
+    { "titre": "Prêt à taux zéro : quelles nouveautés ? (service-public.gouv.fr)", "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17337" },
+    { "titre": "Liste des communes selon le zonage ABC (data.gouv.fr)", "url": "https://www.data.gouv.fr/datasets/liste-des-communes-selon-le-zonage-abc" },
+    { "titre": "PTZ parentalité : le budget 2027 (notaires.fr)", "url": "https://authenticia.notaires.fr/actualites/articles/ptz-parentalite-le-budget-2027-rouvre-le-pret-a-taux-zero-aux-jeunes-parents" }
+  ],
+  "questions": [
+    {
+      "question": "Qui peut bénéficier du prêt à taux zéro ?",
+      "reponse": [
+        "Il faut en principe ne pas avoir été propriétaire de sa résidence principale depuis 2 ans. Vos revenus doivent aussi rester sous un plafond.",
+        "Il existe des exceptions, par exemple en cas de handicap ou de catastrophe. La banque vérifie votre situation.",
+        "En décembre 2026, un logement neuf peut ouvrir droit au PTZ partout en France. Dans l'ancien, les règles sont plus strictes."
+      ]
+    },
+    {
+      "question": "Quelles sont les conditions pour bénéficier du PTZ dans l'ancien ?",
+      "reponse": [
+        "En décembre 2026, la maison doit être en zone B2 ou C et nécessiter des travaux. Ils représentent au moins 25 % du coût total.",
+        "En décembre 2026, Romilly-sur-Seine est [classée en zone C](https://www.data.gouv.fr/datasets/liste-des-communes-selon-le-zonage-abc). Troyes est en zone B1 : le PTZ pour l'ancien avec travaux n'y est pas ouvert.",
+        "- Travaux terminés dans les 3 ans après l'offre de prêt, sauf prolongation\n- Performance énergétique au moins en classe D, avant ou après travaux\n- Logement occupé comme résidence principale",
+        "Ne commencez pas les travaux avant l'offre de prêt, sauf contrat particulier. Vérifiez la zone de votre commune avant de signer."
+      ]
+    },
+    {
+      "question": "Quel revenu fiscal pour un prêt à taux zéro ?",
+      "reponse": [
+        "En zone C, le plafond est de 28 500 € pour une personne et 42 750 € pour deux. Ces chiffres valent en décembre 2026.",
+        "- 3 personnes : 51 300 €\n- 4 personnes : 59 850 €\n- 5 personnes : 68 400 €",
+        "La banque regarde le revenu fiscal de référence d'il y a deux ans. Pour une offre en 2026, c'est celui de 2024 ; en 2027, celui de 2025.",
+        "Elle retient le coût de l'opération divisé par 9, si ce montant est plus élevé.",
+        "Exemple à Romilly : un couple déclare 30 000 € de revenu fiscal. Il achète une maison à 100 000 €, avec 40 000 € de travaux.",
+        "Les travaux pèsent environ 29 % et le plafond de 150 000 € est respecté. Ce couple peut viser un PTZ de 56 000 €, soit 40 % de 140 000 €.",
+        "Il doit aussi emprunter au moins 56 000 € par ailleurs, sur 2 ans ou plus.",
+        "Il rembourse le PTZ après 2 ans de différé, sur 13 ans. Cet exemple compte seulement le prix et les travaux."
+      ]
+    },
+    {
+      "question": "Quels sont les inconvénients du prêt à taux zéro ?",
+      "reponse": [
+        "Le principal inconvénient : le PTZ ne finance qu'une partie de l'achat. Il faut toujours un autre prêt.",
+        "- Des travaux importants sont obligatoires dans l'ancien\n- La banque n'est pas obligée de l'accorder\n- Le logement doit rester votre résidence principale pendant 6 ans\n- La location meublée ou saisonnière est interdite",
+        "Seules les banques qui ont signé une convention avec l'État le proposent. L'[ADIL de l'Aube](https://www.anil.org/adil-10/) conseille gratuitement à Troyes."
+      ]
+    },
+    {
+      "question": "Quelles sont les nouvelles conditions d'accès au PTZ ?",
+      "reponse": [
+        "Les règles en vigueur en décembre 2026 s'appliquent depuis le 1er avril 2025. Le dispositif est [prévu jusqu'au 31 décembre 2027](https://www.service-public.gouv.fr/particuliers/actualites/A17337).",
+        "Pour 2027, le projet de budget prévoit en plus un « PTZ parentalité ».",
+        "Il viserait les foyers avec un enfant à naître ou de moins de 3 ans. Il serait accordé sous conditions de revenus, une seule fois.",
+        "Ce texte a été [présenté en octobre 2026](https://authenticia.notaires.fr/actualites/articles/ptz-parentalite-le-budget-2027-rouvre-le-pret-a-taux-zero-aux-jeunes-parents) et peut changer au Parlement.",
+        "Avant de vous lancer, faites [estimer votre bien actuel](/estimation) ou [parlez de votre projet](/contact)."
+      ]
+    }
+  ]
+}

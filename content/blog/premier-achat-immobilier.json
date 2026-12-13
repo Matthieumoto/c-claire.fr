@@ -1,0 +1,67 @@
+{
+  "titre": "Premier achat immobilier : les étapes et les aides",
+  "description": "Premier achat immobilier dans l'Aube : les étapes, qui est primo-accédant, les aides possibles et les documents à demander avant de faire une offre.",
+  "date": "2027-01-05",
+  "publie": false,
+  "intro": [
+    "Un premier achat commence par le budget, puis viennent la recherche, l'offre et la signature."
+  ],
+  "sources": [
+    { "titre": "Primo-accédant : comment réussir son premier achat immobilier (ANIL)", "url": "https://www.anil.org/parole-expert-logement-premier-achat-immobilier/" },
+    { "titre": "Prêt à taux zéro (Service-Public)", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10871" },
+    { "titre": "Promesse de vente d'un logement existant (Service-Public)", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2965" },
+    { "titre": "Prêt d'accession sociale (ANIL)", "url": "https://www.anil.org/votre-besoin/acheter/financement/prets-reglementes/pret-accession-sociale/" },
+    { "titre": "Prêt accession Action Logement : conditions (ANIL)", "url": "https://www.anil.org/votre-besoin/acheter/financement/prets-reglementes/pret-accession-action-logement/" },
+    { "titre": "Emplois d'Action Logement, ex 1 % logement (ANIL, archive)", "url": "https://www.anil.org/documentation/analyses-juridiques-jurisprudence/analyses-juridiques/archives-des-analyses-juridiques/emplois-daction-logement-ex-1-logement/emplois-daction-logement-ex-1-logement-suite/" },
+    { "titre": "Diagnostic de performance énergétique (ministère de la Transition écologique)", "url": "https://www.ecologie.gouv.fr/politiques-publiques/diagnostic-performance-energetique-dpe" },
+    { "titre": "Audit énergétique en cas de vente (Service-Public)", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F37110" },
+    { "titre": "Achat d'un logement en copropriété (ANIL)", "url": "https://www.anil.org/votre-besoin/gerer-un-bien/copropriete/devenir-proprietaire-achat-dun-logement-en-copropriete/" },
+    { "titre": "ADIL de l'Aube", "url": "https://www.anil.org/adil-10/" },
+    { "titre": "Vendre sa maison sans agence : conseils de notaires", "url": "https://lg-notaire.notaires.fr/vendre-maison-sans-agence-conseils-notaires/" },
+    { "titre": "Logement (ville de Romilly-sur-Seine)", "url": "https://www.ville-romilly-sur-seine.fr/logement" }
+  ],
+  "questions": [
+    {
+      "question": "Comment se passe un premier achat immobilier ?",
+      "reponse": [
+        "Il commence par le calcul de votre budget et se termine chez le notaire.",
+        "- Fixez votre apport et faites calculer votre capacité d'emprunt.\n- Demandez à votre banque un accord de principe.\n- Visitez, puis chiffrez les travaux avec un professionnel.\n- Faites une offre d'achat au vendeur.\n- Signez l'avant-contrat : compromis ou promesse de vente.\n- Obtenez votre prêt, puis signez l'acte chez le notaire.",
+        "Après l'avant-contrat, l'acheteur non professionnel a 10 jours calendaires pour se rétracter. La clause qui vous protège en cas de refus de prêt vous laisse au moins un mois."
+      ]
+    },
+    {
+      "question": "Qui a droit au statut de primo-accédant ?",
+      "reponse": [
+        "Pour le prêt à taux zéro, il faut ne pas avoir été propriétaire de sa résidence principale depuis 2 ans.",
+        "Des exceptions existent, par exemple avec une carte d'invalidité ou après une catastrophe ayant rendu le logement inhabitable.",
+        "Chaque aide fixe ses propres conditions. Vérifiez la règle de celle que vous visez avant de compter dessus."
+      ]
+    },
+    {
+      "question": "Quelles aides pour un premier achat ?",
+      "reponse": [
+        "Les principales sont des prêts aidés, soumis à des conditions de revenus ou de situation.",
+        "- Le prêt à taux zéro (PTZ) finance une partie de l'achat sans intérêts.\n- Le prêt d'accession sociale (PAS) peut financer un logement neuf ou ancien.\n- Le prêt accession d'Action Logement vise certains salariés.\n- Certaines collectivités proposent des aides locales.",
+        "Dans l'ancien, le PTZ vise les zones B2 et C, avec au moins 25 % de travaux dans le coût total. En décembre 2026, demandez à votre banque la zone de la commune visée.",
+        "L'ADIL de l'Aube vous renseigne gratuitement : 17 rue Jean-Louis Delaporte à Troyes, 03 25 73 42 05. Elle tient aussi une permanence à Romilly-sur-Seine, 9 rue de l'Union, sur rendez-vous."
+      ]
+    },
+    {
+      "question": "Qui a droit au 1 % patronal ?",
+      "reponse": [
+        "Le prêt accession d'Action Logement s'adresse aux salariés d'entreprises privées non agricoles d'au moins 10 salariés. Le « 1 % patronal » renvoie à l'ancien 1 % logement, devenu Action Logement.",
+        "En décembre 2026, l'ANIL indique un maximum de 30 000 euros, sur 25 ans au plus. Le taux maximal est de 1 % hors assurance, et le prêt ne dépasse pas 40 % de l'opération.",
+        "L'accord n'est pas automatique. Il dépend d'Action Logement, parfois de l'employeur, et vos revenus peuvent jouer. Interrogez le service du personnel de votre entreprise."
+      ]
+    },
+    {
+      "question": "Quels documents demander avant de faire une offre d'achat ?",
+      "reponse": [
+        "Demandez d'abord le diagnostic de performance énergétique (DPE) : il doit être disponible dès la mise en vente.",
+        "- L'audit énergétique, pour une maison classée E, F ou G.\n- Les autres diagnostics déjà réalisés.\n- Le dernier avis de taxe foncière, pour prévoir votre budget.\n- En copropriété : le règlement, les trois derniers procès-verbaux d'assemblée et les charges.",
+        "Les documents de copropriété sont dus au plus tard à l'avant-contrat. Les demander plus tôt vous évite de découvrir des travaux votés trop tard.",
+        "La liste utile dépend du bien. Pour un point sur votre projet, vous pouvez [contacter Claire](/contact) ou voir [le secteur de Romilly](/secteur)."
+      ]
+    }
+  ]
+}

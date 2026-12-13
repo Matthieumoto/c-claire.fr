@@ -1,0 +1,65 @@
+{
+  "titre": "Frais de notaire dans l'Aube : taux et calcul en 2026",
+  "description": "Frais de notaire dans l'Aube en décembre 2026 : les taux pour l'ancien, un calcul sur 150 000 €, qui paie et comment réduire la note.",
+  "date": "2026-12-15",
+  "publie": false,
+  "intro": [
+    "En décembre 2026, les taxes sur un logement ancien atteignent 6,32 % du prix dans l'Aube. Elles descendent à 5,81 % pour un primo-accédant. La rémunération du notaire et quelques frais s'ajoutent."
+  ],
+  "sources": [
+    { "titre": "impots.gouv.fr : frais à payer chez le notaire pour un achat", "url": "https://www.impots.gouv.fr/particulier/questions/jachete-un-bien-immobilier-quaurai-je-payer-comme-frais-au-notaire" },
+    { "titre": "DGFiP : taux des droits applicables au 1er juin 2026", "url": "https://www.impots.gouv.fr/sites/default/files/media/1_metier/3_partenaire/notaires/dmto/dmto_2026-06.pdf" },
+    { "titre": "Service-Public : frais de notaire", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17701" },
+    { "titre": "Service-Public : acte de vente d'un logement existant", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2962" },
+    { "titre": "Notaires de France : hausse des droits de mutation", "url": "https://www.notaires.fr/fr/actualites/vente-immobiliere-et-augmentation-des-droits-de-mutation-titre-onereux" },
+    { "titre": "Notaires de France : déduire les meubles", "url": "https://www.immobilier.notaires.fr/node/560" },
+    { "titre": "BOFiP : éléments imposables autres que le prix", "url": "https://bofip.impots.gouv.fr/bofip/6653-PGP.html/identifiant=BOI-ENR-DMTOI-10-10-20-20-20120912" }
+  ],
+  "questions": [
+    {
+      "question": "Quel est le taux actuel des frais de notaire ?",
+      "reponse": [
+        "Dans l'Aube, comptez 6,32 % de taxes sur un logement ancien, en décembre 2026. La rémunération du notaire et les frais de dossier viennent en plus.",
+        "Ce taux vient du dernier barème publié par les impôts, daté du 1er juin 2026.",
+        "Ces taxes s'appellent les droits de mutation. Elles se décomposent ainsi :",
+        "- part du département : 5 % du prix ;\n- part de la commune : 1,20 % du prix ;\n- frais de l'État : 2,37 % de la part du département.",
+        "Pour un primo-accédant, la part du département reste à 4,50 %. Le total tombe alors à 5,81 %.",
+        "Est primo-accédant celui qui n'a pas été propriétaire de sa résidence principale depuis deux ans. Le bien acheté doit devenir sa résidence principale.",
+        "La hausse à 5 % est temporaire : elle concerne les actes signés jusqu'au 31 mars 2028. Le logement neuf suit d'autres règles."
+      ]
+    },
+    {
+      "question": "Comment calculer les frais de notaire pour un achat dans l'ancien ?",
+      "reponse": [
+        "Additionnez les droits de mutation, la contribution de sécurité immobilière et la rémunération du notaire.",
+        "Voici un exemple pour une maison à 150 000 € dans l'Aube, hors primo-accédant :",
+        "- droits de mutation : environ 9 478 € ;\n- contribution de sécurité immobilière, à 0,10 % : 150 € ;\n- rémunération du notaire, TVA comprise : environ 1 915 €.",
+        "Ces trois postes font environ 11 540 €. Les frais de dossier et les formalités du notaire s'ajoutent. Pour un primo-accédant, le même calcul donne environ 10 775 €.",
+        "La rémunération se calcule par tranches, avant une TVA de 20 % :",
+        "- 3,870 % jusqu'à 6 500 € ;\n- 1,596 % de 6 500 à 17 000 € ;\n- 1,064 % de 17 000 à 60 000 € ;\n- 0,799 % au-delà de 60 000 €.",
+        "Demandez au notaire une estimation écrite. Elle tient compte de votre dossier."
+      ]
+    },
+    {
+      "question": "Qui paie les frais de notaire, l'acheteur ou le vendeur ?",
+      "reponse": [
+        "En principe, c'est l'acheteur qui les paie. Le vendeur et l'acheteur peuvent toutefois s'entendre autrement.",
+        "Les frais sont les mêmes avec un seul notaire ou avec deux. Dans ce cas, les notaires se les partagent.",
+        "L'acheteur les règle le jour de la signature, avec le prix. Prévoyez cette somme dans votre financement."
+      ]
+    },
+    {
+      "question": "Comment faire baisser les frais de notaire ?",
+      "reponse": [
+        "Commencez par compter à part les meubles vendus avec le logement. Les taxes ne portent alors pas sur leur valeur.",
+        "Selon les notaires de France, le fisc tolère cette déduction jusqu'à 5 % du prix. Le vendeur dresse la liste et estime chaque meuble.",
+        "Demandez que ce montant soit séparé du prix dans le compromis. Un meuble fixé à demeure, comme une bibliothèque sur mesure, ne compte pas.",
+        "Exemple : la maison à 150 000 € comprend 5 000 € de meubles. L'économie de taxes atteint environ 316 €, hors primo-accédant.",
+        "Les honoraires d'agence sortent aussi de la base quand le mandat les met à la charge de l'acheteur.",
+        "Pour les ventes d'un certain montant, le notaire peut, sous conditions, accorder une remise sur sa rémunération. Elle doit profiter à tous ses clients de la même façon.",
+        "Les taux des taxes, eux, ne se négocient pas. Votre notaire ou l'ADIL vous diront ce qui s'applique à votre cas.",
+        "Pour situer votre budget, consultez la page sur [l'immobilier à Romilly-sur-Seine](/immobilier/romilly-sur-seine). Si vous devez vendre avant d'acheter, commencez par [une estimation](/estimation)."
+      ]
+    }
+  ]
+}

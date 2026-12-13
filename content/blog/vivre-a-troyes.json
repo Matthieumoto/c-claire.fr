@@ -1,0 +1,66 @@
+{
+  "titre": "Vivre à Troyes : le logement et les transports",
+  "description": "Vivre à Troyes : les chiffres du logement, la navette gratuite, le train, les marchés et les équipements, à partir de sources officielles.",
+  "date": "2027-01-15",
+  "publie": false,
+  "intro": [
+    "Troyes réunit une gare, des marchés et une navette gratuite en centre-ville."
+  ],
+  "sources": [
+    {
+      "titre": "Dossier complet, commune de Troyes (Insee)",
+      "url": "https://www.insee.fr/fr/statistiques/2011101?geo=COM-10387"
+    },
+    {
+      "titre": "Comparateur de territoires, commune de Troyes (Insee)",
+      "url": "https://www.insee.fr/fr/statistiques/1405599?geo=COM-10387"
+    },
+    {
+      "titre": "La Navette Cœur de Troyes (ville de Troyes)",
+      "url": "https://www.ville-troyes.fr/navette-coeur-de-troyes/"
+    },
+    {
+      "titre": "Venir à Troyes (ville de Troyes)",
+      "url": "https://www.ville-troyes.fr/decouvrir-troyes/bienvenue-a-troyes/venir-a-troyes/"
+    },
+    {
+      "titre": "Centre-ville (ville de Troyes)",
+      "url": "https://www.ville-troyes.fr/proximite-vie-des-quartiers/centre-ville/"
+    },
+    {
+      "titre": "Marchés (ville de Troyes)",
+      "url": "https://www.ville-troyes.fr/au-quotidien/commerces-artisanat/marches/"
+    },
+    {
+      "titre": "Les équipements (Troyes Champagne Métropole)",
+      "url": "https://troyes-champagne-metropole.fr/decouvrir-troyes-champagne-metropole/les-equipements-de-troyes-champagne-metropole/les-equipements/"
+    }
+  ],
+  "questions": [
+    {
+      "question": "Est-ce qu'il fait bon vivre à Troyes ?",
+      "reponse": [
+        "Pour le quotidien, Troyes a une gare, une navette gratuite en centre et un marché ouvert chaque jour.",
+        "- Gare proche du centre : Paris est à environ 1 h 30 en train.\n- Navette du centre gratuite, du lundi au samedi, environ toutes les 7 minutes.\n- Bus TCAT dans l'agglomération.\n- Marché des Halles, ouvert tous les jours.\n- Médiathèque Jacques-Chirac.",
+        "La navette circule de 7 h 15 à 20 h. Elle dessert le centre et rejoint les lignes de bus. Les autoroutes A5 et A26 permettent de rejoindre la ville en voiture.",
+        "Vérifiez les horaires avant de choisir un quartier. Faites aussi votre trajet habituel aux heures où vous le feriez."
+      ]
+    },
+    {
+      "question": "Quel type de logement trouve-t-on à Troyes ?",
+      "reponse": [
+        "Surtout des appartements, et une majorité de locataires.",
+        "- Environ 79 % des logements sont des appartements et 20 % des maisons.\n- Environ 69 % des résidences principales sont occupées par des locataires.\n- Environ 8 % des logements sont vacants.",
+        "Les maisons sont donc minoritaires dans la commune. Ces chiffres décrivent la commune, pas un quartier ni les annonces du moment."
+      ]
+    },
+    {
+      "question": "Comment comparer Troyes avec une autre ville ?",
+      "reponse": [
+        "Fixez les mêmes critères pour chaque ville.",
+        "- Choisissez trois communes compatibles avec votre travail.\n- Comparez la population et les logements avec le comparateur de l'Insee.\n- Testez les trajets, l'école et les commerces sur place.\n- Calculez le coût total : prêt, taxe foncière, transport et travaux.",
+        "Si vous hésitez entre Troyes et un autre secteur, regardez aussi [Romilly-sur-Seine](/immobilier/romilly-sur-seine). Vous pouvez [contacter Claire](/contact) pour parler de votre projet."
+      ]
+    }
+  ]
+}

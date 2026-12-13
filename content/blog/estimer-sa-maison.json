@@ -1,0 +1,50 @@
+{
+  "titre": "Estimer sa maison à Romilly : prix et méthode",
+  "description": "Estimer sa maison à Romilly-sur-Seine : partir des ventes réelles, calculer une fourchette au m² et savoir ce qui est gratuit ou payant.",
+  "date": "2026-12-25",
+  "publie": false,
+  "intro": [
+    "Pour estimer votre maison, partez des ventes réelles de biens proches. Ajustez ensuite selon ce qui distingue votre maison."
+  ],
+  "sources": [
+    { "titre": "Demandes de valeurs foncières géolocalisées (data.gouv.fr)", "url": "https://www.data.gouv.fr/datasets/demandes-de-valeurs-foncieres-geolocalisees" },
+    { "titre": "Évaluer un bien immobilier (impots.gouv.fr)", "url": "https://www.impots.gouv.fr/particulier/questions/jai-besoin-devaluer-un-bien-immobilier-dans-le-cadre-dune-demarche-fiscale" },
+    { "titre": "Des transactions sous l'influence de l'étiquette énergie (notaires.fr)", "url": "https://www.immobilier.notaires.fr/fr/articles/conseils-et-actualites/actualites/des-transactions-sous-linfluence-de-letiquette-energie" },
+    { "titre": "Combien coûte une estimation de maison par un notaire ? (office notarial)", "url": "https://audreylegrand.notaires.fr/estimation-maison-notaire/" }
+  ],
+  "questions": [
+    {
+      "question": "Comment savoir combien vaut ma maison ?",
+      "reponse": [
+        "Comparez-la aux maisons vendues près de chez vous. À Romilly-sur-Seine, le prix médian des maisons vendues en 2025 était de 1 225 € par m².",
+        "Ce chiffre porte sur 139 ventes. La moitié des maisons s'est vendue entre 874 € et 1 494 € par m².",
+        "Il vient des [ventes enregistrées par l'administration](https://www.data.gouv.fr/datasets/demandes-de-valeurs-foncieres-geolocalisees), publiées sur data.gouv.fr."
+      ]
+    },
+    {
+      "question": "Comment estimer sa maison tout seul ?",
+      "reponse": [
+        "Multipliez votre surface par un prix au m² local, puis encadrez le résultat. Voici un exemple pour une maison de 90 m² à Romilly.",
+        "- Prix médian : 90 × 1 225 = 110 250 €\n- Bas de la fourchette : 90 × 874 = 78 660 €\n- Haut de la fourchette : 90 × 1 494 = 134 460 €",
+        "Ce calcul ne regarde que la surface bâtie. Il ne voit ni le terrain ni les travaux à prévoir.",
+        "Vous pouvez aussi consulter les ventes dans votre [espace personnel des impôts](https://www.impots.gouv.fr/particulier/questions/jai-besoin-devaluer-un-bien-immobilier-dans-le-cadre-dune-demarche-fiscale). Le service « Rechercher des transactions immobilières » est gratuit."
+      ]
+    },
+    {
+      "question": "Qu'est-ce qui détermine le prix d'une maison ?",
+      "reponse": [
+        "L'emplacement, la surface, le terrain, l'état général et le marché local pèsent sur le prix. Les dépendances et les servitudes comptent aussi.",
+        "Le diagnostic de performance énergétique (DPE) compte aussi dans le prix. En 2024, les maisons classées G se sont vendues en moyenne [25 % moins cher](https://www.immobilier.notaires.fr/fr/articles/conseils-et-actualites/actualites/des-transactions-sous-linfluence-de-letiquette-energie) que les maisons classées D.",
+        "Ce chiffre des notaires est national. Il ne donne pas la décote de votre maison."
+      ]
+    },
+    {
+      "question": "Est-ce payant de faire estimer sa maison ?",
+      "reponse": [
+        "Pas forcément, mais certains professionnels la facturent. Chez un notaire, le prix de l'estimation est libre : demandez-le avant.",
+        "Claire KREMER propose une [estimation offerte et sans engagement](/estimation). Elle visite le bien et le compare aux ventes du secteur.",
+        "Aucune méthode à distance ne voit l'état réel d'une maison. Pour [Romilly-sur-Seine](/immobilier/romilly-sur-seine) ou une commune voisine, vous pouvez [demander un avis](/contact)."
+      ]
+    }
+  ]
+}
