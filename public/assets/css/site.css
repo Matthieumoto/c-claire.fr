@@ -2470,4 +2470,4 @@ img.blog-card__media--schema { object-fit: contain; padding: .5rem; border: 1px 
 /* Blog : en-têtes et sections resserrés */
 .page-hero--blog { padding-top: calc(var(--header-h) + var(--s-6)); padding-bottom: var(--s-5); }
 .page-hero--blog + .section { padding-block: 0 clamp(3rem, 2rem + 3vw, 4.5rem); }
-@media (min-width: 900px) { .blog-article .prose { max-width: 46rem; margin-inline: auto; } .page-hero--blog:has(+ .blog-article) > * { width: min(100%, 46rem); max-width: none; margin-inline: auto; } }
+@media (min-width: 900px) { .blog-article .prose { max-width: 46rem; margin-inline: auto; } .page-hero--blog:has(+ .blog-article) > * { width: min(100%, calc(46rem - 2 * var(--margin))); max-width: none; margin-inline: auto; } }
