@@ -1,0 +1,229 @@
+{
+  "identite": {
+    "nom": "Claire KREMER",
+    "prenom": "Claire",
+    "metier": "Agent immobilier",
+    "statut": "Agent immobilier indépendante",
+    "reseau": "Joya",
+    "depuis": 2002
+  },
+  "contact": {
+    "telephone": "06 15 08 84 74",
+    "email": "claire@joya.fr",
+    "rdvUrl": "https://calendar.app.google/5m2CULZ2rieBUrQs8"
+  },
+  "agence": {
+    "nom": "Joya Romilly-sur-Seine",
+    "adresse": "2 place des Martyrs pour la Libération",
+    "codePostal": "10100",
+    "ville": "Romilly-sur-Seine",
+    "telephone": "03 25 21 16 47",
+    "horaires": "Du lundi au vendredi, 9 h – 12 h et 14 h – 18 h ; le samedi, 9 h – 12 h",
+    "lat": 48.519501,
+    "lng": 3.726699,
+    "url": "https://www.joya.immo/agence/joya-romilly-sur-seine-romilly-sur-seine-10100,10"
+  },
+  "reseaux": [
+    {
+      "nom": "YouTube",
+      "url": "https://www.youtube.com/@clairejoya5788"
+    },
+    {
+      "nom": "Instagram",
+      "url": "https://www.instagram.com/claire_kremer10100/"
+    },
+    {
+      "nom": "Facebook",
+      "url": "https://www.facebook.com/ClaireKremer10100/"
+    }
+  ],
+  "liens": {
+    "joyaAnnonces": "https://www.joya.immo/vente?nego=510",
+    "joyaProfil": "https://www.joya.immo/conseiller/claire.kremer,510",
+    "honoraires": "https://files.netty.immo/file/company54028bva/393/83BE4/honoraires_3_1__1.pdf",
+    "avis": ""
+  },
+  "accueil": {
+    "surtitre": "Claire KREMER · Immobilier à Romilly-sur-Seine et alentours",
+    "titre": "À Romilly, chaque rue a son prix.",
+    "intro": "Je suis Claire KREMER, agent immobilier du réseau Joya. Dans l'immobilier depuis 2002, j'estime, je vends et j'accompagne vos projets à Romilly-sur-Seine et dans les communes voisines.",
+    "biensSurtitre": "Actuellement en vente",
+    "biensTitre": "Mes biens à vendre.",
+    "biensIntro": "Maisons, appartements et locaux à Romilly-sur-Seine et dans les communes voisines.",
+    "claireSurtitre": "Claire",
+    "claireTitre": "Vous accompagner vraiment.",
+    "claireTexte": "Ce sont les clients qui en parlent le mieux : mes anciens clients me recommandent, et c'est ma plus belle récompense. La vente de votre bien dans les meilleures conditions, l'achat qui lance votre nouvelle vie : j'ai à cœur d'accomplir la mission que vous me confiez.",
+    "methodeSurtitre": "Vendre avec Claire",
+    "methodeTitre": "Vendre, étape par étape.",
+    "etapes": [
+      {
+        "titre": "L'estimation",
+        "texte": "Je visite votre bien, je le compare aux ventes réelles du secteur et je vous explique le prix que je propose. C'est offert et sans engagement."
+      },
+      {
+        "titre": "La présentation",
+        "texte": "Photos, vidéo, visite virtuelle et descriptif soigné : votre bien est compris avant même la première visite."
+      },
+      {
+        "titre": "Les visites",
+        "texte": "J'organise les visites avec des acquéreurs dont j'ai compris le projet, et je vous fais un retour après chacune."
+      },
+      {
+        "titre": "L'offre",
+        "texte": "Je vous aide à comparer les offres et à vérifier le financement de l'acquéreur avant de vous engager."
+      },
+      {
+        "titre": "La signature",
+        "texte": "Je prépare le compromis avec le notaire et je reste votre interlocutrice jusqu'à l'acte authentique."
+      }
+    ],
+    "estimationTitre": "Combien vaut votre maison ?",
+    "estimationTexte": "En {annee}, à Romilly-sur-Seine, la moitié des maisons vendues se sont échangées entre {q1} et {q3} le m². Entre ces deux chiffres, il y a l'état, la rue, le terrain, l'exposition, le diagnostic énergétique : tout ce qu'on ne voit qu'en visitant.",
+    "secteurSurtitre": "Le secteur",
+    "secteurTitre": "Romilly-sur-Seine, et les communes autour.",
+    "secteurTexte": "Romilly-sur-Seine et les villages autour, dans la vallée de la Seine, à quelques kilomètres de l'endroit où l'Aube la rejoint.",
+    "finTitre": "Parlons de votre projet.",
+    "finTexte": "Un appel, un message ou un rendez-vous : choisissez ce qui vous convient.",
+    "romillySurtitre": "Romilly-sur-Seine",
+    "romillyTitre": "Ma ville, depuis plus de 25 ans.",
+    "romillyCitation": "J'aime le potentiel de notre ville : c'est une ville à la campagne, très dynamique, où on a tout. École, commerces, le marché, la gare… On y vit bien.",
+    "romillyTexte": "Je suis Romillonne, mes enfants sont nés ici. C'est une ville que j'aime vraiment et dans laquelle j'ai voulu m'investir : quand une vente se fait dans de bonnes conditions, c'est aussi la ville qui reste dynamique."
+  },
+  "claire": {
+    "titre": "Claire KREMER",
+    "sousTitre": "Dans l'immobilier depuis 2002. À Romilly-sur-Seine.",
+    "intro": "Votre agent immobilier, c'est Claire ! Disponible, à l'écoute, et attachée à un secteur que je connais bien.",
+    "chapitres": [
+      {
+        "titre": "Une promesse",
+        "citation": "Ma promesse : vous accompagner vraiment, pour ensemble, réaliser vos projets immobiliers.",
+        "texte": "Les compétences acquises tout au long de mon expérience dans les métiers de l'immobilier depuis 2002 me permettent de vous conseiller au mieux pour avancer en toute sérénité. Et comme tout commence par l'estimation offerte de votre bien, rencontrons-nous et voyons ensemble comment réaliser vos projets."
+      },
+      {
+        "titre": "Romilly-sur-Seine",
+        "citation": "Je suis Romillonne. Mes enfants sont nés ici.",
+        "texte": "J'habite Romilly depuis plus de 25 ans. C'est une ville que j'aime vraiment et dans laquelle je voulais m'investir, apporter ma petite pierre à l'édifice. En contribuant à ce que la vente des maisons se fasse dans les meilleures conditions, je contribue aussi à une ville qui reste dynamique. Toutes ces rencontres immobilières, c'est ce qui me plaît dans ce métier."
+      },
+      {
+        "titre": "Mon engagement",
+        "citation": "Je me sens vraiment un support pour chacun de mes clients. Ils peuvent compter sur moi.",
+        "texte": "Mon engagement, c'est de bien conseiller mes clients, vendeurs comme acheteurs. Je me sens responsable : mon rôle est de les conseiller au mieux et de défendre leurs intérêts."
+      },
+      {
+        "titre": "Une façon de travailler",
+        "citation": "Mon objectif a toujours été la satisfaction client.",
+        "texte": "C'est l'envie de concrétiser localement les meilleures relations clients qui m'oblige chaque jour à être l'agent immobilier qu'il vous faut à Romilly-sur-Seine. La vente de votre bien dans les meilleures conditions, l'achat qui lance votre nouvelle vie : j'ai à cœur d'accomplir la mission que vous me confiez."
+      }
+    ],
+    "engagements": [
+      {
+        "titre": "Dynamique et réactive",
+        "texte": "Avec moi, vos projets avancent."
+      },
+      {
+        "titre": "Fiable et compétente",
+        "texte": "Un appui technique et administratif efficace."
+      },
+      {
+        "titre": "Sincère et passionnée",
+        "texte": "La réussite en toute confiance."
+      }
+    ],
+    "questions": []
+  },
+  "estimation": {
+    "titre": "Le juste prix ne se calcule pas à distance.",
+    "intro": "Une estimation sérieuse commence par une visite. Je viens voir votre bien, je le compare aux ventes réelles du secteur et je vous explique le prix que je vous propose. C'est offert et sans engagement.",
+    "etapes": [
+      {
+        "titre": "Vous décrivez votre bien",
+        "texte": "Quelques questions, deux minutes. Pas besoin d'avoir tous les chiffres : une surface approximative suffit."
+      },
+      {
+        "titre": "J'étudie votre dossier",
+        "texte": "Je regarde les ventes récentes autour de chez vous et les biens actuellement en vente."
+      },
+      {
+        "titre": "Je vous rappelle",
+        "texte": "Pour faire connaissance, préciser votre projet et convenir d'une visite."
+      },
+      {
+        "titre": "L'estimation sur place",
+        "texte": "Nous visitons ensemble. Je vous remets une estimation argumentée, et c'est vous qui décidez de la suite."
+      }
+    ],
+    "criteres": [
+      {
+        "titre": "L'emplacement",
+        "texte": "La rue, le voisinage, la distance à la gare, aux écoles et aux commerces. Deux maisons identiques peuvent valoir des prix très différents à quelques centaines de mètres."
+      },
+      {
+        "titre": "La surface et la distribution",
+        "texte": "Le nombre de chambres, le plain-pied, une pièce de vie lumineuse : le prix au m² ne dit pas tout."
+      },
+      {
+        "titre": "L'état et les travaux",
+        "texte": "Toiture, menuiseries, électricité, assainissement : un acquéreur chiffre les travaux avant de faire une offre."
+      },
+      {
+        "titre": "Le terrain et les extérieurs",
+        "texte": "Jardin, dépendances, stationnement, exposition."
+      },
+      {
+        "titre": "Le diagnostic énergétique",
+        "texte": "Le DPE pèse sur le prix. Depuis 2025, les logements classés G ne peuvent plus être proposés à la location : les investisseurs en tiennent compte."
+      },
+      {
+        "titre": "Le marché du moment",
+        "texte": "Les ventes récentes, les biens concurrents, le délai moyen de vente dans le secteur."
+      }
+    ],
+    "faq": [
+      {
+        "q": "L'estimation est-elle payante ?",
+        "r": "Non. L'estimation est offerte et sans engagement."
+      },
+      {
+        "q": "Dois-je signer quelque chose ?",
+        "r": "Non. Demander une estimation ne vous engage à rien, ni à vendre, ni à me confier la vente."
+      },
+      {
+        "q": "Quels documents préparer ?",
+        "r": "Si vous les avez sous la main : le titre de propriété, le dernier avis de taxe foncière, les diagnostics existants et, en copropriété, les derniers procès-verbaux d'assemblée générale. Rien n'est obligatoire pour une première estimation."
+      },
+      {
+        "q": "Estimez-vous en dehors de Romilly-sur-Seine ?",
+        "r": "Oui, dans les communes autour de Romilly-sur-Seine. Indiquez la commune de votre bien dans le questionnaire."
+      }
+    ]
+  },
+  "legal": {
+    "editeur": "Claire KREMER",
+    "statutJuridique": "Entrepreneur individuel",
+    "siren": "SIREN 880 704 218 — SIRET 880 704 218 00010",
+    "immatriculation": "RSAC n° 880 704 218",
+    "adressePro": "237 rue Aristide Briand, 10100 Romilly-sur-Seine",
+    "tva": "",
+    "carteNumero": "CPI 1001 2024 000 000 004",
+    "carteActivite": "Transaction sur immeubles et fonds de commerce (carte T)",
+    "carteCci": "",
+    "garantieFinanciere": "",
+    "rcpAssureur": "",
+    "rcpContrat": "",
+    "mediateur": "",
+    "directeurPublication": "Claire KREMER",
+    "hebergeurNom": "",
+    "hebergeurAdresse": "",
+    "hebergeurTelephone": "",
+    "messagerie": ""
+  },
+  "video": {
+    "presentation": "https://www.youtube.com/watch?v=ITqyi58bFmk",
+    "presentationTitre": "Claire KREMER présente Romilly-sur-Seine",
+    "presentationDuree": "1 min",
+    "transcription": "Je suis Romillonne. Mes enfants sont nés ici. J'habite à Romilly depuis 25 ans. C'est une ville que j'aime vraiment et dans laquelle je voulais m'investir, et je voulais apporter ma petite pierre à l'édifice. Et je pense qu'en contribuant à ce que la vente des maisons se fasse dans les meilleures conditions, forcément, ça contribue à avoir une ville qui reste dynamique, et une population sympathique. Et tous ces bons échanges, toutes ces rencontres immobilières que finalement j'ai le plaisir de faire, pour moi, c'est gagné.\n\nMon engagement, c'est de bien conseiller les clients lors d'une vente, auprès des acheteurs, des vendeurs. Je me sens responsable, et mon rôle, c'est vraiment de les conseiller au mieux et de défendre leurs intérêts. Je me sens vraiment un support pour chacun de mes clients. Ils peuvent compter sur moi.\n\nJ'aime le potentiel de notre ville, parce que c'est une ville à la campagne, très dynamique, où on a tout : école, commerces, le marché, la gare. On a vraiment tout ici. On y vit bien. Et pour y vivre, moi, je sais que je suis convaincante avec mes clients.",
+    "promo": "/assets/video/claire-promo-web.mp4",
+    "promoTitre": "Claire KREMER, votre agent immobilier à Romilly-sur-Seine",
+    "promoAffiche": "/assets/video/claire-promo-web-poster.webp"
+  }
+}

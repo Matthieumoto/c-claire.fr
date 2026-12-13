@@ -1,0 +1,10 @@
+# Repli si la racine web Plesk ne peut pas pointer vers /public :
+# tout est redirigé en interne vers public/, le reste du projet est inaccessible.
+Options -Indexes
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^(app|bin|content|docs|sources|storage|tools|vendor|_ancien-site)(/|$) - [F,L]
+  RewriteRule (^|/)\. - [F,L]
+  RewriteCond %{REQUEST_URI} !^/public/
+  RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>

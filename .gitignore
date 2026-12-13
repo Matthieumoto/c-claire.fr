@@ -1,0 +1,7 @@
+.env
+.env.*
+storage/
+public/media/*
+!public/media/.gitkeep
+.DS_Store
+*.log

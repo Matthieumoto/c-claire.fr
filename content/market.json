@@ -1,0 +1,156 @@
+{
+ "source": "DVF — Demandes de valeurs foncières (DGFiP), via geo-dvf (Etalab). Licence Ouverte 2.0.",
+ "methode": "Ventes d'un seul logement (dépendances admises), surface bâtie ≥ 15 m², prix au m² entre 150 et 6 000 €.",
+ "genere": "2026-10-02",
+ "communes": {
+  "10323": {
+   "nom": "Romilly-sur-Seine",
+   "annees": {
+    "2021": {
+     "periode": [
+      "2021-01",
+      "2021-12"
+     ],
+     "maisons": {
+      "ventes": 220,
+      "medianePrixM2": 1245,
+      "q1PrixM2": 978,
+      "q3PrixM2": 1528,
+      "medianePrix": 105000.0,
+      "medianeSurface": 83
+     },
+     "appartements": {
+      "ventes": 30,
+      "medianePrixM2": 773,
+      "q1PrixM2": 650,
+      "q3PrixM2": 1038,
+      "medianePrix": 48000.0,
+      "medianeSurface": 67
+     }
+    },
+    "2022": {
+     "periode": [
+      "2022-01",
+      "2022-12"
+     ],
+     "maisons": {
+      "ventes": 192,
+      "medianePrixM2": 1254,
+      "q1PrixM2": 1018,
+      "q3PrixM2": 1607,
+      "medianePrix": 100000.0,
+      "medianeSurface": 79
+     },
+     "appartements": {
+      "ventes": 39,
+      "medianePrixM2": 891,
+      "q1PrixM2": 727,
+      "q3PrixM2": 1125,
+      "medianePrix": 57000.0,
+      "medianeSurface": 69
+     }
+    },
+    "2023": {
+     "periode": [
+      "2023-01",
+      "2023-12"
+     ],
+     "maisons": {
+      "ventes": 143,
+      "medianePrixM2": 1271,
+      "q1PrixM2": 1037,
+      "q3PrixM2": 1551,
+      "medianePrix": 102000.0,
+      "medianeSurface": 83
+     },
+     "appartements": {
+      "ventes": 30,
+      "medianePrixM2": 1032,
+      "q1PrixM2": 737,
+      "q3PrixM2": 1192,
+      "medianePrix": 58000.0,
+      "medianeSurface": 59
+     }
+    },
+    "2024": {
+     "periode": [
+      "2024-01",
+      "2024-12"
+     ],
+     "maisons": {
+      "ventes": 139,
+      "medianePrixM2": 1241,
+      "q1PrixM2": 951,
+      "q3PrixM2": 1571,
+      "medianePrix": 97000.0,
+      "medianeSurface": 78
+     },
+     "appartements": {
+      "ventes": 21,
+      "medianePrixM2": 846,
+      "q1PrixM2": 715,
+      "q3PrixM2": 994,
+      "medianePrix": 58000.0,
+      "medianeSurface": 69
+     }
+    },
+    "2025": {
+     "periode": [
+      "2025-01",
+      "2025-12"
+     ],
+     "maisons": {
+      "ventes": 139,
+      "medianePrixM2": 1225,
+      "q1PrixM2": 874,
+      "q3PrixM2": 1494,
+      "medianePrix": 100000.0,
+      "medianeSurface": 81
+     },
+     "appartements": {
+      "ventes": 30,
+      "medianePrixM2": 869,
+      "q1PrixM2": 670,
+      "q3PrixM2": 1250,
+      "medianePrix": 59000.0,
+      "medianeSurface": 66
+     }
+    }
+   },
+   "histogramme": {
+    "annee": 2025,
+    "type": "maisons",
+    "de": 300,
+    "a": 2800,
+    "pas": 100,
+    "effectifs": [
+     5,
+     1,
+     10,
+     10,
+     5,
+     8,
+     9,
+     11,
+     9,
+     14,
+     13,
+     10,
+     5,
+     6,
+     8,
+     4,
+     2,
+     5,
+     0,
+     1,
+     1,
+     1,
+     0,
+     1,
+     0
+    ]
+   }
+  }
+ }
+}

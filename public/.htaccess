@@ -1,0 +1,66 @@
+# c-claire.fr — Apache (Plesk). Racine web = ce dossier « public ».
+
+Options -Indexes -MultiViews
+DirectoryIndex index.php
+AddDefaultCharset utf-8
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # HTTPS + domaine sans www
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !https
+  RewriteCond %{HTTP_HOST} !^localhost [NC]
+  RewriteRule ^ https://c-claire.fr%{REQUEST_URI} [L,R=301]
+  RewriteCond %{HTTP_HOST} ^www\.c-claire\.fr$ [NC]
+  RewriteRule ^ https://c-claire.fr%{REQUEST_URI} [L,R=301]
+
+  # Ancienne page unique
+  RewriteRule ^index\.html$ / [L,R=301]
+
+  # Fichiers cachés interdits
+  RewriteRule (^|/)\. - [F]
+
+  # Tout ce qui n'est pas un fichier existant → contrôleur frontal
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteRule ^ index.php [L,QSA]
+</IfModule>
+
+# Types
+AddType font/woff2 .woff2
+AddType image/avif .avif
+AddType image/webp .webp
+AddType video/mp4 .mp4
+AddType video/webm .webm
+AddType application/manifest+json .webmanifest
+AddType application/octet-stream .bin
+
+# Compression
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/plain text/xml application/javascript text/javascript application/json application/xml image/svg+xml application/manifest+json application/octet-stream
+</IfModule>
+
+# Cache : les assets sont versionnés (?v=…), donc immuables
+<IfModule mod_headers.c>
+  <FilesMatch "\.(css|js|woff2|avif|webp|jpg|jpeg|png|svg|ico|bin|json)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  <FilesMatch "\.(mp4|webm)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+  <FilesMatch "^(favicon\.svg|favicon\.ico|apple-touch-icon\.png|icon-192\.png|icon-512\.png|site\.webmanifest)$">
+    Header set Cache-Control "public, max-age=604800"
+  </FilesMatch>
+
+  # Sécurité
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), interest-cohort=()"
+  Header always set Strict-Transport-Security "max-age=31536000" "expr=%{HTTPS} == 'on'"
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'sha256-PtdI6/36DhPdMEgjNWV5ExIEqFovVcjUHPeOyApfBhs='; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://img.netty.immo https://img.netty.fr https://i.ytimg.com; font-src 'self'; connect-src 'self'; frame-src https://www.youtube-nocookie.com https://tour.giraffe360.com https://my.matterport.com; form-action 'self'; base-uri 'self'; frame-ancestors 'self'; object-src 'none'; upgrade-insecure-requests"
+</IfModule>
+
+<FilesMatch "\.(env|log|md|json\.tmp|lock)$">
+  Require all denied
+</FilesMatch>

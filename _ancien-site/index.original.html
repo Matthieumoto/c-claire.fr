@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agent Immobilier - Votre Expert Local</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header avec navigation -->
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">Claire KREMER</div>
+            <ul class="nav-menu">
+                <li><a href="#infos">Informations Personnelles</a></li>
+                <li><a href="https://www.joya.immo/vente?nego=510">Mes Biens en Vente</a></li>
+                <li><a href="#ville">Romilly-sur-Seine</a></li>
+                <li><a href="mailto:claire@joya.fr" class="btn-contact">Me contacter</a></li>
+                <li><a href="https://calendar.app.google/5m2CULZ2rieBUrQs8" class="btn-rdv">Prendre RDV</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Section Hero avec photo et titre -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-image">
+                <img src="Claire 2022.png" alt="Agent Immobilier">
+            </div>
+            <div class="hero-text">
+                <h1>Votre agent immobilier c'est Claire !</h1>
+                <p class="subtitle">Agent immobilier Joya.</p>
+                <p class="description">Experte en immobilier à Romilly-sur-Seine avec plus de 20 ans d'expérience. Je vous accompagne dans tous vos projets immobiliers avec professionnalisme et passion.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Informations Personnelles -->
+    <section id="infos" class="section infos-section">
+        <div class="container">
+            <h2 class="section-title">Informations Personnelles</h2>
+            <div class="info-grid">
+                <div class="info-item">
+                    <div class="info-icon">📞</div>
+                    <h3>Téléphone</h3>
+                    <p>06 15 08 84 74</p>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">✉️</div>
+                    <h3>Email</h3>
+                    <p>claire@joya.fr</p>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">📍</div>
+                    <h3>Secteur</h3>
+                    <p>Romilly-sur-Seine et environs</p>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">🏆</div>
+                    <h3>Expérience</h3>
+                    <p>20+ années</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section CTA Estimation -->
+    <section class="estimation-section">
+        <div class="container">
+            <h2 class="big-title">Estimation Offerte</h2>
+            <p class="estimation-subtitle">Découvrez la valeur de votre bien gratuitement et sans engagement</p>
+            <button class="btn-primary">J'en Profite</button>
+        </div>
+    </section>
+
+    <section id="ville" class="ville-section">
+        <div class="overlay"></div>
+        <div class="container">
+            <h2 class="section-title-ville"><img class="blason" src="Blason_Romilly-sur-Seine.svg.png" alt="Blason Romilly-sur-Seine">Romilly-sur-Seine</h2>
+            <p class="ville-description">
+                Ville à taille humaine au cœur de l'Aube, Romilly-sur-Seine conjugue héritage industriel,
+                bords de Seine apaisants et dynamisme local.
+            </p>
+        </div>
+    </section>
+
+    <section class="section-ville-details">
+        <div class="ville-timeline">
+            <div><span>🏭</span><p><strong>Passé</strong><br>Ville industrielle textile</p></div>
+            <div><span>🏙️</span><p><strong>Aujourd’hui</strong><br>Ville vivante et accessible</p></div>
+            <div><span>🚀</span><p><strong>Demain</strong><br>Projets urbains et attractivité</p></div>
+        </div>
+
+        <div class="ville-map">
+            <iframe 
+                src="https://www.openstreetmap.org/export/embed.html?bbox=3.708%2C48.505%2C3.765%2C48.545&layer=mapnik"
+                loading="lazy">
+            </iframe>
+        </div>
+
+        <div class="ville-info">
+            <div><strong>📍 Localisation</strong><span>Aube (10), Grand Est</span></div>
+            <div><strong>👥 Population</strong><span>≈ 14 000 habitants</span></div>
+            <div><strong>🚆 Accès</strong><span>Paris en ~1h15</span></div>
+            <div><strong>🌊 Environnement</strong><span>Bords de Seine</span></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Claire KREMER - Agent Immobilier. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <style>
+        /* Ce style est temporaire - créez un fichier style.css séparé */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        }
+
+        .header {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 5%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #121327;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .nav-menu a {
+            text-decoration: none;
+            color: #555;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-menu a:hover {
+            color: #121327;
+        }
+
+        .btn-rdv {
+            background: #121327;
+            color: white !important;
+            padding: 0.7rem 1.5rem;
+            border-radius: 25px;
+            transition: transform 0.3s, background 0.3s;
+        }
+
+        .btn-rdv:hover {
+            background: #121327;
+            transform: translateY(-2px);
+        }
+
+        .hero {
+            margin-top: 80px;
+            padding: 5rem 5%;
+            background: white;
+        }
+
+        .hero-content {
+            display: flex;
+            gap: 4rem;
+            align-items: center;
+            max-width: 1600px;
+            margin: 0 auto;
+        }
+
+        .hero-image img {
+            width: 650px;
+            height: auto;
+            border-radius: 20px;
+            object-fit: cover;
+        }
+
+        .hero-text h1 {
+            font-size: 3rem;
+            color: #8B7500;
+            margin-bottom: 1rem;
+        }
+
+        .subtitle {
+            font-size: 1.5rem;
+            color: #121327;
+            margin-bottom: 1.5rem;
+        }
+
+        .description {
+            font-size: 1.1rem;
+            color: #666;
+            line-height: 1.8;
+        }
+
+        .section {
+            padding: 5rem 5%;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            text-align: center;
+            margin-bottom: 3rem;
+            color: #121327;
+        }
+
+        .section-title-ville {
+            font-size: 2.5rem;
+            text-align: center;
+            margin-bottom: 3rem;
+            color: white;
+        }
+
+        .infos-section {
+            background: white;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .info-item {
+            text-align: center;
+            padding: 2rem;
+            background: #f8f9fa;
+            border-radius: 15px;
+            transition: transform 0.3s;
+        }
+
+        .info-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .info-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .info-item h3 {
+            color: #121327;
+            margin-bottom: 0.5rem;
+        }
+
+        .estimation-section {
+            background: linear-gradient(135deg, #8B7500 0%, #7A6A00 100%);
+            color: white;
+            text-align: center;
+            padding: 6rem 5%;
+        }
+
+        .big-title {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .estimation-subtitle {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+
+        .btn-primary {
+            background: white;
+            color: #121327;
+            border: none;
+            padding: 1.2rem 3rem;
+            font-size: 1.2rem;
+            font-weight: 600;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .ville-section {
+            margin-top: 80px;
+            position: relative;
+            background: url("romilly-sur-seine.jpg") center / cover no-repeat;
+            padding: 100px 20px;
+            color: white;
+        }
+
+        .ville-section .overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.5);
+        }
+
+        .ville-section .container {
+            position: relative;
+            max-width: 900px;
+            margin: auto;
+            text-align: center;
+        }
+        .ville-description {
+            font-size: 1.2rem;
+            line-height: 1.6;
+            margin-top: 1rem;
+        }
+
+        .blason {
+            width: 80px;
+            height: auto;
+            vertical-align: middle;
+            margin-right: 15px;
+        }
+
+        .ville-map {
+            margin-top: 50px;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+
+        .ville-map iframe {
+            width: 100%;
+            height: 350px;
+            border: 0;
+        }
+
+        .ville-info {
+            margin-top: 40px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 25px;
+        }
+
+        .ville-info div {
+            background: #f4f4f4;
+            padding: 20px;
+            border-radius: 14px;
+        }
+
+        .ville-info strong {
+            display: block;
+            margin-bottom: 6px;
+            color: #333;
+        }
+
+        .ville-timeline {
+            margin-top: 50px;
+            display: flex;
+            justify-content: space-between;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .ville-timeline div {
+            flex: 1;
+            text-align: center;
+        }
+
+        .ville-timeline span {
+            font-size: 2.5rem;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .section-ville-details {
+            padding: 5rem 5%;
+            background: white;
+        }
+
+        .footer {
+            background: #121327;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        /* =========================
+        RESPONSIVE MOBILE CLEAN
+        ========================= */
+        @media (max-width: 992px) {
+            .nav {
+                padding: 1rem 4%;
+                gap: 1rem;
+            }
+
+            .nav-menu {
+                gap: 1rem;
+            }
+
+            .hero-content {
+                gap: 2rem;
+            }
+
+            .hero-image img {
+                width: 100%;
+                max-width: 520px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            /* Header + nav */
+            .header {
+                position: sticky; /* mieux que fixed sur mobile */
+                top: 0;
+            }
+
+            .nav {
+                flex-direction: column;
+                align-items: flex-start;
+                padding: 1rem 5%;
+            }
+
+            .logo {
+                font-size: 1.3rem;
+            }
+
+            .nav-menu {
+                width: 100%;
+                display: flex;
+                flex-wrap: wrap;              /* au lieu d'une colonne interminable */
+                gap: 10px;
+                justify-content: flex-start;
+            }
+
+            .nav-menu li {
+                width: calc(50% - 10px);      /* 2 colonnes */
+            }
+
+            .nav-menu a {
+                display: block;
+                text-align: center;
+                padding: 0.7rem 0.8rem;
+                background: #f1f2f4;
+                border-radius: 12px;
+                font-size: 0.95rem;
+            }
+
+            .btn-rdv, .btn-contact {
+                background: #121327 !important;
+                color: white !important;
+            }
+
+            /* Hero */
+            .hero {
+                margin-top: 0; /* sticky header => pas besoin de 80px */
+                padding: 2.5rem 5%;
+            }
+
+            .hero-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero-image img {
+                width: 100%;
+                max-width: 380px;
+                border-radius: 16px;
+            }
+
+            .hero-text h1 {
+                font-size: 2rem;
+                line-height: 1.2;
+            }
+
+            .subtitle {
+                font-size: 1.1rem;
+                margin-bottom: 1rem;
+            }
+
+            .description {
+                font-size: 1rem;
+                line-height: 1.7;
+            }
+
+            /* Sections */
+            .section {
+                padding: 3rem 5%;
+            }
+
+            .section-title,
+            .section-title-ville {
+                font-size: 1.8rem;
+                margin-bottom: 2rem;
+            }
+
+            /* Estimation */
+            .estimation-section {
+                padding: 3.5rem 5%;
+            }
+
+            .big-title {
+                font-size: 2.2rem;
+                line-height: 1.1;
+            }
+
+            .estimation-subtitle {
+                font-size: 1.05rem;
+            }
+
+            .btn-primary {
+                width: 100%;
+                max-width: 360px;
+                padding: 1rem 1.6rem;
+                font-size: 1.05rem;
+            }
+
+            /* Ville */
+            .ville-section {
+                margin-top: 0;
+                padding: 70px 16px;
+            }
+
+            .blason {
+                width: 55px;
+                margin-right: 10px;
+            }
+
+            .ville-description {
+                font-size: 1.05rem;
+            }
+
+            .section-ville-details {
+                padding: 3rem 5%;
+            }
+
+            .ville-timeline {
+                flex-direction: column;
+                gap: 18px;
+                margin-top: 10px;
+            }
+
+            .ville-timeline div {
+                background: #f7f7f7;
+                border-radius: 14px;
+                padding: 18px;
+            }
+
+            .ville-map iframe {
+                height: 280px;
+            }
+
+            .ville-info {
+                grid-template-columns: 1fr;
+                gap: 15px;
+            }
+
+            /* Infos */
+            .info-grid {
+                grid-template-columns: 1fr;
+                gap: 15px;
+            }
+        }
+
+        /* Très petits téléphones */
+        @media (max-width: 420px) {
+            .nav-menu li {
+                width: 100%; /* 1 colonne si écran vraiment petit */
+            }
+
+            .hero-text h1 {
+                font-size: 1.7rem;
+            }
+
+            .section-title,
+            .section-title-ville {
+                font-size: 1.6rem;
+            }
+        }
+
+    </style>
+</body>
+</html>
