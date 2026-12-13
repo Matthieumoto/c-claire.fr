@@ -4,6 +4,10 @@
   "date": "2026-12-15",
   "publie": false,
   "intro": ["Une ou deux phrases d'introduction."],
+  "sources": [
+    { "titre": "Nom de la page officielle", "url": "https://www.service-public.fr/" },
+    { "titre": "Deuxième source", "url": "https://www.anil.org/" }
+  ],
   "questions": [
     {
       "question": "La question tirée d'AlsoAsked ?",

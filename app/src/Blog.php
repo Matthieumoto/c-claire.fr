@@ -26,6 +26,12 @@ final class Blog
         if (!$d || $d->format('Y-m-d') !== $date) {
             $errors[] = 'date invalide (attendu : AAAA-MM-JJ)';
         }
+        $sources = is_array($a['sources'] ?? null) ? $a['sources'] : [];
+        $ok = array_filter($sources, fn ($s) => is_array($s) && self::filled($s['titre'] ?? null)
+            && is_string($s['url'] ?? null) && preg_match('#^https://[^\s"<>\\\\]+\z#', $s['url']));
+        if (count($ok) < 2 || count($ok) !== count($sources)) {
+            $errors[] = 'il faut au moins 2 sources, chacune avec un titre et une adresse https';
+        }
         $questions = $a['questions'] ?? null;
         if (!is_array($questions) || $questions === []) {
             return [...$errors, 'aucune question : un article doit répondre à au moins une question'];

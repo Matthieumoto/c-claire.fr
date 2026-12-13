@@ -3,7 +3,7 @@
 ?>
 <header class="page-hero wrap">
   <nav class="breadcrumbs" aria-label="Fil d'Ariane"><ol><li><a href="/">Accueil</a></li><li><a href="/blog">Blog</a></li><li aria-current="page"><?= e($a['titre']) ?></li></ol></nav>
-  <p class="eyebrow">Par Claire KREMER · <time datetime="<?= e($a['date']) ?>"><?= e(date_fr(strtotime($a['date']))) ?></time></p>
+  <p class="eyebrow"><time datetime="<?= e($a['date']) ?>"><?= e(date_fr(strtotime($a['date']))) ?></time></p>
   <h1 class="page-hero__title"><?= e($a['titre']) ?></h1>
 </header>
 
@@ -14,6 +14,13 @@
     <h2><?= e($q['question']) ?></h2>
     <?= App\Blog::html($q['reponse']) ?>
     <?php endforeach; ?>
+    <h2>Sources</h2>
+    <ol>
+      <?php foreach ($a['sources'] as $s): ?>
+      <li><a href="<?= e($s['url']) ?>" rel="noopener"><?= e($s['titre']) ?></a></li>
+      <?php endforeach; ?>
+    </ol>
+    <p>Par <a href="/claire" rel="author">Claire KREMER</a></p>
   </div>
 </article>
 

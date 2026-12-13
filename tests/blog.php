@@ -14,6 +14,7 @@ $check = function (string $name, bool $ok) use (&$fail) {
 $valid = [
     'titre' => 'Titre', 'description' => 'Description', 'date' => '2026-01-10', 'publie' => true,
     'questions' => [['question' => 'Combien ça coûte ?', 'reponse' => ['Cela dépend.']]],
+    'sources' => [['titre' => 'Un', 'url' => 'https://www.service-public.fr/a'], ['titre' => 'Deux', 'url' => 'https://www.anil.org/b']],
 ];
 $dir = sys_get_temp_dir() . '/blog-' . bin2hex(random_bytes(4));
 mkdir($dir);
@@ -52,6 +53,12 @@ foreach (["\u{00A0}", "\u{200B}"] as $vide) {
 }
 $check('question réduite à « ? » refusée', Blog::errors(['questions' => [['question' => '?', 'reponse' => ['Texte.']]]] + $valid) !== []);
 $check('lien avec antislash non créé', !str_contains(Blog::html(['[x](/\\evil.test)']), '<a '));
+
+$check('une seule source : refusé', Blog::errors(['sources' => [$valid['sources'][0]]] + $valid) !== []);
+$check('source non https : refusée', Blog::errors(['sources' => [['titre' => 'x', 'url' => 'javascript:alert(1)'], $valid['sources'][0]]] + $valid) !== []);
+$page = App\View::partial('pages/article', ['a' => ['slug' => 'x'] + $valid]);
+$check('signature de fin, une seule fois', substr_count($page, 'Par <a href="/claire" rel="author">Claire KREMER</a>') === 1);
+$check('sources affichées', str_contains($page, 'href="https://www.anil.org/b"'));
 
 array_map('unlink', glob("$dir/*"));
 rmdir($dir);
