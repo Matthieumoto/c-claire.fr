@@ -1,7 +1,7 @@
 <?php
 /** Liste des articles publiés. */
 ?>
-<header class="page-hero wrap">
+<header class="page-hero page-hero--blog wrap">
   <nav class="breadcrumbs" aria-label="Fil d'Ariane"><ol><li><a href="/">Accueil</a></li><li aria-current="page">Blog</li></ol></nav>
   <p class="eyebrow">Questions d'acheteurs et de vendeurs</p>
   <h1 class="page-hero__title">Le blog de Claire</h1>

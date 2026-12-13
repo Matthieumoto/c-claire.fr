@@ -1,13 +1,13 @@
 <?php
 /** Article du blog : une question par titre, réponse directe dessous. */
 ?>
-<header class="page-hero wrap">
+<header class="page-hero page-hero--blog wrap">
   <nav class="breadcrumbs" aria-label="Fil d'Ariane"><ol><li><a href="/">Accueil</a></li><li><a href="/blog">Blog</a></li><li aria-current="page"><?= e($a['titre']) ?></li></ol></nav>
   <p class="eyebrow"><time datetime="<?= e($a['date']) ?>"><?= e(date_fr(strtotime($a['date']))) ?></time></p>
   <h1 class="page-hero__title"><?= e($a['titre']) ?></h1>
 </header>
 
-<article class="section section--compact">
+<article class="section section--compact blog-article">
   <div class="wrap prose">
     <?php if ($photo = App\Blog::photo($a)): ?>
     <?= picture($photo['stem'], '(min-width: 800px) 680px, 100vw', $photo['alt'], ['class' => 'blog-photo', 'loading' => 'eager', 'width' => 1200, 'height' => 800]) ?>
