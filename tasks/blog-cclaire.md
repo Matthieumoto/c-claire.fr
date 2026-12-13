@@ -12,3 +12,4 @@
 - Google Search Console (sitemap).
 - Relire les points sensibles : frais de notaire 6,32 %, aides 2027.
 - Article « sport » avec lien GymLeague : accord de Claire requis.
+- La tâche cclaire-article dessine aussi le <slug>-illu.svg de chaque brouillon.
