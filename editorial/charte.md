@@ -44,4 +44,5 @@
 ## Photo et schéma (chaque article)
 
 - `"image": {"stem": "lieux/romilly-villa", "alt": "..."}` : une photo existante de public/assets/img (claire, lieux, video/presentation). L’alt nomme le vrai lieu. Jamais une photo de Romilly présentée comme une autre ville.
+- La tâche planifiée ne met que `image`, jamais `schema` : le schéma s’ajoute à la publication.
 - `"schema": {"alt": "..."}` et le fichier public/assets/img/blog/<slug>.svg : reprendre le style des schémas existants (largeur 480, texte de 18 au moins), avec les seuls chiffres de l’article. Ni script, ni lien externe.
