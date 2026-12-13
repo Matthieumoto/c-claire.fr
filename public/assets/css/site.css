@@ -2462,8 +2462,8 @@ a.channel:hover .channel__value { color: var(--brick); }
 img.blog-card__media--schema { object-fit: contain; padding: .5rem; border: 1px solid var(--line); }
 .blog-card__date { margin-top: 1rem; font-size: .875rem; color: var(--slate); }
 .blog-card__title { font-family: var(--serif); font-weight: 380; font-size: 1.25rem; line-height: 1.2; margin: .25rem 0 .5rem; }
+.page-hero--blog .page-hero__title { font-size: clamp(1.875rem, 1.4rem + 2vw, 3rem); line-height: 1.15; max-width: 24ch; }
+.blog-article .prose h2 { font-size: clamp(1.3rem, 1.15rem + .6vw, 1.65rem); margin-top: 1.75em; }
 .blog-card__title a { color: var(--ink); text-decoration: none; }
 .blog-card__title a::after { content: ""; position: absolute; inset: 0; }
 .blog-card:hover .blog-card__title a { color: var(--brick); }
-.page-hero--blog .page-hero__title { font-size: clamp(1.875rem, 1.4rem + 2vw, 3rem); line-height: 1.15; max-width: 24ch; }
-.blog-article .prose h2 { font-size: clamp(1.3rem, 1.15rem + .6vw, 1.65rem); margin-top: 1.75em; }
