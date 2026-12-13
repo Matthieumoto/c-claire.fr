@@ -1,8 +1,10 @@
 {
   "titre": "Prêt à taux zéro dans l'Aube : qui y a droit ?",
   "description": "PTZ dans l'Aube en décembre 2026 : logement ancien avec travaux, zones de Romilly et Troyes, plafonds de revenus, exemple chiffré et limites.",
-  "date": "2026-12-29",
-  "publie": false,
+  "date": "2026-12-13",
+  "publie": true,
+  "image": {"stem": "lieux/romilly-villas", "alt": "Villas anciennes en brique à Romilly-sur-Seine"},
+  "schema": {"alt": "Plafonds du PTZ en zone C : de 28 500 € pour une personne à 68 400 € pour cinq"},
   "intro": [
     "Le prêt à taux zéro (PTZ) demande des revenus sous un plafond. En général, il faut aussi ne pas être propriétaire de sa résidence principale depuis 2 ans.",
     "En décembre 2026, l'ancien exige en plus une commune en zone B2 ou C et des travaux."

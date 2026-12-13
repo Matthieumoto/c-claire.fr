@@ -60,6 +60,22 @@ $page = App\View::partial('pages/article', ['a' => ['slug' => 'x'] + $valid]);
 $check('signature de fin, une seule fois', substr_count($page, 'Par <a href="/claire" rel="author">Claire KREMER</a>') === 1);
 $check('sources affichées', str_contains($page, 'href="https://www.anil.org/b"'));
 
+// Photos et schémas
+$img = ['image' => ['stem' => 'lieux/romilly-villas', 'alt' => 'Villas à Romilly']];
+$check('photo reconnue', Blog::photo($img + $valid) === $img['image']);
+foreach (['../../x', 'lieux/*', 'autre/x', "lieux/x\n"] as $stem) {
+    $check('photo au chemin refusé : ' . trim($stem), Blog::photo(['image' => ['stem' => $stem, 'alt' => 'x']]) === null);
+}
+$check('photo sans description refusée', Blog::photo(['image' => ['stem' => 'lieux/romilly-villas', 'alt' => ' ']]) === null);
+$check('schéma absent', Blog::schema(['slug' => 'absent', 'schema' => ['alt' => 'x']]) === null);
+$check('schéma au slug piégé refusé', Blog::schema(['slug' => '../favicon', 'schema' => ['alt' => 'x']]) === null);
+$sch = ['slug' => 'frais-de-notaire-aube', 'schema' => ['alt' => 'Répartition des frais']];
+$check('schéma trouvé', str_starts_with(Blog::schema($sch)['url'] ?? '', '/assets/img/blog/frais-de-notaire-aube.svg?v='));
+$page = App\View::partial('pages/article', ['a' => $sch + $img + $valid]);
+$check('article : photo et schéma affichés', str_contains($page, 'romilly-villas-') && str_contains($page, 'alt="Répartition des frais"'));
+$list = App\View::partial('pages/blog', ['articles' => [$sch + $valid, ['slug' => 'x'] + $img + $valid]]);
+$check('liste : une image par carte', substr_count($list, '<img ') === 2);
+
 array_map('unlink', glob("$dir/*"));
 rmdir($dir);
 exit($fail ? 1 : 0);

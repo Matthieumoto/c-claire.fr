@@ -73,6 +73,29 @@ final class Blog
         return $a['date'] <= ($today ?? date('Y-m-d')) ? ['slug' => $slug] + $a : null;
     }
 
+    private const PHOTO = '#^(claire|lieux|video)/[a-z0-9]+(-[a-z0-9]+)*\z#';
+
+    /** @return array{stem: string, alt: string}|null Photo du site choisie par l'article. */
+    public static function photo(array $a): ?array
+    {
+        $i = $a['image'] ?? null;
+        if (!is_array($i) || !is_string($i['stem'] ?? null) || !preg_match(self::PHOTO, $i['stem']) || !self::filled($i['alt'] ?? null)) {
+            return null;
+        }
+        return ['stem' => $i['stem'], 'alt' => $i['alt']];
+    }
+
+    /** @return array{url: string, alt: string}|null Schéma public/assets/img/blog/<slug>.svg. */
+    public static function schema(array $a): ?array
+    {
+        $slug = is_string($a['slug'] ?? null) ? $a['slug'] : '';
+        $alt = $a['schema']['alt'] ?? null;
+        if (!preg_match(self::SLUG, $slug) || !self::filled($alt) || !is_file(PUBLIC_DIR . "/assets/img/blog/$slug.svg")) {
+            return null;
+        }
+        return ['url' => asset("img/blog/$slug.svg"), 'alt' => $alt];
+    }
+
     /**
      * Paragraphes en texte simple vers HTML sûr. Seules syntaxes reconnues :
      * [texte](/page) ou [texte](https://site) et les listes « - élément ».

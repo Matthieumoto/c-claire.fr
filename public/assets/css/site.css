@@ -2451,3 +2451,17 @@ a.channel:hover .channel__value { color: var(--brick); }
 
 }
 
+
+/* ---------- Blog ---------- */
+.blog-photo img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; object-position: 50% 20%; margin-bottom: 1.5rem; }
+.blog-schema { margin: 2rem 0; }
+.blog-schema img { display: block; width: 100%; max-width: 480px; height: auto; margin-inline: auto; }
+.blog-grid { list-style: none; padding: 0; margin: 0; display: grid; gap: clamp(2rem, 4vw, 3rem); grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); }
+.blog-card { position: relative; }
+.blog-card__media img, img.blog-card__media { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; object-position: 50% 20%; background: var(--paper); }
+img.blog-card__media--schema { object-fit: contain; padding: .5rem; border: 1px solid var(--line); }
+.blog-card__date { margin-top: 1rem; font-size: .875rem; color: var(--slate); }
+.blog-card__title { font-family: var(--serif); font-weight: 380; font-size: 1.5rem; line-height: 1.2; margin: .25rem 0 .5rem; }
+.blog-card__title a { color: var(--ink); text-decoration: none; }
+.blog-card__title a::after { content: ""; position: absolute; inset: 0; }
+.blog-card:hover .blog-card__title a { color: var(--brick); }

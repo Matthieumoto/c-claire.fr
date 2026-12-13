@@ -1,8 +1,10 @@
 {
   "titre": "Compromis de vente : délais, rétractation et clauses",
   "description": "Compromis de vente : déroulement, 10 jours de rétractation, clauses suspensives et délai jusqu'à l'acte. Les règles en décembre 2026.",
-  "date": "2026-12-18",
-  "publie": false,
+  "date": "2026-12-13",
+  "publie": true,
+  "image": {"stem": "claire/claire-buste", "alt": "Claire KREMER, agent immobilier, en blazer bleu marine"},
+  "schema": {"alt": "Étapes après le compromis : 10 jours de rétractation, au moins 1 mois pour le prêt, 2 mois de préemption, acte vers 3 mois"},
   "intro": [
     "En décembre 2026, après un compromis, l'acheteur particulier d'un logement a 10 jours pour se rétracter. Il faut ensuite compter environ trois mois pour signer l'acte définitif."
   ],

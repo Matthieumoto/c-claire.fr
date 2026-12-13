@@ -9,7 +9,13 @@
 
 <article class="section section--compact">
   <div class="wrap prose">
+    <?php if ($photo = App\Blog::photo($a)): ?>
+    <?= picture($photo['stem'], '(min-width: 800px) 680px, 100vw', $photo['alt'], ['class' => 'blog-photo', 'loading' => 'eager', 'width' => 1200, 'height' => 800]) ?>
+    <?php endif; ?>
     <?= App\Blog::html($a['intro'] ?? null) ?>
+    <?php if ($schema = App\Blog::schema($a)): ?>
+    <figure class="blog-schema"><img src="<?= e($schema['url']) ?>" alt="<?= e($schema['alt']) ?>" loading="lazy"></figure>
+    <?php endif; ?>
     <?php foreach ($a['questions'] as $q): ?>
     <h2><?= e($q['question']) ?></h2>
     <?= App\Blog::html($q['reponse']) ?>
