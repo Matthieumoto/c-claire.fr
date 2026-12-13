@@ -14,7 +14,7 @@ Une question n'est traitée que par un seul article (évite que deux pages se co
 | 8 | 2026-12-13 | vendre-sa-maison-demarches | vendre sa maison | étapes, vendre seul, impôt sur la plus-value, taxe foncière | publié (2026-12-13) |
 | 9 | 2026-12-13 | budget-renovation-maison-ancienne | rénovation maison ancienne | budget, priorités, ordre des travaux, aides | publié (2026-12-13) |
 | 10 | 2026-12-13 | vivre-a-troyes | vivre à Troyes | fait-il bon vivre à Troyes (transports, services, logement), sans avis sur la sécurité | publié (2026-12-13) |
-| 11 | 2026-12-13 | sport-a-la-maison-quelle-piece | sport à la maison | quelle pièce, autorisation pour le garage, bruit et voisins | brouillon (2026-12-13) |
+| 11 | 2026-12-13 | sport-a-la-maison-quelle-piece | sport à la maison | quelle pièce, autorisation pour le garage, bruit et voisins | publié (2026-12-13) |
 
 ## Idées suivantes
 - Habiter à Nogent-sur-Seine.

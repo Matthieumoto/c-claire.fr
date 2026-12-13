@@ -1,6 +1,6 @@
 # Quelle pièce pour faire du sport à la maison ?
 
-Brouillon non publié, à faire relire par Claire.
+Publié le 2026-12-13.
 
 ![schéma](../public/assets/img/blog/sport-a-la-maison-quelle-piece.svg)
 

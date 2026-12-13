@@ -2,7 +2,7 @@
   "titre": "Quelle pièce pour faire du sport à la maison ?",
   "description": "Quelle pièce choisir pour faire du sport chez vous ? Aération, garage à transformer, bruit et voisins : les repères vérifiés en décembre 2026.",
   "date": "2026-12-13",
-  "publie": false,
+  "publie": true,
   "image": {"stem": "lieux/romilly-villa", "alt": "Villa de brique et de pierre à Romilly-sur-Seine"},
   "schema": {"alt": "Trois repères : aérer la pièce, déclarer un garage transformé de plus de 5 m², limiter le bruit pour les voisins"},
   "intro": [
