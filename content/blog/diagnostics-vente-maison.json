@@ -3,6 +3,7 @@
   "description": "Vendre une maison : les diagnostics obligatoires, leur durée de validité, qui les paie et ce qui change pour le DPE au 1er janvier 2027.",
   "date": "2026-12-13",
   "publie": true,
+  "illustration": {"alt": "Dessin d’une maison examinée à la loupe à côté d’une étiquette énergie"},
   "image": {"stem": "blog/tableau-electrique", "alt": "Câblage d’un tableau électrique"},
   "schema": {"alt": "Validité : termites et risques 6 mois, électricité et gaz 3 ans, audit 5 ans, DPE 10 ans, amiante illimitée"},
   "intro": [

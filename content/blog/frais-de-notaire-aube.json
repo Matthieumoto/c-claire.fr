@@ -3,6 +3,7 @@
   "description": "Frais de notaire dans l'Aube en décembre 2026 : les taux pour l'ancien, un calcul sur 150 000 €, qui paie et comment réduire la note.",
   "date": "2026-12-13",
   "publie": true,
+  "illustration": {"alt": "Dessin d’une maison, d’une calculatrice et de piles de pièces"},
   "image": {"stem": "blog/calculatrice", "alt": "Une personne calcule son budget avec une calculatrice"},
   "schema": {"alt": "Pour 150 000 € : droits de mutation 9 478 €, notaire 1 915 €, sécurité immobilière 150 €, total environ 11 540 €"},
   "intro": [

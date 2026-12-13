@@ -3,6 +3,7 @@
   "description": "Vendre sa maison dans l'Aube : les étapes, la vente sans agence, la plus-value et la taxe foncière, avec les règles vérifiées en décembre 2026.",
   "date": "2026-12-13",
   "publie": true,
+  "illustration": {"alt": "Dessin d’une maison avec un panneau planté devant et une coche"},
   "image": {"stem": "lieux/romilly-villas", "alt": "Villas anciennes en brique à Romilly-sur-Seine"},
   "schema": {"alt": "Sept étapes : estimation, documents, diagnostics, annonce, visites, compromis, acte définitif"},
   "intro": [

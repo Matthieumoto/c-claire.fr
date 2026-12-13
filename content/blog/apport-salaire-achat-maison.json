@@ -3,6 +3,7 @@
   "description": "Quel apport pour acheter une maison, peut-on emprunter sans apport et quel salaire prévoir : les repères de décembre 2026, avec des exemples.",
   "date": "2026-12-13",
   "publie": true,
+  "illustration": {"alt": "Dessin d’une tirelire et de piles de pièces"},
   "image": {"stem": "lieux/agence-joya", "alt": "Façade de l’agence Joya à Romilly-sur-Seine"},
   "schema": {"alt": "Calcul du revenu : mensualité de 600 € divisée par 0,35, soit environ 1 715 € par mois"},
   "intro": [

@@ -3,6 +3,7 @@
   "description": "PTZ dans l'Aube en décembre 2026 : logement ancien avec travaux, zones de Romilly et Troyes, plafonds de revenus, exemple chiffré et limites.",
   "date": "2026-12-13",
   "publie": true,
+  "illustration": {"alt": "Dessin d’une maison avec échafaudage et d’un grand zéro"},
   "image": {"stem": "blog/maison-brique", "alt": "Maison ancienne en brique"},
   "schema": {"alt": "Plafonds du PTZ en zone C : de 28 500 € pour une personne à 68 400 € pour cinq"},
   "intro": [

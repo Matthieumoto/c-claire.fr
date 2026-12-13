@@ -3,6 +3,7 @@
   "description": "Rénover une maison ancienne dans l'Aube : comment bâtir son budget, quoi faire en premier et quelles aides existent en décembre 2026.",
   "date": "2026-12-13",
   "publie": true,
+  "illustration": {"alt": "Dessin d’une maison en travaux avec une échelle et un rouleau de peinture"},
   "image": {"stem": "blog/travaux", "alt": "Bâtiment en brique en cours de travaux"},
   "schema": {"alt": "Travaux de 30 000 € HT : prime théorique de 18 000 €, reste 12 000 € plus la TVA"},
   "intro": [
