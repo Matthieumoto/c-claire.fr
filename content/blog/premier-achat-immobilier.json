@@ -3,7 +3,7 @@
   "description": "Premier achat immobilier dans l'Aube : les étapes, qui est primo-accédant, les aides possibles et les documents à demander avant de faire une offre.",
   "date": "2026-12-13",
   "publie": true,
-  "image": {"stem": "claire/claire-cles", "alt": "Claire KREMER au téléphone, un trousseau de clés à la main"},
+  "image": {"stem": "blog/cle-porte", "alt": "Une clé dans la serrure d’une porte d’entrée"},
   "schema": {"alt": "Six étapes : budget, accord de principe, visites, offre, avant-contrat, prêt et acte chez le notaire"},
   "intro": [
     "Un premier achat commence par le budget, puis viennent la recherche, l'offre et la signature."

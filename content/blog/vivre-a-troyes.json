@@ -3,7 +3,7 @@
   "description": "Vivre à Troyes : les chiffres du logement, la navette gratuite, le train, les marchés et les équipements, à partir de sources officielles.",
   "date": "2026-12-13",
   "publie": true,
-  "image": {"stem": "claire/claire-buste", "alt": "Claire KREMER, agent immobilier, en blazer bleu marine"},
+  "image": {"stem": "blog/troyes-place", "alt": "Place du centre de Troyes et ses maisons à colombages"},
   "schema": {"alt": "À Troyes : 79 % d’appartements, 20 % de maisons, 69 % de locataires, 8 % de logements vacants"},
   "intro": [
     "Troyes réunit une gare, des marchés et une navette gratuite en centre-ville."

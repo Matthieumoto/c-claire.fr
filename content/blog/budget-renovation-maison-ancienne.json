@@ -3,7 +3,7 @@
   "description": "Rénover une maison ancienne dans l'Aube : comment bâtir son budget, quoi faire en premier et quelles aides existent en décembre 2026.",
   "date": "2026-12-13",
   "publie": true,
-  "image": {"stem": "lieux/romilly-villa", "alt": "Maison ancienne en brique et pierre à Romilly-sur-Seine"},
+  "image": {"stem": "blog/travaux", "alt": "Bâtiment en brique en cours de travaux"},
   "schema": {"alt": "Travaux de 30 000 € HT : prime théorique de 18 000 €, reste 12 000 € plus la TVA"},
   "intro": [
     "Le budget d'une rénovation se construit sur des devis, après avoir fixé les travaux prioritaires.",

@@ -73,7 +73,7 @@ final class Blog
         return $a['date'] <= ($today ?? date('Y-m-d')) ? ['slug' => $slug] + $a : null;
     }
 
-    private const PHOTO = '#^(claire|lieux|video)/[a-z0-9]+(-[a-z0-9]+)*\z#';
+    private const PHOTO = '#^(blog|claire|lieux|video)/[a-z0-9]+(-[a-z0-9]+)*\z#';
 
     /** @return array{stem: string, alt: string}|null Photo du site choisie par l'article. */
     public static function photo(array $a): ?array

@@ -3,7 +3,7 @@
   "description": "Vendre sa maison dans l'Aube : les étapes, la vente sans agence, la plus-value et la taxe foncière, avec les règles vérifiées en décembre 2026.",
   "date": "2026-12-13",
   "publie": true,
-  "image": {"stem": "lieux/agence-joya", "alt": "Façade de l’agence Joya à Romilly-sur-Seine"},
+  "image": {"stem": "lieux/romilly-villas", "alt": "Villas anciennes en brique à Romilly-sur-Seine"},
   "schema": {"alt": "Sept étapes : estimation, documents, diagnostics, annonce, visites, compromis, acte définitif"},
   "intro": [
     "Pour vendre, il faut fixer un prix, préparer les diagnostics, trouver un acheteur puis signer chez le notaire.",

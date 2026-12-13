@@ -3,7 +3,7 @@
   "description": "Estimer sa maison à Romilly-sur-Seine : partir des ventes réelles, calculer une fourchette au m² et savoir ce qui est gratuit ou payant.",
   "date": "2026-12-13",
   "publie": true,
-  "image": {"stem": "video/presentation", "alt": "Claire KREMER devant le panneau de Romilly-sur-Seine"},
+  "image": {"stem": "blog/plan-maison", "alt": "Plan d’un logement avec ses cotes"},
   "schema": {"alt": "Maison de 90 m² à Romilly : de 78 660 € à 134 460 €, médiane 110 250 €"},
   "intro": [
     "Pour estimer votre maison, partez des ventes réelles de biens proches. Ajustez ensuite selon ce qui distingue votre maison."
