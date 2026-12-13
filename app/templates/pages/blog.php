@@ -15,7 +15,9 @@
     <ul class="blog-grid">
       <?php foreach ($articles as $i => $a): ?>
       <li class="blog-card">
-        <?php if ($photo = App\Blog::photo($a)): ?>
+        <?php if ($illu = App\Blog::illustration($a)): ?>
+        <img class="blog-card__media" src="<?= e($illu['url']) ?>" alt="<?= e($illu['alt']) ?>" loading="<?= $i < 2 ? 'eager' : 'lazy' ?>" width="960" height="640">
+        <?php elseif ($photo = App\Blog::photo($a)): ?>
         <?= picture($photo['stem'], '(min-width: 1100px) 380px, (min-width: 720px) 46vw, 92vw', $photo['alt'], ['class' => 'blog-card__media', 'loading' => $i < 2 ? 'eager' : 'lazy', 'width' => 600, 'height' => 400]) ?>
         <?php elseif ($schema = App\Blog::schema($a)): ?>
         <img class="blog-card__media blog-card__media--schema" src="<?= e($schema['url']) ?>" alt="<?= e($schema['alt']) ?>" loading="lazy" width="600" height="400">

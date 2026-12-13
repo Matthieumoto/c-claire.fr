@@ -88,12 +88,24 @@ final class Blog
     /** @return array{url: string, alt: string}|null Schéma public/assets/img/blog/<slug>.svg. */
     public static function schema(array $a): ?array
     {
+        return self::svg($a, 'schema', '');
+    }
+
+    /** @return array{url: string, alt: string}|null Dessin <slug>-illu.svg, qui remplace la photo. */
+    public static function illustration(array $a): ?array
+    {
+        return self::svg($a, 'illustration', '-illu');
+    }
+
+    private static function svg(array $a, string $field, string $suffix): ?array
+    {
         $slug = is_string($a['slug'] ?? null) ? $a['slug'] : '';
-        $alt = $a['schema']['alt'] ?? null;
-        if (!preg_match(self::SLUG, $slug) || !self::filled($alt) || !is_file(PUBLIC_DIR . "/assets/img/blog/$slug.svg")) {
+        $alt = $a[$field]['alt'] ?? null;
+        $file = "img/blog/$slug$suffix.svg";
+        if (!preg_match(self::SLUG, $slug) || !self::filled($alt) || !is_file(PUBLIC_DIR . "/assets/$file")) {
             return null;
         }
-        return ['url' => asset("img/blog/$slug.svg"), 'alt' => $alt];
+        return ['url' => asset($file), 'alt' => $alt];
     }
 
     /**
