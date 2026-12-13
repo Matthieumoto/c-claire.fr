@@ -6,7 +6,7 @@
 - Tâche planifiée cclaire-article (mardi, vendredi) : brouillons seulement. Son texte interdit d'écrire dans public/.
 
 ## Mise en ligne
-- Texte : MCP PulseHeberg, cible web, /c-claire.fr. Images : copie FTP à la main.
+- Texte : MCP PulseHeberg, cible web, /c-claire.fr. Photos : copie FTP à la main. Dessins SVG : envoyables par le MCP.
 
 ## Prochaines étapes
 - Google Search Console (sitemap).
