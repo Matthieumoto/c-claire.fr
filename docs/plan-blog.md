@@ -53,4 +53,5 @@ Vérifier aussi `storage/content/` : il peut remplacer ce contenu.
 
 ## Développement
 - Fait (branche `feat/blog`) : git, pages `/blog`, sitemap, données structurées. Tests : `php tests/blog.php`.
-- Reste : mise en ligne, Google Search Console, tâche planifiée « brouillon ».
+- En ligne depuis le 2026-12-13 (code seul, aucun article). Pour publier : relecture de Claire, `"publie": true`, puis envoyer le fichier dans `content/blog/` sur le serveur.
+- Reste : publier les articles, Google Search Console.
