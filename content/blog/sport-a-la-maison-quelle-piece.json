@@ -1,9 +1,9 @@
 {
   "titre": "Quelle pièce pour faire du sport à la maison ?",
   "description": "Quelle pièce choisir pour faire du sport chez vous ? Aération, garage à transformer, bruit et voisins : les repères vérifiés en décembre 2026.",
-  "date": "2026-12-13",
+  "date": "2027-01-15",
   "publie": true,
-  "illustration": {"alt": "Dessin d’une pièce avec fenêtre ouverte, tapis, haltères et kettlebell"},
+  "image": {"stem": "blog/poids-parquet", "alt": "Un haltère posé sur un parquet en bois"},
   "schema": {"alt": "Trois repères : aérer la pièce, déclarer un garage transformé de plus de 5 m², limiter le bruit pour les voisins"},
   "intro": [
     "Choisissez une pièce que vous pouvez aérer et où le bruit gênera peu vos voisins.",

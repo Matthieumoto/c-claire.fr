@@ -1,9 +1,8 @@
 {
   "titre": "Vivre à Troyes : le logement et les transports",
   "description": "Vivre à Troyes : les chiffres du logement, la navette gratuite, le train, les marchés et les équipements, à partir de sources officielles.",
-  "date": "2026-12-13",
+  "date": "2027-01-12",
   "publie": true,
-  "illustration": {"alt": "Dessin de maisons à colombages alignées, comme au centre de Troyes"},
   "image": {"stem": "blog/troyes-place", "alt": "Place du centre de Troyes et ses maisons à colombages"},
   "schema": {"alt": "À Troyes : 79 % d’appartements, 20 % de maisons, 69 % de locataires, 8 % de logements vacants"},
   "intro": [

@@ -91,12 +91,6 @@ final class Blog
         return self::svg($a, 'schema', '');
     }
 
-    /** @return array{url: string, alt: string}|null Dessin <slug>-illu.svg, qui remplace la photo. */
-    public static function illustration(array $a): ?array
-    {
-        return self::svg($a, 'illustration', '-illu');
-    }
-
     private static function svg(array $a, string $field, string $suffix): ?array
     {
         $slug = is_string($a['slug'] ?? null) ? $a['slug'] : '';

@@ -76,12 +76,6 @@ $check('article : photo et schéma affichés', str_contains($page, 'romilly-vill
 $list = App\View::partial('pages/blog', ['articles' => [$sch + $valid, ['slug' => 'x'] + $img + $valid]]);
 $check('liste : une image par carte', substr_count($list, '<img ') === 2);
 
-$ill = ['slug' => 'sport-a-la-maison-quelle-piece', 'illustration' => ['alt' => 'Salle de sport dessinée']];
-$check('illustration trouvée', str_contains(Blog::illustration($ill)['url'] ?? '', 'quelle-piece-illu.svg?v='));
-$check('illustration au slug piégé refusée', Blog::illustration(['slug' => '../x'] + $ill) === null);
-$list = App\View::partial('pages/blog', ['articles' => [$ill + $img + $valid]]);
-$check('illustration affichée à la place de la photo', str_contains($list, '-illu.svg') && !str_contains($list, 'romilly-villas-'));
-
 array_map('unlink', glob("$dir/*"));
 rmdir($dir);
 exit($fail ? 1 : 0);

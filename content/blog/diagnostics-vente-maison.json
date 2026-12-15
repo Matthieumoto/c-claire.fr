@@ -1,10 +1,9 @@
 {
   "titre": "Diagnostics pour vendre une maison : la liste 2026",
   "description": "Vendre une maison : les diagnostics obligatoires, leur durée de validité, qui les paie et ce qui change pour le DPE au 1er janvier 2027.",
-  "date": "2026-12-13",
+  "date": "2026-12-08",
   "publie": true,
-  "illustration": {"alt": "Dessin d’une maison examinée à la loupe à côté d’une étiquette énergie"},
-  "image": {"stem": "blog/tableau-electrique", "alt": "Câblage d’un tableau électrique"},
+  "image": {"stem": "blog/compteur-electrique", "alt": "Compteur électrique bleu fixé sur un mur blanc"},
   "schema": {"alt": "Validité : termites et risques 6 mois, électricité et gaz 3 ans, audit 5 ans, DPE 10 ans, amiante illimitée"},
   "intro": [
     "En décembre 2026, vendre une maison impose de fournir un dossier de diagnostics. Les principaux portent sur l'énergie, le plomb, l'amiante et les installations."

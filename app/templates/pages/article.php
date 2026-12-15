@@ -9,9 +9,7 @@
 
 <article class="section section--compact blog-article">
   <div class="wrap prose">
-    <?php if ($illu = App\Blog::illustration($a)): ?>
-    <figure class="blog-photo"><img src="<?= e($illu['url']) ?>" alt="<?= e($illu['alt']) ?>" width="960" height="640"></figure>
-    <?php elseif ($photo = App\Blog::photo($a)): ?>
+    <?php if ($photo = App\Blog::photo($a)): ?>
     <?= picture($photo['stem'], '(min-width: 800px) 680px, 100vw', $photo['alt'], ['class' => 'blog-photo', 'loading' => 'eager', 'width' => 1200, 'height' => 800]) ?>
     <?php endif; ?>
     <?= App\Blog::html($a['intro'] ?? null) ?>

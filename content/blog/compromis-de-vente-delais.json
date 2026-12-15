@@ -1,9 +1,8 @@
 {
   "titre": "Compromis de vente : délais, rétractation et clauses",
   "description": "Compromis de vente : déroulement, 10 jours de rétractation, clauses suspensives et délai jusqu'à l'acte. Les règles en décembre 2026.",
-  "date": "2026-12-13",
+  "date": "2026-12-04",
   "publie": true,
-  "illustration": {"alt": "Dessin d’un contrat signé avec un stylo"},
   "image": {"stem": "blog/signature", "alt": "Une main signe un document au stylo"},
   "schema": {"alt": "Étapes après le compromis : 10 jours de rétractation, au moins 1 mois pour le prêt, 2 mois de préemption, acte vers 3 mois"},
   "intro": [
