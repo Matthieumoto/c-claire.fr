@@ -2,7 +2,7 @@
   "titre": "Vendre un logement en copropriété : documents et frais",
   "description": "Vendre un appartement en copropriété : les documents à remettre à l'acheteur, la loi Carrez et l'état daté, d'après des sources officielles.",
   "date": "2026-12-15",
-  "publie": false,
+  "publie": true,
   "illustration": {"alt": "Dessin d'un immeuble dont un logement est mis en valeur, à côté d'un dossier validé et d'un mètre"},
   "intro": [
     "Pour vendre un logement en copropriété, vous devez remettre à l'acheteur des documents sur l'immeuble, en plus de ceux du logement. Ils doivent lui être transmis au plus tard à la signature de la promesse ou du compromis."
