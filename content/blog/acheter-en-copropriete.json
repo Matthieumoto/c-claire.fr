@@ -1,0 +1,57 @@
+{
+  "titre": "Acheter en copropriété : que vérifier avant de signer",
+  "description": "Achat d'un appartement en copropriété : les documents à lire, le fonds de travaux, les charges et le délai de rétractation, avec les sources officielles.",
+  "date": "2026-12-15",
+  "publie": true,
+  "image": {"stem": "blog/immeuble-balcons", "alt": "Immeuble d’habitation jaune avec des balcons, vu depuis une cour"},
+  "intro": [
+    "Avant d'acheter un appartement en copropriété, lisez les comptes et les procès-verbaux de l'immeuble. Ils montrent les charges, les impayés et les travaux à venir."
+  ],
+  "sources": [
+    {
+      "titre": "Achat d'un logement en copropriété (service-public.gouv.fr)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F37190"
+    },
+    {
+      "titre": "Fonds de travaux de la copropriété (service-public.gouv.fr)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34026"
+    }
+  ],
+  "questions": [
+    {
+      "question": "Que vérifier avant d'acheter un appartement en copropriété ?",
+      "reponse": [
+        "Vérifiez l'état de l'immeuble, ses comptes et les décisions déjà votées.",
+        "- Pendant la visite, regardez l'escalier, l'ascenseur et les locaux communs.\n- Lisez les procès-verbaux des assemblées générales des 3 dernières années.\n- Consultez le carnet d'entretien et le plan pluriannuel de travaux.\n- Comparez les charges payées par le vendeur sur les 2 derniers exercices.\n- Regardez le montant des impayés de la copropriété.",
+        "Les procès-verbaux sont très utiles. Ils indiquent les travaux discutés, votés ou refusés."
+      ]
+    },
+    {
+      "question": "Quels documents le vendeur doit-il vous remettre ?",
+      "reponse": [
+        "Vous devez recevoir les documents de la copropriété au plus tard à la signature de la promesse de vente.",
+        "- La fiche synthétique de la copropriété.\n- Le règlement de copropriété et l'état descriptif de division.\n- Les procès-verbaux d'assemblée et le carnet d'entretien.\n- Les informations financières sur le lot et sur l'immeuble.\n- Le dossier de diagnostics et la surface Carrez.",
+        "La fiche synthétique résume les données techniques et financières de l'immeuble. Commencez par elle, puis lisez le détail.",
+        "Pour le côté vendeur, voyez [les documents à fournir en copropriété](/blog/vendre-lot-copropriete)."
+      ]
+    },
+    {
+      "question": "Qu'est-ce que le fonds de travaux et qui le paie ?",
+      "reponse": [
+        "Le fonds de travaux est une réserve d'argent, alimentée chaque année par les copropriétaires.",
+        "Il concerne les immeubles d'habitation, 10 ans après la réception des travaux de construction. La cotisation minimale est de 5 % du budget prévisionnel. Avec un plan de travaux adopté, elle atteint aussi au moins 2,5 % du montant prévu.",
+        "Exemple : sans plan adopté, un budget prévisionnel de 20 000 euros impose au moins 1 000 euros par an. Cette somme est ensuite répartie entre les copropriétaires.",
+        "Les sommes versées restent à la copropriété. L'acte de vente peut toutefois prévoir que l'acheteur rembourse le vendeur."
+      ]
+    },
+    {
+      "question": "Peut-on se rétracter après la signature ?",
+      "reponse": [
+        "Oui, l'acheteur dispose de 10 jours après la signature d'une promesse de vente.",
+        "Le délai commence après la remise de la promesse en main propre ou par lettre recommandée. Il faut aussi avoir reçu les documents de la copropriété. S'il en manque, le délai ne démarre qu'à leur réception.",
+        "La rétractation se fait par lettre recommandée avec accusé de réception. Pour votre situation précise, demandez conseil à votre notaire ou à l'ADIL.",
+        "Vous cherchez un logement près de Romilly-sur-Seine ? [Contactez Claire](/contact) ou découvrez [le secteur](/secteur)."
+      ]
+    }
+  ]
+}

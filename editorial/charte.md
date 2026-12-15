@@ -44,7 +44,7 @@
 ## Photo et schéma (chaque article)
 
 - Une vraie photo libre de droit par article, qui montre le sujet précis : `"image": {"stem": "blog/<nom>", "alt": "..."}`. Fichiers `public/assets/img/blog/<nom>-480.webp` et `-960.webp`.
-- Licence CC0 ou domaine public seulement (recherche Openverse, sources StockSnap, WordPress Photo Directory, Wikimedia). Chaque photo est notée dans docs/photos-blog.md. Une photo n'est pas réutilisée d'un article à l'autre.
+- Photo Unsplash sous licence Unsplash gratuite (jamais « Unsplash+ »), envoyée en ligne par pulse_fetch_url. Chaque photo est notée dans docs/photos-blog.md. Une photo n'est pas réutilisée d'un article à l'autre.
 - L'alt décrit ce qu'on voit. Jamais une photo d'une autre ville présentée comme Romilly ou Troyes.
 - Plus de dessins SVG « illustration » : ils ont été retirés (rendu trop « IA »).
 - `"schema": {"alt": "..."}` et `public/assets/img/blog/<slug>.svg` : schéma de chiffres ajouté à la publication, jamais par la tâche planifiée (largeur 480, texte de 18 au moins, couleurs du site, avec les seuls chiffres de l'article, sans script ni lien externe).

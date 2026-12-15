@@ -26,3 +26,10 @@
 - À envoyer (dossier local `deploy-binaires/assets/`, ignoré par git, recréable depuis `public/assets/fonts` et `public/assets/img`) vers `/c-claire.fr/public/assets/` : polices woff2, logos Joya, images de contact, photos webp du blog.
 - Puis fichiers texte : `app/`, `content/blog/*.json`, `public/assets/css/site.css`, `public/assets/js/{app,wizard}.js`, `public/500.html`, SVG de schémas du blog.
 - Ensuite : vérifier chaque page par curl (200, aucun e-mail ni numéro en clair). Les 7 articles datés après le 15 décembre seront cachés jusqu'à leur date.
+
+## 2026-12-15 soir : envoi d'images et article de test
+- Images libres : Unsplash + `pulse_fetch_url` (sha256 identiques). Jamais `pulse_upload` avec un chemin local. Tâches cclaire-article et gymleague-article modifiées ; charte : licence Unsplash au lieu de CC0.
+- Article de test en ligne : /blog/acheter-en-copropriete (avec photo, sur le code du 13/12).
+- Déploiement du code : PAS commencé. Attend 31 binaires à déposer dans `/home/mmi25a08/transfert` (dossier local `deploy-binaires/a-deposer/`, empreintes `deploy-binaires/a-deposer.sha256`).
+- Ensuite, binaires d'abord (pulse_upload depuis transfert), puis : app/src/helpers.php, Seo.php ; Blog.php + templates article/blog ; Pages.php, public/index.php ; autres templates, CSS, JS ; SVG schémas, 500.html, .htaccess racine ; content/blog/*.json en dernier.
+- Vérifier après chaque lot : /, /contact, /blog, un article. /blog/estimer-sa-maison répondra 404 jusqu'au 18 (voulu).

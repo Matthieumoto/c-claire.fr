@@ -416,7 +416,7 @@ Les questions sur la sécurité ou la pauvreté des villes sont écartées (voir
 | Qu'est-ce que l'état daté et combien coûte-t-il ? *(recherche)* | vendre-lot-copropriete |
 | Quels documents de la copropriété l'acheteur doit-il recevoir avant le compromis ? *(recherche)* | vendre-lot-copropriete |
 | Que se passe-t-il si la surface Carrez est inférieure à celle de l'acte ? *(recherche)* | vendre-lot-copropriete |
-| Qu'est-ce que la fiche synthétique de la copropriété ? *(recherche)* | |
-| Qu'est-ce que le fonds de travaux en copropriété et qui le paie à la vente ? *(recherche)* | |
+| Qu'est-ce que la fiche synthétique de la copropriété ? *(recherche)* | acheter-en-copropriete |
+| Qu'est-ce que le fonds de travaux en copropriété et qui le paie à la vente ? *(recherche)* | acheter-en-copropriete |
 | Que se passe-t-il si le syndic fait opposition sur le prix de vente ? *(recherche)* | |
-| Que vérifier avant d'acheter un appartement en copropriété ? *(recherche)* | |
+| Que vérifier avant d'acheter un appartement en copropriété ? *(recherche)* | acheter-en-copropriete |

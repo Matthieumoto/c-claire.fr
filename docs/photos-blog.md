@@ -29,3 +29,4 @@ Toutes en CC0 ou domaine public, trouvées via Openverse (filtre licence CC0 / P
 | immeuble-brique | vendre-lot-copropriete | https://stocksnap.io/photo/building-architecture-3BOWW4BZHZ |
 
 Les photos `signature`, `cle-porte`, `troyes-place` et `lieux/romilly-villas` restent en place. Les anciennes photos `calculatrice`, `tableau-electrique`, `plan-maison`, `travaux` et `maison-brique` ne sont plus utilisées par un article.
+| immeuble-balcons | acheter-en-copropriete | https://unsplash.com/photos/yellow-apartment-building-with-balconies-and-windows-PGgb87xbdPQ (licence Unsplash) |

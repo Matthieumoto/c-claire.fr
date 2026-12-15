@@ -15,9 +15,10 @@ Une question n'est traitée que par un seul article (évite que deux pages se co
 | 9 | 2026-12-13 | budget-renovation-maison-ancienne | rénovation maison ancienne | budget, priorités, ordre des travaux, aides | publié (2026-12-13) |
 | 10 | 2026-12-13 | vivre-a-troyes | vivre à Troyes | fait-il bon vivre à Troyes (transports, services, logement), sans avis sur la sécurité | publié (2026-12-13) |
 | 11 | 2026-12-13 | sport-a-la-maison-quelle-piece | sport à la maison | quelle pièce, autorisation pour le garage, bruit et voisins | publié (2026-12-13) |
-| 12 | 2026-12-15 | vendre-lot-copropriete | vendre en copropriété | documents à fournir, loi Carrez, état daté et charges | brouillon (2026-12-15) |
+| 12 | 2026-12-15 | vendre-lot-copropriete | vendre en copropriété | documents à fournir, loi Carrez, état daté et charges | publié (2026-12-15) |
+| 13 | 2026-12-15 | acheter-en-copropriete | acheter en copropriété | vérifications, documents à recevoir, fonds de travaux, rétractation | publié (2026-12-15) |
 
 ## Idées suivantes
 - Habiter à Nogent-sur-Seine.
 - Vivre à Romilly-sur-Seine.
-- Acheter un appartement en copropriété : que vérifier (fonds de travaux, fiche synthétique).
+- Offre d'achat : ce qu'elle engage, et les sommes à ne pas verser.
