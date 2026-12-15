@@ -43,7 +43,15 @@
 
 ## Photo et schéma (chaque article)
 
-- `"image": {"stem": "lieux/romilly-villa", "alt": "..."}` : une photo de public/assets/img (claire, lieux, video/presentation, blog), différente si possible de celles des autres articles. La tâche planifiée choisit une photo existante, sans rien télécharger. Nouvelle photo ajoutée à la main : licence CC0 seulement, notée dans docs/photos-blog.md, en webp 480 et 960. L’alt nomme le vrai lieu. Jamais une photo de Romilly présentée comme une autre ville.
-- La tâche planifiée ne met que `image`, jamais `schema` : le schéma s’ajoute à la publication.
-- `"schema": {"alt": "..."}` et le fichier public/assets/img/blog/<slug>.svg : reprendre le style des schémas existants (largeur 480, texte de 18 au moins), avec les seuls chiffres de l’article. Ni script, ni lien externe.
-- Nouvelle image : préférer un dessin SVG `public/assets/img/blog/<slug>-illu.svg` (960×640, couleurs du site, sans texte, script ni lien) avec `"illustration": {"alt": "..."}`. Il remplace la photo et s’envoie sans copie FTP.
+- Une vraie photo libre de droit par article, qui montre le sujet précis : `"image": {"stem": "blog/<nom>", "alt": "..."}`. Fichiers `public/assets/img/blog/<nom>-480.webp` et `-960.webp`.
+- Licence CC0 ou domaine public seulement (recherche Openverse, sources StockSnap, WordPress Photo Directory, Wikimedia). Chaque photo est notée dans docs/photos-blog.md. Une photo n'est pas réutilisée d'un article à l'autre.
+- L'alt décrit ce qu'on voit. Jamais une photo d'une autre ville présentée comme Romilly ou Troyes.
+- Plus de dessins SVG « illustration » : ils ont été retirés (rendu trop « IA »).
+- `"schema": {"alt": "..."}` et `public/assets/img/blog/<slug>.svg` : schéma de chiffres ajouté à la publication, jamais par la tâche planifiée (largeur 480, texte de 18 au moins, couleurs du site, avec les seuls chiffres de l'article, sans script ni lien externe).
+
+## Coordonnées de Claire
+- Ni l'e-mail ni les numéros de téléphone de Claire ne s'écrivent dans un article : le site les affiche en image (anti-collecte). Renvoyer vers `/contact`.
+
+## Calendrier
+- Deux articles par semaine au plus (mardi, vendredi). La date d'un article peut être dans le futur : il reste caché jusqu'à ce jour.
+- Un lien interne `/blog/<slug>` ne vise qu'un article de date antérieure ou égale.
