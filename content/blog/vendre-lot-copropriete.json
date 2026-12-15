@@ -1,0 +1,72 @@
+{
+  "titre": "Vendre un logement en copropriété : documents et frais",
+  "description": "Vendre un appartement en copropriété : les documents à remettre à l'acheteur, la loi Carrez et l'état daté, d'après des sources officielles.",
+  "date": "2026-12-15",
+  "publie": false,
+  "illustration": {"alt": "Dessin d'un immeuble dont un logement est mis en valeur, à côté d'un dossier validé et d'un mètre"},
+  "intro": [
+    "Pour vendre un logement en copropriété, vous devez remettre à l'acheteur des documents sur l'immeuble, en plus de ceux du logement. Ils doivent lui être transmis au plus tard à la signature de la promesse ou du compromis."
+  ],
+  "sources": [
+    {
+      "titre": "Devenir propriétaire d'un logement en copropriété (Anil)",
+      "url": "https://www.anil.org/votre-besoin/gerer-un-bien/copropriete/devenir-proprietaire-achat-dun-logement-en-copropriete/"
+    },
+    {
+      "titre": "Carnet d'entretien de la copropriété (service-public.gouv.fr)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2665"
+    },
+    {
+      "titre": "Charges de copropriété (service-public.gouv.fr)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2590"
+    },
+    {
+      "titre": "Diagnostics immobiliers à fournir en cas de vente (service-public.gouv.fr)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10798"
+    },
+    {
+      "titre": "J'achète un logement (service-public.gouv.fr)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F15913"
+    }
+  ],
+  "questions": [
+    {
+      "question": "Que faut-il savoir pour vendre un logement en copropriété ?",
+      "reponse": [
+        "Il faut réunir les documents de la copropriété avant de mettre le logement en vente.",
+        "- Demandez au syndic le règlement de copropriété, les procès-verbaux d'assemblée et le carnet d'entretien.\n- Vérifiez la superficie Carrez du lot.\n- Rassemblez le dossier de diagnostics.\n- Demandez l'état daté au syndic au moment de la vente.\n- Remettez les documents à l'acheteur au plus tard à la signature du compromis.",
+        "Le délai de rétractation de l'acheteur est de 10 jours. Selon l'Anil, il commence le lendemain de la remise de tous les documents. Un document manquant retarde donc le début de ce délai.",
+        "Les documents exacts dépendent de votre immeuble. Le syndic ou le notaire vous donne la liste complète."
+      ]
+    },
+    {
+      "question": "Quels documents fournir à l'acheteur d'un lot de copropriété ?",
+      "reponse": [
+        "Au plus tard à la signature de la promesse, l'acheteur doit recevoir les documents de la copropriété.",
+        "- Le règlement de copropriété et l'état descriptif de division.\n- Les procès-verbaux des assemblées générales des trois dernières années.\n- La fiche synthétique de la copropriété.\n- Le carnet d'entretien.\n- Les conclusions du diagnostic technique global, s'il existe.",
+        "Des informations financières s'ajoutent : charges payées sur les deux derniers exercices, sommes dues, impayés et cotisation au fonds de travaux.",
+        "Le syndic tient le carnet d'entretien, et une copie est annexée à la promesse de vente. Le syndic peut facturer cette copie, à un prix fixé dans son contrat.",
+        "Le dossier de diagnostics s'ajoute aussi. Son contenu dépend de l'âge de l'immeuble : le constat de plomb concerne les logements construits avant le 1er janvier 1949. Voyez notre article sur [les diagnostics](/blog/diagnostics-vente-maison)."
+      ]
+    },
+    {
+      "question": "Que change la loi Carrez pour le vendeur ?",
+      "reponse": [
+        "La superficie privative du lot doit figurer dans la promesse de vente et dans l'acte de vente.",
+        "Si la surface réelle est plus basse de plus de 5 % que celle de l'acte, l'acheteur peut saisir le juge. Il peut demander une baisse du prix, au prorata des mètres carrés manquants. L'acheteur dispose d'un an à compter de la signature de l'acte authentique.",
+        "Exemple : pour une surface indiquée de 60 m², l'écart de 5 % est de 3 m². Le recours devient possible sous 57 m².",
+        "Un mesurage par un professionnel limite le risque d'écart. Pour un cas précis, demandez conseil à votre notaire."
+      ]
+    },
+    {
+      "question": "Qui paie l'état daté et les charges au moment de la vente ?",
+      "reponse": [
+        "Le vendeur paie l'état daté, que le syndic établit au moment de la vente.",
+        "Selon l'Anil, ces frais sont plafonnés à 380 euros depuis le 1er juin 2020. Le service-public précise que les frais de ce type sont imputés au seul copropriétaire concerné, pas aux charges générales.",
+        "En cas d'impayés, le syndic peut faire opposition sur le prix de vente. Il doit agir dans les 15 jours qui suivent l'avis de mutation.",
+        "Le notaire notifie la vente. Les provisions pour charges et les appels de fonds pour travaux reviennent ensuite au nouveau propriétaire.",
+        "Pour connaître le prix de votre lot avant de vous lancer, vous pouvez [faire estimer votre bien](/estimation). Pour parler de votre projet, [contactez Claire](/contact)."
+      ]
+    }
+  ]
+}
