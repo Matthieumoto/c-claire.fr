@@ -33,3 +33,9 @@
 - Déploiement du code : PAS commencé. Attend 31 binaires à déposer dans `/home/mmi25a08/transfert` (dossier local `deploy-binaires/a-deposer/`, empreintes `deploy-binaires/a-deposer.sha256`).
 - Ensuite, binaires d'abord (pulse_upload depuis transfert), puis : app/src/helpers.php, Seo.php ; Blog.php + templates article/blog ; Pages.php, public/index.php ; autres templates, CSS, JS ; SVG schémas, 500.html, .htaccess racine ; content/blog/*.json en dernier.
 - Vérifier après chaque lot : /, /contact, /blog, un article. /blog/estimer-sa-maison répondra 404 jusqu'au 18 (voulu).
+
+## 2026-12-15 : DÉPLOYÉ (remplace les points « à déployer » ci-dessus)
+- En ligne : 31 binaires et 46 fichiers texte, sha256 identiques au local. 14 pages en 200, 165 ressources en 200, aucun e-mail ni numéro en clair.
+- Méthode : `scp` vers `/home/mmi25a08/transfert` (mot de passe tapé par l'utilisateur), puis `pulse_upload` (sauvegarde automatique, retour arrière : `pulse_restore`).
+- Restent sur le serveur, inutiles : les 11 `public/assets/img/blog/*-illu.svg` ; dans `transfert` : les 31 binaires et le dossier `texte/`.
+- Non fait : `git push` de `feat/blog`.
