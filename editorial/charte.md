@@ -3,7 +3,7 @@
 À lire en entier avant chaque article. Adaptée de la charte GymLeague.
 
 ## Règles fermes
-- **Brouillon seulement** : `"publie": false`. Seule Claire valide. Aucun déploiement.
+- **Publication automatique** (décision du propriétaire, 2026-12-15) : la tâche planifiée publie l'article si les contrôles passent. Sinon l'article reste en brouillon (`"publie": false`).
 - Un article répond à au moins une question de `editorial/questions.md`.
 - Zone : l'Aube. Lecteur : acheteur ou vendeur local, sans jargon.
 - Ne rien inventer : ni chiffre, ni règle, ni citation, ni anecdote ou avis attribué à Claire.
@@ -37,7 +37,7 @@
 - `php tests/blog.php` : tout vert.
 
 ## Après l'article
-- `editorial/sujets.md` : statut `brouillon (AAAA-MM-JJ)`.
+- `editorial/sujets.md` : statut `publié (AAAA-MM-JJ)` (ou `brouillon (AAAA-MM-JJ)` si non publié).
 - `editorial/questions.md` : slug dans la colonne « Traitée ».
 - Ajouter au moins 5 questions trouvées par recherche web, marquées *(recherche)*.
 
