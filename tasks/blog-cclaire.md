@@ -19,3 +19,10 @@
 - Blog : photos CC0 par sujet (docs/photos-blog.md), dessins SVG retirés, dates étalées (5 en ligne jusqu'au 12-15, 7 programmées 12-18 à 01-15).
 - Tâche cclaire-article : photo libre via Openverse, date future permise, 3 sources visées.
 - À faire : déployer (feat/blog, rien envoyé en ligne), enrichir les 12 articles (chiffres officiels vérifiés).
+
+## Reprise : déploiement en attente (2026-12-15)
+- Tout est commité et poussé sur GitHub (Matthieumoto/c-claire.fr, branches `main` et `feat/blog`, remote HTTPS). Rien n'est en ligne sur c-claire.fr.
+- Blocage : le MCP Pulse ne sait pas envoyer de binaires. Correction en cours côté MCP ; l'utilisateur prévient quand c'est prêt, puis nouvelle conversation.
+- À envoyer (dossier local `deploy-binaires/assets/`, ignoré par git, recréable depuis `public/assets/fonts` et `public/assets/img`) vers `/c-claire.fr/public/assets/` : polices woff2, logos Joya, images de contact, photos webp du blog.
+- Puis fichiers texte : `app/`, `content/blog/*.json`, `public/assets/css/site.css`, `public/assets/js/{app,wizard}.js`, `public/500.html`, SVG de schémas du blog.
+- Ensuite : vérifier chaque page par curl (200, aucun e-mail ni numéro en clair). Les 7 articles datés après le 15 décembre seront cachés jusqu'à leur date.

@@ -6,3 +6,4 @@ public/media/*
 .DS_Store
 *.log
 .claude/
+deploy-binaires/
