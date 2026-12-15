@@ -2406,7 +2406,6 @@ img.blog-card__media--schema { object-fit: contain; padding: .5rem; border: 1px 
 /* Blog : en-têtes et sections resserrés */
 .page-hero--blog { padding-top: calc(var(--header-h) + var(--s-6)); padding-bottom: var(--s-5); }
 .page-hero--blog + .section { padding-block: 0 clamp(3rem, 2rem + 3vw, 4.5rem); }
-@media (min-width: 900px) { .blog-article .prose { max-width: 46rem; margin-inline: auto; } .page-hero--blog:has(+ .blog-article) > * { width: min(100%, calc(46rem - 2 * var(--margin))); max-width: none; margin-inline: auto; } }
 
 /* ---------- Charte Joya (bleu nuit, or, Barlow + Inter) ----------------- */
 /* Titres : Barlow gras en capitales, comme joya.immo. */
@@ -2471,3 +2470,27 @@ img.blog-card__media--schema { object-fit: contain; padding: .5rem; border: 1px 
 .pcard__media, .blog-card__media, .blog-photo img, .aside-card, .legal-box, .channel { border-radius: 10px; overflow: hidden; }
 .aside-card { box-shadow: 0 8px 30px rgba(18, 19, 39, .08); }
 .badge { border-radius: 999px; }
+
+/* Article du blog : pleine largeur, texte à gauche, sommaire et appel à l'action à droite. */
+.page-hero--blog .page-hero__title { max-width: 32ch; }
+.blog-article .blog-photo { display: block; margin-bottom: var(--s-6); }
+.blog-article .blog-photo img { aspect-ratio: 3 / 1; max-height: 440px; object-position: 50% 45%; margin-bottom: 0; }
+.blog-layout { display: grid; gap: var(--s-7); }
+.blog-layout .prose { max-width: 60rem; font-size: 1.125rem; }
+.blog-toc ol { list-style: none; padding: 0; margin: 0; display: grid; gap: var(--s-3); counter-reset: toc; }
+.blog-toc li { counter-increment: toc; display: grid; grid-template-columns: 1.6em 1fr; font-size: .9375rem; line-height: 1.35; }
+.blog-toc li::before { content: counter(toc) "."; color: var(--brick); font-weight: 600; }
+.blog-toc a { text-decoration: none; }
+.blog-toc a:hover { color: var(--brick); text-decoration: underline; }
+.blog-cta { margin-top: var(--s-6); padding: var(--s-6); background: var(--ink); color: var(--chalk); border-radius: 10px; display: grid; gap: var(--s-4); }
+.blog-cta__avatar img { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; }
+.blog-cta__title { font-family: var(--serif); font-weight: 700; text-transform: uppercase; font-size: 1.5rem; line-height: 1.1; }
+.blog-cta .btn { width: 100%; --btn-bg: var(--brick-light); --btn-fg: var(--ink); border-color: var(--brick-light); }
+.blog-cta .btn::before { background: var(--chalk); }
+.blog-cta .btn--ghost { --btn-bg: transparent; --btn-fg: var(--chalk); border-color: var(--on-ink-line); }
+.blog-cta .btn--ghost:hover { color: var(--ink); border-color: var(--chalk); }
+.blog-cta .btn--ghost::before { background: var(--chalk); }
+@media (min-width: 960px) {
+  .blog-layout { grid-template-columns: minmax(0, 1fr) clamp(280px, 26vw, 380px); gap: clamp(3rem, 6vw, 7rem); align-items: start; }
+  .blog-aside { position: sticky; top: calc(var(--header-h) + var(--s-5)); }
+}

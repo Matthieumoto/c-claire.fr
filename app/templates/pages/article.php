@@ -8,25 +8,47 @@
 </header>
 
 <article class="section section--compact blog-article">
-  <div class="wrap prose">
+  <div class="wrap">
     <?php if ($photo = App\Blog::photo($a)): ?>
-    <?= picture($photo['stem'], '(min-width: 800px) 680px, 100vw', $photo['alt'], ['class' => 'blog-photo', 'loading' => 'eager', 'width' => 1200, 'height' => 800]) ?>
+    <?= picture($photo['stem'], '(min-width: 1100px) 1300px, 100vw', $photo['alt'], ['class' => 'blog-photo', 'loading' => 'eager', 'width' => 1200, 'height' => 800]) ?>
     <?php endif; ?>
-    <?= App\Blog::html($a['intro'] ?? null) ?>
-    <?php if ($schema = App\Blog::schema($a)): ?>
-    <figure class="blog-schema"><img src="<?= e($schema['url']) ?>" alt="<?= e($schema['alt']) ?>" loading="lazy"></figure>
-    <?php endif; ?>
-    <?php foreach ($a['questions'] as $q): ?>
-    <h2><?= e($q['question']) ?></h2>
-    <?= App\Blog::html($q['reponse']) ?>
-    <?php endforeach; ?>
-    <h2>Sources</h2>
-    <ol>
-      <?php foreach ($a['sources'] as $s): ?>
-      <li><a href="<?= e($s['url']) ?>" rel="noopener"><?= e($s['titre']) ?></a></li>
-      <?php endforeach; ?>
-    </ol>
-    <p>Par <a href="/claire" rel="author">Claire KREMER</a></p>
+    <div class="blog-layout">
+      <div class="prose">
+        <?= App\Blog::html($a['intro'] ?? null) ?>
+        <?php if ($schema = App\Blog::schema($a)): ?>
+        <figure class="blog-schema"><img src="<?= e($schema['url']) ?>" alt="<?= e($schema['alt']) ?>" loading="lazy"></figure>
+        <?php endif; ?>
+        <?php foreach ($a['questions'] as $i => $q): ?>
+        <h2 id="q<?= $i + 1 ?>"><?= e($q['question']) ?></h2>
+        <?= App\Blog::html($q['reponse']) ?>
+        <?php endforeach; ?>
+        <h2 id="sources">Sources</h2>
+        <ol>
+          <?php foreach ($a['sources'] as $s): ?>
+          <li><a href="<?= e($s['url']) ?>" rel="noopener"><?= e($s['titre']) ?></a></li>
+          <?php endforeach; ?>
+        </ol>
+        <p>Par <a href="/claire" rel="author">Claire KREMER</a></p>
+      </div>
+      <aside class="blog-aside" aria-label="Autour de l'article">
+        <nav class="blog-toc" aria-label="Dans cet article">
+          <p class="eyebrow">Dans cet article</p>
+          <ol>
+            <?php foreach ($a['questions'] as $i => $q): ?>
+            <li><a href="#q<?= $i + 1 ?>"><?= e($q['question']) ?></a></li>
+            <?php endforeach; ?>
+            <li><a href="#sources">Sources</a></li>
+          </ol>
+        </nav>
+        <div class="blog-cta">
+          <?= picture('claire/claire-avatar', '72px', '', ['width' => 72, 'height' => 72, 'class' => 'blog-cta__avatar']) ?>
+          <p class="blog-cta__title">Un projet dans l'Aube&nbsp;?</p>
+          <p>Claire KREMER estime votre bien sur place, gratuitement.</p>
+          <a class="btn" href="/estimation"><span>Faire estimer mon bien</span><?= icon('arrow') ?></a>
+          <a class="btn btn--ghost" href="/contact"><span>Contacter Claire</span></a>
+        </div>
+      </aside>
+    </div>
   </div>
 </article>
 
