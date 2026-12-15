@@ -15,16 +15,16 @@ $preset = $form['values']['projet'] ?? null;
 
 <section class="wrap" aria-label="Moyens de contact">
   <div class="channels">
-    <a class="channel" href="<?= e(tel_href($site['contact']['telephone'])) ?>">
+    <div class="channel">
       <span class="channel__label"><?= icon('phone') ?>Téléphone</span>
-      <span class="channel__value"><?= e($site['contact']['telephone']) ?></span>
+      <span class="channel__value"><?= contact_link('tel', 'encre') ?></span>
       <span class="channel__note">Ligne directe de Claire.</span>
-    </a>
-    <a class="channel" href="mailto:<?= e($site['contact']['email']) ?>">
+    </div>
+    <div class="channel">
       <span class="channel__label"><?= icon('mail') ?>E-mail</span>
-      <span class="channel__value"><?= e($site['contact']['email']) ?></span>
+      <span class="channel__value"><?= contact_link('mail', 'encre') ?></span>
       <span class="channel__note">Pour une question précise ou l'envoi de documents.</span>
-    </a>
+    </div>
     <a class="channel" href="<?= e($site['contact']['rdvUrl']) ?>" rel="noopener" target="_blank">
       <span class="channel__label"><?= icon('calendar') ?>Rendez-vous</span>
       <span class="channel__value">Choisir un créneau ↗</span>
@@ -60,7 +60,7 @@ $preset = $form['values']['projet'] ?? null;
     </div>
     <div class="prose">
       <address><?= e($a['adresse']) ?><br><?= e($a['codePostal'] . ' ' . $a['ville']) ?></address>
-      <p>Agence : <a href="<?= e(tel_href($a['telephone'])) ?>"><?= e($a['telephone']) ?></a><br>Horaires de l'agence : <?= e($a['horaires']) ?>.</p>
+      <p>Agence : <?= contact_link('agence', 'encre') ?><br>Horaires de l'agence : <?= e($a['horaires']) ?>.</p>
       <p>Pour être sûr de me trouver, prenez rendez-vous ou appelez-moi directement.</p>
       <p class="actions-row">
         <a class="link-arrow" href="https://www.google.com/maps/dir/?api=1&amp;destination=<?= e(rawurlencode($a['adresse'] . ', ' . $a['codePostal'] . ' ' . $a['ville'])) ?>" rel="noopener" target="_blank">Itinéraire (Google Maps)<span class="visually-hidden"> (nouvel onglet)</span><?= icon('arrow-out') ?></a>

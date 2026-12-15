@@ -4,7 +4,6 @@
 
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
-const PHONE = '06 15 08 84 74';
 
 const MSG = {
   projet: 'Choisissez votre projet.',
@@ -325,7 +324,7 @@ class Wizard {
   }
 
   fail(msg, withPhone = true) {
-    this.errorBox.textContent = msg + (withPhone ? ` Vous pouvez aussi appeler Claire au ${PHONE}.` : '');
+    this.errorBox.textContent = msg + (withPhone ? ' Vous pouvez aussi appeler Claire : son numéro est en haut de la page.' : '');
     this.errorBox.hidden = false;
   }
 

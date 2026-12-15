@@ -322,3 +322,33 @@ function ucfirst_u(string $s): string
 {
     return mb_strtoupper(mb_substr($s, 0, 1)) . mb_substr($s, 1);
 }
+
+/**
+ * Coordonnées de Claire en image cliquable : ni l'e-mail ni les numéros ne sont écrits en texte
+ * dans les pages, pour échapper aux robots de collecte. Le lien réel (mailto: ou tel:) est codé
+ * en base64 dans data-contact et ouvert par public/assets/js/app.js au clic. Sans JavaScript,
+ * le lien mène au formulaire de contact. Images : bin/contact-images.sh.
+ *
+ * @param string $kind  "mail", "tel" (téléphone de Claire) ou "agence" (téléphone de l'agence)
+ * @param string $tone  "encre" (texte sombre, fond clair) ou "clair" (texte clair, fond sombre)
+ * @param string $class classes CSS ajoutées au lien
+ * @param bool   $icon  ajoute l'icône du téléphone avant l'image
+ */
+function contact_link(string $kind, string $tone = 'encre', string $class = '', bool $icon = false): string
+{
+    $site = \App\Content::site();
+    $tone = $tone === 'clair' ? 'clair' : 'encre';
+    [$file, $href, $label] = match ($kind) {
+        'mail' => ['email', 'mailto:' . $site['contact']['email'], 'Écrire un e-mail à Claire'],
+        'agence' => ['tel-agence', tel_href($site['agence']['telephone']), "Appeler l'agence"],
+        default => ['tel-claire', tel_href($site['contact']['telephone']), 'Appeler Claire'],
+    };
+    $path = "img/contact/$file-$tone.png";
+    $size = @getimagesize(PUBLIC_DIR . "/assets/$path") ?: [646, 105];
+    $fallback = $kind === 'mail' ? '/contact#questionnaire' : '/contact';
+    return '<a class="contact-img contact-img--' . ($kind === 'mail' ? 'mail' : 'tel') . ($class !== '' ? ' ' . e($class) : '') . '"'
+        . ' href="' . $fallback . '" data-contact="' . base64_encode($href) . '" aria-label="' . e($label) . '">'
+        . ($icon ? icon($kind === 'mail' ? 'mail' : 'phone') : '')
+        . '<img src="' . e(asset($path)) . '" width="' . (int) $size[0] . '" height="' . (int) $size[1] . '" alt="" decoding="async">'
+        . '</a>';
+}

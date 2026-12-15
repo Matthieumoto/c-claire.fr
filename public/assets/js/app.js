@@ -7,6 +7,18 @@ const finePointer = matchMedia('(hover: hover) and (pointer: fine)').matches;
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 
+/* ------------------------------------------------- Coordonnées (anti-collecte)
+   L'e-mail et les téléphones sont des images : le lien mailto:/tel: n'existe pas dans le HTML,
+   il est décodé ici au clic. Sans JavaScript, le lien mène au formulaire de contact. */
+document.addEventListener('click', (e) => {
+  const link = e.target.closest?.('[data-contact]');
+  if (!link) return;
+  try {
+    const target = atob(link.dataset.contact);
+    if (/^(mailto|tel):/.test(target)) { e.preventDefault(); location.href = target; }
+  } catch { /* lien de repli : formulaire de contact */ }
+});
+
 /* ---------------------------------------------------------------- Header */
 const header = $('[data-header]');
 let lastY = scrollY;

@@ -5,6 +5,7 @@ $legal = $site['legal'];
 <footer class="site-footer">
   <div class="site-footer__top wrap">
     <div class="site-footer__brand">
+      <a class="site-footer__joya" href="<?= e($a['url']) ?>" rel="noopener" target="_blank"><img src="<?= e(asset('img/joya/logo-joya-blanc.png')) ?>" width="640" height="250" alt="Joya, groupe immobilier" loading="lazy"><span class="visually-hidden">(nouvel onglet)</span></a>
       <p class="site-footer__name">Claire KREMER</p>
       <p class="site-footer__role"><?= e($site['identite']['statut']) ?>, réseau <?= e($site['identite']['reseau']) ?>.<br>Romilly-sur-Seine et alentours, depuis <?= (int) $site['identite']['depuis'] ?>.</p>
     </div>
@@ -23,8 +24,8 @@ $legal = $site['legal'];
     <div class="site-footer__col">
       <h2 class="site-footer__title">Contact</h2>
       <ul>
-        <li><a href="<?= e(tel_href($site['contact']['telephone'])) ?>"><?= e($site['contact']['telephone']) ?></a></li>
-        <li><a href="mailto:<?= e($site['contact']['email']) ?>"><?= e($site['contact']['email']) ?></a></li>
+        <li><?= contact_link('tel', 'clair') ?></li>
+        <li><?= contact_link('mail', 'clair') ?></li>
         <li><a href="<?= e($site['contact']['rdvUrl']) ?>" rel="noopener" target="_blank">Prendre rendez-vous<span class="visually-hidden"> (nouvel onglet)</span> ↗</a></li>
       </ul>
       <address class="site-footer__address">

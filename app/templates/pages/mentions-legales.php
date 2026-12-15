@@ -16,8 +16,8 @@ $row = fn (string $label, string $html) => '<div><dt>' . e($label) . '</dt><dd>'
       <?= $row('SIREN / SIRET', a_fournir($l['siren'], 'numéro SIREN ou SIRET')) ?>
       <?= $row('Immatriculation', a_fournir($l['immatriculation'], 'RCS, RSAC ou registre national des entreprises, avec la ville')) ?>
       <?= $row('Adresse professionnelle', a_fournir($l['adressePro'], 'adresse professionnelle')) ?>
-      <?= $row('Téléphone', e($site['contact']['telephone'])) ?>
-      <?= $row('E-mail', '<a href="mailto:' . e($site['contact']['email']) . '">' . e($site['contact']['email']) . '</a>') ?>
+      <?= $row('Téléphone', contact_link('tel', 'encre')) ?>
+      <?= $row('E-mail', contact_link('mail', 'encre')) ?>
       <?= $row('N° de TVA intracommunautaire', a_fournir($l['tva'], 'numéro de TVA, ou mention « TVA non applicable, art. 293 B du CGI »')) ?>
       <?= $row('Directeur de la publication', a_fournir($l['directeurPublication'], 'directeur de la publication')) ?>
     </dl>

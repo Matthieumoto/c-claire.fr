@@ -12,7 +12,7 @@ ksort($years);
       <p class="lead"><?= e($est['intro']) ?></p>
       <div class="actions-row spaced">
         <a class="btn btn--large" href="#questionnaire"><span>Commencer · 2 minutes</span><?= icon('arrow') ?></a>
-        <a class="link-arrow" href="<?= e(tel_href($site['contact']['telephone'])) ?>">ou appeler le <?= e($site['contact']['telephone']) ?></a>
+        <span class="link-inline">ou appeler le <?= contact_link('tel', 'encre') ?></span>
       </div>
     </div>
   </div>

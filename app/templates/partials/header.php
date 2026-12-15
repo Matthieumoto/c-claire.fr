@@ -11,12 +11,13 @@ if (App\Blog::published() !== []) {
     $nav = array_slice($nav, 0, 4) + ['blog' => ['/blog', 'Blog']] + $nav;
 }
 $current = ['bien' => 'biens', 'commune' => 'secteur', 'article' => 'blog'][$page] ?? $page;
-$tel = $site['contact']['telephone'];
 ?>
 <header class="site-header" data-header>
   <div class="site-header__inner">
     <a class="brand" href="/" aria-label="Claire KREMER, immobilier à Romilly-sur-Seine — accueil">
       <span class="brand__name">Claire KREMER</span>
+      <span class="brand__sep" aria-hidden="true"></span>
+      <img class="brand__joya" src="<?= e(asset('img/joya/logo-joya.png')) ?>" width="640" height="250" alt="Joya, groupe immobilier">
     </a>
     <nav class="nav" aria-label="Navigation principale">
       <ul class="nav__list">
@@ -26,7 +27,7 @@ $tel = $site['contact']['telephone'];
       </ul>
     </nav>
     <div class="site-header__actions">
-      <a class="header-tel" href="<?= e(tel_href($tel)) ?>"><?= icon('phone') ?><span><?= e($tel) ?></span></a>
+      <?= contact_link('tel', 'encre', 'header-tel', true) ?>
       <a class="btn btn--small" href="/estimation">Estimer mon bien</a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-mobile" data-menu-toggle>
         <span class="menu-toggle__label">Menu</span>
@@ -45,7 +46,7 @@ $tel = $site['contact']['telephone'];
     </ol>
   </nav>
   <div class="mobile-menu__contact">
-    <a href="<?= e(tel_href($tel)) ?>"><?= e($tel) ?></a>
-    <a href="mailto:<?= e($site['contact']['email']) ?>"><?= e($site['contact']['email']) ?></a>
+    <?= contact_link('tel', 'clair') ?>
+    <?= contact_link('mail', 'clair') ?>
   </div>
 </div>

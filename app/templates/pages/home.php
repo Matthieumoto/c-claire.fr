@@ -24,7 +24,7 @@ $video = $site['video'] ?? [];
     </div>
     <p class="byline">
       <?= picture('claire/claire-avatar', '48px', '', ['class' => 'byline__photo', 'width' => 48, 'height' => 48]) ?>
-      <span><strong>Claire KREMER</strong> · agent immobilier, réseau Joya<br><a href="<?= e(tel_href($site['contact']['telephone'])) ?>"><?= e($site['contact']['telephone']) ?></a></span>
+      <span><strong>Claire KREMER</strong> · agent immobilier, réseau Joya<br><?= contact_link('tel', 'encre') ?></span>
     </p>
   </div>
   <div class="hero__media">
@@ -203,8 +203,8 @@ $video = $site['video'] ?? [];
     <h2 class="final__title reveal" id="final-title"><?= e($h['finTitre']) ?></h2>
     <p class="lead reveal"><?= e($h['finTexte']) ?></p>
     <ul class="final__channels">
-      <li class="reveal"><span class="final__label">Appeler</span><a class="final__value" href="<?= e(tel_href($site['contact']['telephone'])) ?>"><?= e($site['contact']['telephone']) ?></a></li>
-      <li class="reveal"><span class="final__label">Écrire</span><a class="final__value" href="mailto:<?= e($site['contact']['email']) ?>"><?= e($site['contact']['email']) ?></a></li>
+      <li class="reveal"><span class="final__label">Appeler</span><?= contact_link('tel', 'encre', 'final__value') ?></li>
+      <li class="reveal"><span class="final__label">Écrire</span><?= contact_link('mail', 'encre', 'final__value') ?></li>
       <li class="reveal"><span class="final__label">Rendez-vous</span><a class="final__value" href="<?= e($site['contact']['rdvUrl']) ?>" rel="noopener" target="_blank">Choisir un créneau<span class="visually-hidden"> (nouvel onglet)</span> ↗</a></li>
     </ul>
     <div class="final__actions reveal">

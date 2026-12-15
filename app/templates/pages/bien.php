@@ -196,15 +196,17 @@ $scale = ['A', 'B', 'C', 'D', 'E', 'F', 'G'];
       <?php if ($p->feesLabel()): ?><p class="aside-card__fees"><?= e($p->feesLabel()) ?></p><?php endif; ?>
       <a class="btn btn--large" href="#contact-bien" data-preset-projet="visite"><span>Organiser une visite</span><?= icon('arrow') ?></a>
       <a class="btn btn--ghost" href="#contact-bien" data-preset-projet="question"><span>Poser une question à Claire</span></a>
+      <?php if ($p->d['sourceUrl'] && $p->isActive()): ?>
+      <a class="btn btn--joya" href="<?= e($p->d['sourceUrl']) ?>" rel="noopener" target="_blank"><span>Voir la fiche sur joya.immo</span><?= icon('arrow-out') ?><span class="visually-hidden"> (nouvel onglet)</span></a>
+      <?php endif; ?>
       <div class="aside-card__agent">
         <?= picture('claire/claire-avatar', '56px', '', ['width' => 56, 'height' => 56]) ?>
-        <p><strong>Claire KREMER</strong><br><a href="<?= e(tel_href($site['contact']['telephone'])) ?>"><?= e($site['contact']['telephone']) ?></a></p>
+        <p><strong>Claire KREMER</strong><br><?= contact_link('tel', 'encre') ?></p>
       </div>
     </div>
     <?php if ($p->d['sourceUrl']): ?>
     <p class="aside-source">
       <span>Réf. <?= e($p->ref()) ?> · annonce publiée au sein du réseau Joya.</span>
-      <a href="<?= e($p->d['sourceUrl']) ?>" rel="noopener" target="_blank">Voir l'annonce officielle sur joya.immo<?= icon('arrow-out') ?></a>
     </p>
     <?php endif; ?>
   </aside>
@@ -216,7 +218,7 @@ $scale = ['A', 'B', 'C', 'D', 'E', 'F', 'G'];
       <p class="eyebrow">Réf. <?= e($p->ref()) ?></p>
       <h2 class="h2" id="t-contact"><?= $name ? 'Visiter ' . e($name) : 'Visiter ce bien' ?></h2>
       <p class="lead">Dites-moi quand vous êtes disponible, ou posez votre question : je vous réponds personnellement.</p>
-      <p><a class="link-arrow" href="<?= e(tel_href($site['contact']['telephone'])) ?>"><?= e($site['contact']['telephone']) ?><?= icon('arrow') ?></a></p>
+      <p><?= contact_link('tel', 'encre') ?></p>
     </div>
     <div>
       <?= App\View::partial('partials/bien-form', ['p' => $p, 'token' => $token]) ?>

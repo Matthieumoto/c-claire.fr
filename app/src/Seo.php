@@ -85,8 +85,6 @@ final class Seo
             'url' => Config::url() . '/',
             'image' => absolute_url('/assets/img/claire/claire-buste-900.webp'),
             'logo' => absolute_url('/icon-512.png'),
-            'telephone' => substr(tel_href($s['contact']['telephone']), 4),
-            'email' => $s['contact']['email'],
             'address' => [
                 '@type' => 'PostalAddress',
                 'streetAddress' => $s['agence']['adresse'],
@@ -117,7 +115,6 @@ final class Seo
             'jobTitle' => 'Agent immobilier',
             'image' => absolute_url('/assets/img/claire/claire-buste-900.webp'),
             'url' => absolute_url('/claire'),
-            'telephone' => substr(tel_href($s['contact']['telephone']), 4),
             'worksFor' => ['@id' => self::agentId()],
             'memberOf' => ['@type' => 'Organization', 'name' => 'Joya', 'url' => 'https://www.joya.immo'],
             'knowsAbout' => ['Immobilier', 'Estimation immobilière', 'Romilly-sur-Seine'],

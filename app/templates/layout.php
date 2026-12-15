@@ -12,7 +12,7 @@ $robots = $seo['robots'] ?? ($seo['noindex'] ? 'noindex, nofollow' : 'index, fol
 <meta name="description" content="<?= e($seo['description']) ?>">
 <link rel="canonical" href="<?= e($seo['canonical']) ?>">
 <meta name="robots" content="<?= e($robots) ?>">
-<meta name="theme-color" content="#F2EEE6">
+<meta name="theme-color" content="#FCFAF8">
 <meta name="format-detection" content="telephone=no">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="Claire KREMER — Immobilier à Romilly-sur-Seine">
@@ -30,8 +30,8 @@ $robots = $seo['robots'] ?? ($seo['noindex'] ? 'noindex, nofollow' : 'index, fol
 <meta name="twitter:title" content="<?= e($seo['title']) ?>">
 <meta name="twitter:description" content="<?= e($seo['description']) ?>">
 <meta name="twitter:image" content="<?= e($seo['image']) ?>">
-<link rel="preload" href="/assets/fonts/newsreader-display.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/barlow-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <?php if (!empty($heroPreload)): ?>
 <link rel="preload" as="image" type="image/avif" fetchpriority="high"
       imagesrcset="<?= e(implode(', ', array_map(fn ($w) => img_base('lieux/romilly-villa')[1] . '-' . $w . '.avif ' . $w . 'w', img_widths('lieux/romilly-villa')))) ?>"

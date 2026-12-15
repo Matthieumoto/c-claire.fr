@@ -94,6 +94,7 @@ $sel = fn ($k, $v) => (string) ($q[$k] ?? '') === (string) $v ? ' selected' : ''
       <a class="link-arrow" href="/biens" data-filters-reset>Voir tous les biens<?= icon('arrow') ?></a>
     </div>
   </div>
+  <p class="listing__joya"><a class="btn btn--joya" href="<?= e($site['liens']['joyaAnnonces']) ?>" rel="noopener" target="_blank"><span>Toutes mes annonces sur joya.immo</span><?= icon('arrow-out') ?><span class="visually-hidden"> (nouvel onglet)</span></a></p>
   <p class="listing__source">Annonces publiées par Claire KREMER au sein du réseau Joya, mises à jour automatiquement. Prix honoraires d'agence inclus ; le détail des honoraires et les informations réglementaires figurent sur chaque fiche. <a href="<?= e($site['liens']['honoraires']) ?>" rel="noopener" target="_blank">Barème des honoraires (PDF)</a>.</p>
 </section>
 <?php else: ?>

@@ -1,6 +1,5 @@
 <?php
 $l = $legal;
-$email = $site['contact']['email'];
 ?>
 <header class="page-hero wrap">
   <nav class="breadcrumbs" aria-label="Fil d'Ariane"><ol><li><a href="/">Accueil</a></li><li aria-current="page">Confidentialité</li></ol></nav>
@@ -10,7 +9,7 @@ $email = $site['contact']['email'];
 <div class="wrap legal-page">
   <div class="prose">
     <h2>Responsable du traitement</h2>
-    <p>Claire KREMER, agent immobilier — <?= a_fournir($l['adressePro'], 'adresse professionnelle') ?> — <a href="mailto:<?= e($email) ?>"><?= e($email) ?></a>.</p>
+    <p>Claire KREMER, agent immobilier — <?= a_fournir($l['adressePro'], 'adresse professionnelle') ?> — <?= contact_link('mail', 'encre') ?>.</p>
 
     <h2>Ce que le site collecte</h2>
     <ul>
@@ -47,7 +46,7 @@ $email = $site['contact']['email'];
 
     <h2>Vos droits</h2>
     <p>Vous pouvez demander l'accès à vos données, leur rectification, leur effacement, la limitation de leur traitement, leur portabilité, vous opposer à leur traitement et retirer à tout moment votre consentement, sans conséquence sur la réponse à votre demande. Vous pouvez aussi définir des directives sur le sort de vos données après votre décès.</p>
-    <p>Écrivez à <a href="mailto:<?= e($email) ?>"><?= e($email) ?></a>. Une réponse vous sera apportée dans un délai d'un mois. Si vous estimez que vos droits ne sont pas respectés, vous pouvez adresser une réclamation à la CNIL (<a href="https://www.cnil.fr/fr/plaintes" rel="noopener" target="_blank">cnil.fr</a>).</p>
+    <p>Écrivez à <?= contact_link('mail', 'encre') ?>. Une réponse vous sera apportée dans un délai d'un mois. Si vous estimez que vos droits ne sont pas respectés, vous pouvez adresser une réclamation à la CNIL (<a href="https://www.cnil.fr/fr/plaintes" rel="noopener" target="_blank">cnil.fr</a>).</p>
 
     <h2>Sécurité</h2>
     <p>Le site est servi en HTTPS. Les formulaires sont protégés contre les envois automatisés, et les identifiants techniques (messagerie, administration) sont stockés sur le serveur, jamais dans votre navigateur.</p>
