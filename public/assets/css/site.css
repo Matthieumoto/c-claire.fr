@@ -2439,7 +2439,10 @@ img.blog-card__media--schema { object-fit: contain; padding: .5rem; border: 1px 
 .brand { align-items: center; gap: var(--s-3); }
 .brand__sep { width: 1px; height: 28px; background: var(--line); }
 .brand__joya { height: 34px; width: auto; }
-@media (max-width: 520px) { .brand__sep, .brand__joya { display: none; } }
+.brand__name { white-space: nowrap; }
+@media (max-width: 719px) { .site-header .header-tel { display: none; } }
+@media (max-width: 520px) { .brand { gap: var(--s-2); } .brand__name { font-size: 1.0625rem; } .brand__sep { height: 22px; } .brand__joya { height: 24px; } }
+@media (max-width: 359px) { .brand__sep, .brand__joya { display: none; } }
 
 /* Pied de page : logo Joya blanc. */
 .site-footer__joya { display: inline-block; margin-bottom: var(--s-5); }
