@@ -1,7 +1,10 @@
 .env
 .env.*
+!.env.example
 storage/
 public/media/*
 !public/media/.gitkeep
 .DS_Store
 *.log
+_ancien-site/
+*.zip
