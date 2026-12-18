@@ -39,3 +39,8 @@
 - Méthode : `scp` vers `/home/mmi25a08/transfert` (mot de passe tapé par l'utilisateur), puis `pulse_upload` (sauvegarde automatique, retour arrière : `pulse_restore`).
 - Restent sur le serveur, inutiles : les 11 `public/assets/img/blog/*-illu.svg` ; dans `transfert` : les 31 binaires et le dossier `texte/`.
 - Non fait : `git push` de `feat/blog`.
+
+## 2026-12-18 : dates recalées, publication le jour même
+- 14 articles redatés en mardi/vendredi passés, du 2026-11-03 au 2026-12-18 (un par créneau, ordre des liens internes respecté). Dates aussi corrigées sur le serveur (sha256 identiques, 14 pages en 200).
+- Tâche cclaire-article (mardi, vendredi 9 h) : date = jour d'exécution, publication immédiate, curl 200 obligatoire. Plus de date future (charte.md mise à jour).
+- Réserve : plusieurs textes disent « en décembre 2026 » alors que leur date affichée est en novembre.

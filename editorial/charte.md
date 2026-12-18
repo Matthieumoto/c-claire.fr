@@ -53,5 +53,5 @@
 - Ni l'e-mail ni les numéros de téléphone de Claire ne s'écrivent dans un article : le site les affiche en image (anti-collecte). Renvoyer vers `/contact`.
 
 ## Calendrier
-- Deux articles par semaine au plus (mardi, vendredi). La date d'un article peut être dans le futur : il reste caché jusqu'à ce jour.
+- Deux articles par semaine au plus (mardi, vendredi). La date d'un article est celle du jour où la tâche l'écrit et le publie : jamais de date future.
 - Un lien interne `/blog/<slug>` ne vise qu'un article de date antérieure ou égale.
