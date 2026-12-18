@@ -17,8 +17,9 @@ Une question n'est traitée que par un seul article (évite que deux pages se co
 | 11 | 2026-12-13 | sport-a-la-maison-quelle-piece | sport à la maison | quelle pièce, autorisation pour le garage, bruit et voisins | publié (2026-12-13) |
 | 12 | 2026-12-15 | vendre-lot-copropriete | vendre en copropriété | documents à fournir, loi Carrez, état daté et charges | publié (2026-12-15) |
 | 13 | 2026-12-15 | acheter-en-copropriete | acheter en copropriété | vérifications, documents à recevoir, fonds de travaux, rétractation | publié (2026-12-15) |
+| 14 | 2027-01-19 | offre-achat-maison | offre d'achat immobilier | ce qu'elle engage, durée de validité, réponses du vendeur, somme à ne pas verser, délai avant compromis | brouillon (2026-12-18) |
 
 ## Idées suivantes
 - Habiter à Nogent-sur-Seine.
 - Vivre à Romilly-sur-Seine.
-- Offre d'achat : ce qu'elle engage, et les sommes à ne pas verser.
+- Promesse unilatérale ou compromis : indemnité d'immobilisation et choix pour l'acheteur.

@@ -77,7 +77,7 @@ Les questions sur la sécurité ou la pauvreté des villes sont écartées (voir
 | Qui doit payer les frais de compromis de vente ? | |
 | Quels documents l'acheteur doit-il fournir au notaire pour un compromis de vente ? | |
 | Quel délai entre le compromis et l'acte de vente ? | compromis-de-vente-delais |
-| Quel délai entre l'acceptation d'offre d'achat et compromis ? | |
+| Quel délai entre l'acceptation d'offre d'achat et compromis ? | offre-achat-maison |
 | Quelle est la durée maximale d'un compromis de vente ? | |
 | Quel délai de rétractation après compromis ? | compromis-de-vente-delais |
 | Quel est le délai entre la signature du compromis et la remise des clés ? | |
@@ -87,7 +87,7 @@ Les questions sur la sécurité ou la pauvreté des villes sont écartées (voir
 | Qui paye le compromis de vente chez le notaire ? | |
 | Que se passe-t-il si la date butoire du compromis de vente est dépassée par l'acheteur ? | |
 | Qui doit payer les frais d'un compromis de vente ? | |
-| Quelle somme verser à la signature du compromis de vente ? | |
+| Quelle somme verser à la signature du compromis de vente ? | offre-achat-maison |
 | Qui paie les frais de notaire en cas de rétractation ? | |
 | Quelles clauses suspensives pour un compromis de vente ? | |
 | Est-il possible pour un acheteur de se rétracter avant la signature du compromis de vente ? | |
@@ -257,7 +257,7 @@ Les questions sur la sécurité ou la pauvreté des villes sont écartées (voir
 | Quel salaire pour un prêt de 100 000 euros ? | apport-salaire-achat-maison |
 | Qui doit payer les frais de notaire ? | |
 | Pourquoi attendre 5 ans avant de vendre sa maison ? | |
-| Quand payer lors d'un achat immobilier ? | |
+| Quand payer lors d'un achat immobilier ? | offre-achat-maison |
 | Quel est le délai pour acheter une maison ? | |
 | Qui doit signer le compromis de vente ? | |
 | Qui est propriétaire après un compromis de vente ? | |
@@ -420,3 +420,9 @@ Les questions sur la sécurité ou la pauvreté des villes sont écartées (voir
 | Qu'est-ce que le fonds de travaux en copropriété et qui le paie à la vente ? *(recherche)* | acheter-en-copropriete |
 | Que se passe-t-il si le syndic fait opposition sur le prix de vente ? *(recherche)* | |
 | Que vérifier avant d'acheter un appartement en copropriété ? *(recherche)* | acheter-en-copropriete |
+| Une offre d'achat acceptée oblige-t-elle le vendeur à vendre ? *(recherche)* | offre-achat-maison |
+| Quelle est la durée de validité d'une offre d'achat immobilier ? *(recherche)* | offre-achat-maison |
+| Que se passe-t-il si le vendeur fait une contre-proposition à mon offre ? *(recherche)* | offre-achat-maison |
+| Sous quel délai déposer sa demande de prêt après le compromis ? *(recherche)* | |
+| Qu'est-ce qu'une indemnité d'immobilisation dans une promesse unilatérale ? *(recherche)* | |
+| Quelle différence entre promesse unilatérale et compromis de vente pour l'acheteur ? *(recherche)* | |

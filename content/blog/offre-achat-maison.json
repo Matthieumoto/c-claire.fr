@@ -1,0 +1,67 @@
+{
+  "titre": "Offre d'achat immobilier : ce qu'elle engage en 2026",
+  "description": "Offre d'achat immobilier : durée de validité, réponses du vendeur, somme interdite avant l'avant-contrat. Les règles en décembre 2026.",
+  "date": "2027-01-19",
+  "publie": true,
+  "image": {"stem": "blog/maison-bois-cle", "alt": "Une petite maison en bois, quatre figurines de famille et une clé ancienne posées sur une table en bois"},
+  "intro": [
+    "En décembre 2026, une offre d'achat engage l'acheteur dès que le vendeur l'a reçue. Elle ne doit être accompagnée d'aucun versement d'argent : un acompte la rend nulle."
+  ],
+  "sources": [
+    { "titre": "Service-Public : qu'est-ce qu'une offre d'achat d'un bien immobilier ?", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2753" },
+    { "titre": "Service-Public : promesse de vente d'un logement existant", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2965" },
+    { "titre": "ANIL : achat d'un logement ancien", "url": "https://www.anil.org/votre-besoin/acheter/types-dachat/logement-existant/" }
+  ],
+  "questions": [
+    {
+      "question": "Une offre d'achat engage-t-elle l'acheteur ?",
+      "reponse": [
+        "Oui, dès que le vendeur l'a reçue : l'acheteur ne peut plus la retirer. Avant cela, il peut encore se rétracter.",
+        "L'offre n'est pas obligatoire. C'est une lettre, envoyée au vendeur ou à l'agent immobilier, par courrier recommandé ou par e-mail. Elle doit être précise et ferme.",
+        "Elle mentionne au moins le bien, le prix, la date et sa durée de validité. Vous pouvez ajouter votre plan de financement, des conditions suspensives ou la date d'entrée dans les lieux souhaitée.",
+        "L'offre ne remplace pas le compromis. Si le vendeur l'accepte sans réserve, il est lui aussi engagé. L'étape suivante est l'avant-contrat, et vous disposez alors de 10 jours pour vous rétracter.",
+        "Pour comprendre cette suite, lisez [le compromis de vente et ses délais](/blog/compromis-de-vente-delais)."
+      ]
+    },
+    {
+      "question": "Combien de temps une offre d'achat est-elle valable ?",
+      "reponse": [
+        "La loi ne fixe aucune durée : c'est l'acheteur qui la choisit. Service-Public parle de quelques jours à plusieurs mois selon les offres.",
+        "Sans date de fin, un juge fixe un délai raisonnable en cas de litige. Mieux vaut donc écrire la date limite dans l'offre.",
+        "Une durée courte vous protège. L'ANIL conseille de prévoir un délai court pour la réponse du vendeur.",
+        "Exemple : votre offre est datée du lundi 4 janvier 2027 et vaut sept jours. Sans réponse du vendeur le lundi 11 janvier, elle devient caduque.",
+        "Le silence du vendeur ne vaut pas acceptation. Passé le délai, vous êtes libre."
+      ]
+    },
+    {
+      "question": "Que peut répondre le vendeur à une offre d'achat ?",
+      "reponse": [
+        "Il a trois possibilités, toujours par écrit : accepter, refuser ou faire une contre-proposition.",
+        "- l'acceptation sans réserve engage le vendeur, qui ne peut plus se rétracter ;\n- la contre-proposition est une nouvelle offre, et votre première offre devient caduque ;\n- le refus rend l'offre caduque.",
+        "Face à une contre-proposition, vous n'êtes pas obligé d'accepter. Vous pouvez aussi répondre par une nouvelle offre.",
+        "Si le vendeur accepte puis refuse de signer l'avant-contrat, l'acheteur peut saisir le juge. Il peut demander l'exécution forcée de la vente ou des dommages et intérêts.",
+        "Chaque cas dépend des termes de l'offre. En cas de doute, demandez conseil à un notaire ou à [l'ADIL de l'Aube](https://www.anil.org/adil-10/)."
+      ]
+    },
+    {
+      "question": "Quelle somme verser avec l'offre d'achat, et quand payer ?",
+      "reponse": [
+        "Aucune : il est interdit de verser un acompte au vendeur avec l'offre. Le versement d'une somme d'argent rend l'offre d'achat nulle.",
+        "L'ANIL dit la même chose : ne versez aucune somme avant la signature de l'avant-contrat.",
+        "Le premier versement arrive au compromis. C'est le dépôt de garantie, d'environ 10 % du prix. Le notaire le garde sur son compte séquestre jusqu'à la vente, puis il est déduit du prix.",
+        "Exemple : pour une maison à 150 000 €, ce dépôt atteint environ 15 000 €. Si une condition suspensive échoue, comme le refus du prêt, la somme vous est rendue en totalité.",
+        "Si vous renoncez sans motif prévu après le délai de rétractation, le vendeur garde cette somme. Le solde et les frais de notaire se paient à l'acte définitif.",
+        "Pour préparer ce budget, voyez [les frais de notaire dans l'Aube](/blog/frais-de-notaire-aube) et [l'apport nécessaire](/blog/apport-salaire-achat-maison)."
+      ]
+    },
+    {
+      "question": "Quel délai entre l'acceptation de l'offre et le compromis ?",
+      "reponse": [
+        "Les pages officielles lues ne fixent aucun délai : il dépend du notaire ou de l'agence qui rédige l'avant-contrat.",
+        "Avant de signer, réunissez vos pièces et vos justificatifs de financement. Demandez aussi au vendeur les diagnostics et, en copropriété, les documents de la copropriété.",
+        "Une fois l'avant-contrat signé, comptez environ trois mois jusqu'à l'acte définitif, le temps des formalités du notaire.",
+        "Une question sur votre projet d'achat ? [Contactez Claire](/contact)."
+      ]
+    }
+  ]
+}
