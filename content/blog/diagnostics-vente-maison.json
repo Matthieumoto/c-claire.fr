@@ -6,7 +6,7 @@
   "image": {"stem": "blog/compteur-electrique", "alt": "Compteur électrique bleu fixé sur un mur blanc"},
   "schema": {"alt": "Validité : termites et risques 6 mois, électricité et gaz 3 ans, audit 5 ans, DPE 10 ans, amiante illimitée"},
   "intro": [
-    "En décembre 2026, vendre une maison impose de fournir un dossier de diagnostics. Les principaux portent sur l'énergie, le plomb, l'amiante et les installations."
+    "En novembre 2026, vendre une maison impose de fournir un dossier de diagnostics. Les principaux portent sur l'énergie, le plomb, l'amiante et les installations."
   ],
   "sources": [
     { "titre": "Service-Public : diagnostics à fournir en cas de vente", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10798" },
@@ -25,7 +25,7 @@
     {
       "question": "Quels diagnostics immobiliers sont obligatoires aujourd'hui ?",
       "reponse": [
-        "Pour vendre une maison, le dossier change selon son âge et son adresse. Voici les cas en décembre 2026 :",
+        "Pour vendre une maison, le dossier change selon son âge et son adresse. Voici les cas en novembre 2026 :",
         "- DPE, ou diagnostic de performance énergétique : maison d'au moins 50 m² de plancher ;\n- audit énergétique : maison classée E, F ou G ;\n- plomb : construction avant 1949 ;\n- amiante : permis de construire délivré avant le 1er juillet 1997 ;\n- électricité et gaz : installations de plus de 15 ans ;\n- assainissement : surtout pour une installation non raccordée au réseau ;\n- état des risques : maison située dans une zone à risques ;\n- termites : zone fixée par arrêté préfectoral ;\n- bruit : zone exposée au bruit d'un aéroport ;\n- carnet d'information du logement : permis ou travaux de rénovation depuis 2023.",
         "Dans certaines zones, le contrat doit aussi signaler le risque de mérule, un champignon du bois. Le notaire ou la mairie vous diront si votre commune est concernée.",
         "D'autres obligations locales existent, par exemple pour certains chauffages au bois. Le vendeur joint le dossier au compromis, ou à défaut à l'acte de vente."
@@ -34,7 +34,7 @@
     {
       "question": "Quelle est la durée de validité d'un diagnostic immobilier ?",
       "reponse": [
-        "Elle va de 6 mois à une durée illimitée, selon le diagnostic. Voici les durées en décembre 2026 :",
+        "Elle va de 6 mois à une durée illimitée, selon le diagnostic. Voici les durées en novembre 2026 :",
         "- termites et état des risques : 6 mois ;\n- électricité et gaz : 3 ans ;\n- assainissement non collectif : 3 ans ;\n- audit énergétique : 5 ans ;\n- DPE : 10 ans ;\n- plomb : 1 an au-dessus du seuil légal, sinon illimitée ;\n- amiante : illimitée.",
         "Vos diagnostics doivent être valides le jour de la signature du compromis. Le rapport sur les termites doit encore avoir moins de 6 mois à l'acte de vente. Vérifiez les dates avant de vendre.",
         "Après des travaux, un nouveau diagnostic amiante est conseillé. Pour un ancien rapport, demandez l'avis d'un diagnostiqueur."
@@ -52,7 +52,7 @@
       "question": "Quelle est la durée de validité d'un DPE de vente ?",
       "reponse": [
         "Un DPE réalisé depuis le 1er juillet 2021 est valable 10 ans. Les DPE plus anciens sont périmés.",
-        "En décembre 2026, le calcul compte l'électricité avec un coefficient de 1,9. Ce coefficient passe à 1,7 au 1er janvier 2027.",
+        "En novembre 2026, le calcul compte l'électricité avec un coefficient de 1,9. Ce coefficient passe à 1,7 au 1er janvier 2027.",
         "Les DPE réalisés jusqu'au 31 décembre 2026 restent valables. Dès 2027, vous pourrez les mettre à jour gratuitement sur l'observatoire de l'ADEME, sans nouvelle visite.",
         "Selon le ministère, aucun logement ne verra sa classe se dégrader. Si vous chauffez à l'électricité, vérifiez votre nouvelle classe avant de vendre.",
         "Votre annonce doit afficher les classes énergie et climat. Pour les classes F et G, elle ajoute la mention « logement à consommation énergétique excessive »."

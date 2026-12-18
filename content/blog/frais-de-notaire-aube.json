@@ -1,12 +1,12 @@
 {
   "titre": "Frais de notaire dans l'Aube : taux et calcul en 2026",
-  "description": "Frais de notaire dans l'Aube en décembre 2026 : les taux pour l'ancien, un calcul sur 150 000 €, qui paie et comment réduire la note.",
+  "description": "Frais de notaire dans l'Aube en novembre 2026 : les taux pour l'ancien, un calcul sur 150 000 €, qui paie et comment réduire la note.",
   "date": "2026-11-03",
   "publie": true,
   "image": {"stem": "blog/document-signe", "alt": "Un acte signé posé sur une planchette, à côté d’un stylo"},
   "schema": {"alt": "Pour 150 000 € : droits de mutation 9 478 €, notaire 1 915 €, sécurité immobilière 150 €, total environ 11 540 €"},
   "intro": [
-    "En décembre 2026, les taxes sur un logement ancien atteignent 6,32 % du prix dans l'Aube. Elles descendent à 5,81 % pour un primo-accédant. La rémunération du notaire et quelques frais s'ajoutent."
+    "En novembre 2026, les taxes sur un logement ancien atteignent 6,32 % du prix dans l'Aube. Elles descendent à 5,81 % pour un primo-accédant. La rémunération du notaire et quelques frais s'ajoutent."
   ],
   "sources": [
     { "titre": "impots.gouv.fr : frais à payer chez le notaire pour un achat", "url": "https://www.impots.gouv.fr/particulier/questions/jachete-un-bien-immobilier-quaurai-je-payer-comme-frais-au-notaire" },
@@ -21,7 +21,7 @@
     {
       "question": "Quel est le taux actuel des frais de notaire ?",
       "reponse": [
-        "Dans l'Aube, comptez 6,32 % de taxes sur un logement ancien, en décembre 2026. La rémunération du notaire et les frais de dossier viennent en plus.",
+        "Dans l'Aube, comptez 6,32 % de taxes sur un logement ancien, en novembre 2026. La rémunération du notaire et les frais de dossier viennent en plus.",
         "Ce taux vient du dernier barème publié par les impôts, daté du 1er juin 2026.",
         "Ces taxes s'appellent les droits de mutation. Elles se décomposent ainsi :",
         "- part du département : 5 % du prix ;\n- part de la commune : 1,20 % du prix ;\n- frais de l'État : 2,37 % de la part du département.",

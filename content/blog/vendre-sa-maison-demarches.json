@@ -1,6 +1,6 @@
 {
   "titre": "Vendre sa maison : les démarches et les impôts",
-  "description": "Vendre sa maison dans l'Aube : les étapes, la vente sans agence, la plus-value et la taxe foncière, avec les règles vérifiées en décembre 2026.",
+  "description": "Vendre sa maison dans l'Aube : les étapes, la vente sans agence, la plus-value et la taxe foncière, avec les règles vérifiées en novembre 2026.",
   "date": "2026-11-13",
   "publie": true,
   "image": {"stem": "lieux/romilly-villas", "alt": "Villas anciennes en brique à Romilly-sur-Seine"},
@@ -42,7 +42,7 @@
       "question": "Est-ce qu'on paie des impôts sur la vente d'une maison ?",
       "reponse": [
         "Non pour votre résidence principale, mais oui en général pour une résidence secondaire vendue avec un gain.",
-        "En décembre 2026, ce gain est taxé à 19 % d'impôt et 17,2 % de prélèvements sociaux. Une taxe de 2 % à 6 % s'ajoute si la plus-value imposable dépasse 50 000 euros.",
+        "En novembre 2026, ce gain est taxé à 19 % d'impôt et 17,2 % de prélèvements sociaux. Une taxe de 2 % à 6 % s'ajoute si la plus-value imposable dépasse 50 000 euros.",
         "Exemple simplifié : résidence secondaire détenue 10 ans, plus-value de 20 000 euros après calcul du notaire.",
         "- Impôt : abattement de 30 %, soit 14 000 euros imposés à 19 %, donc 2 660 euros.\n- Prélèvements sociaux : abattement de 8,25 %, soit 18 350 euros taxés à 17,2 %, donc 3 156,20 euros.\n- Total : 5 816,20 euros.",
         "Le notaire calcule la plus-value et fait la déclaration. D'autres exonérations existent, par exemple pour un prix de vente de 15 000 euros au plus."
@@ -51,7 +51,7 @@
     {
       "question": "Quel délai pour ne pas payer de plus-value ?",
       "reponse": [
-        "En décembre 2026, il faut 22 ans de détention pour l'impôt sur le revenu et 30 ans pour les prélèvements sociaux.",
+        "En novembre 2026, il faut 22 ans de détention pour l'impôt sur le revenu et 30 ans pour les prélèvements sociaux.",
         "L'abattement commence après la cinquième année de détention. La résidence principale est exonérée quelle que soit la durée.",
         "Une première vente d'un logement autre que la résidence principale peut aussi être exonérée. Il faut réemployer le prix dans sa résidence principale sous 2 ans.",
         "Il faut aussi ne pas avoir possédé sa résidence principale durant les 4 années avant la vente. Cette exonération ne sert qu'une fois."
