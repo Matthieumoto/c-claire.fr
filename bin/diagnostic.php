@@ -26,7 +26,16 @@ echo $ok(strlen($hash) === 60 && str_starts_with($hash, '$2y$')) . ' hash admin 
 $args = array_slice($argv, 1);
 $testPw = getenv('DIAG_PASSWORD');
 if ($testPw === false && in_array('--mdp', $args, true)) {
+    $tty = function_exists('posix_isatty') && posix_isatty(STDIN);
+    if ($tty) {
+        echo 'Mot de passe admin : ';
+        shell_exec('stty -echo');
+    }
     $testPw = rtrim((string) fgets(STDIN), "\r\n");
+    if ($tty) {
+        shell_exec('stty echo');
+        echo PHP_EOL;
+    }
 }
 if ($testPw !== false) {
     $match = password_verify($testPw, $hash);
