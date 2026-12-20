@@ -4,7 +4,9 @@ declare(strict_types=1);
 /*
  * Diagnostic de l'installation (ne révèle aucun secret).
  *   php bin/diagnostic.php            : vérifie la configuration
- *   php bin/diagnostic.php "motdepasse" : teste en plus le mot de passe admin
+ *   php bin/diagnostic.php --mdp      : teste en plus le mot de passe admin (demandé sur l'entrée standard)
+ *   DIAG_PASSWORD=… php bin/diagnostic.php : idem, via la variable d'environnement
+ * Le mot de passe n'est jamais accepté en argument (visible dans la liste des processus).
  * À lancer en SSH ou via une tâche planifiée Plesk « Exécuter un script PHP ».
  */
 if (PHP_SAPI !== 'cli') {
@@ -21,8 +23,16 @@ echo $ok(is_file(ROOT . '/.env')) . ' fichier .env trouvé dans : ' . ROOT . PHP
 echo '           APP_ENV = ' . Config::get('APP_ENV', '(absent)') . ' · APP_URL = ' . Config::get('APP_URL', '(absent)') . PHP_EOL;
 $hash = (string) Config::get('ADMIN_PASSWORD_HASH', '');
 echo $ok(strlen($hash) === 60 && str_starts_with($hash, '$2y$')) . ' hash admin : ' . strlen($hash) . ' caractères (attendu : 60, commence par $2y$)' . PHP_EOL;
-if (isset($argv[1])) {
-    echo $ok(password_verify($argv[1], $hash)) . ' mot de passe testé : ' . (password_verify($argv[1], $hash) ? 'correspond' : 'ne correspond PAS à ce hash') . PHP_EOL;
+$args = array_slice($argv, 1);
+$testPw = getenv('DIAG_PASSWORD');
+if ($testPw === false && in_array('--mdp', $args, true)) {
+    $testPw = rtrim((string) fgets(STDIN), "\r\n");
+}
+if ($testPw !== false) {
+    $match = password_verify($testPw, $hash);
+    echo $ok($match) . ' mot de passe testé : ' . ($match ? 'correspond' : 'ne correspond PAS à ce hash') . PHP_EOL;
+} elseif (array_diff($args, ['--mdp'])) {
+    echo '[IGNORÉ]    argument refusé : le mot de passe ne se passe plus en argument (voir --mdp)' . PHP_EOL;
 }
 echo $ok(strlen((string) Config::get('APP_SECRET', '')) >= 32) . ' APP_SECRET renseigné' . PHP_EOL;
 foreach (['storage', 'storage/cache', 'storage/properties', 'storage/leads', 'storage/content', 'public/media'] as $d) {
