@@ -160,6 +160,13 @@ function log_line(string $channel, string $message, array $context = []): void
     @file_put_contents(STORAGE . '/logs/' . $channel . '-' . date('Y-m') . '.log', $line . "\n", FILE_APPEND | LOCK_EX);
 }
 
+/** URL http(s) uniquement (sinon chaîne vide) : écarte javascript:, data:, file:, etc. */
+function http_url(mixed $url): string
+{
+    $url = trim((string) ($url ?? ''));
+    return preg_match('#^https?://[^\s<>"\'\\\\]+$#i', $url) ? $url : '';
+}
+
 function client_ip(): string
 {
     return $_SERVER['REMOTE_ADDR'] ?? '0.0.0.0';

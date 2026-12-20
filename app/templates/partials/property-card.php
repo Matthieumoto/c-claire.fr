@@ -43,7 +43,7 @@ $name = $p->name();
       <?php if ($fees = $p->feesLabel(true)): ?><p class="pcard__fees"><?= e($fees) ?></p><?php endif; ?>
     </div>
   </a>
-  <?php if (!empty($p->d['sourceUrl']) && $p->isActive()): ?>
-  <p class="pcard__joya"><a href="<?= e($p->d['sourceUrl']) ?>" rel="noopener" target="_blank">Voir la fiche sur joya.immo<?= icon('arrow-out') ?><span class="visually-hidden"> (nouvel onglet)</span></a></p>
+  <?php if (http_url($p->d['sourceUrl'] ?? null) !== '' && $p->isActive()): ?>
+  <p class="pcard__joya"><a href="<?= e(http_url($p->d['sourceUrl'])) ?>" rel="noopener" target="_blank">Voir la fiche sur joya.immo<?= icon('arrow-out') ?><span class="visually-hidden"> (nouvel onglet)</span></a></p>
   <?php endif; ?>
 </article>

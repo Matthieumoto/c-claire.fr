@@ -196,15 +196,15 @@ $scale = ['A', 'B', 'C', 'D', 'E', 'F', 'G'];
       <?php if ($p->feesLabel()): ?><p class="aside-card__fees"><?= e($p->feesLabel()) ?></p><?php endif; ?>
       <a class="btn btn--large" href="#contact-bien" data-preset-projet="visite"><span>Organiser une visite</span><?= icon('arrow') ?></a>
       <a class="btn btn--ghost" href="#contact-bien" data-preset-projet="question"><span>Poser une question à Claire</span></a>
-      <?php if ($p->d['sourceUrl'] && $p->isActive()): ?>
-      <a class="btn btn--joya" href="<?= e($p->d['sourceUrl']) ?>" rel="noopener" target="_blank"><span>Voir la fiche sur joya.immo</span><?= icon('arrow-out') ?><span class="visually-hidden"> (nouvel onglet)</span></a>
+      <?php if (http_url($p->d['sourceUrl'] ?? null) !== '' && $p->isActive()): ?>
+      <a class="btn btn--joya" href="<?= e(http_url($p->d['sourceUrl'])) ?>" rel="noopener" target="_blank"><span>Voir la fiche sur joya.immo</span><?= icon('arrow-out') ?><span class="visually-hidden"> (nouvel onglet)</span></a>
       <?php endif; ?>
       <div class="aside-card__agent">
         <?= picture('claire/claire-avatar', '56px', '', ['width' => 56, 'height' => 56]) ?>
         <p><strong>Claire KREMER</strong><br><?= contact_link('tel', 'encre') ?></p>
       </div>
     </div>
-    <?php if ($p->d['sourceUrl']): ?>
+    <?php if (http_url($p->d['sourceUrl'] ?? null) !== ''): ?>
     <p class="aside-source">
       <span>Réf. <?= e($p->ref()) ?> · annonce publiée au sein du réseau Joya.</span>
     </p>
