@@ -19,6 +19,7 @@ use App\View;
 final class Admin
 {
     private const IDLE = 7200;
+    private const SLOWDOWN = 3; // secondes d'attente par échec quand le plafond global est atteint
     private const LIFETIME = 43200; // durée absolue d'une session : 12 h
 
     // ── session & sécurité ──────────────────────────────────────────────────
@@ -98,9 +99,10 @@ final class Admin
     public static function loginForm(?string $error = null): never
     {
         self::start();
-        if (!empty($_SESSION['auth'])) {
+        if (self::sessionValid($_SESSION, (string) Config::get('ADMIN_PASSWORD_HASH', ''), time())) {
             Http::redirect('/admin');
         }
+        $_SESSION = [];
         self::render('login', ['error' => $error, 'configured' => (bool) Config::get('ADMIN_PASSWORD_HASH')], $error ? 401 : 200);
     }
 
@@ -108,13 +110,16 @@ final class Admin
     {
         self::start();
         self::checkCsrf();
-        if (!RateLimiter::hit('login', [[5, 900], [20, 86400]]) || !RateLimiter::hitGlobal('login-fail', 30, 3600, false)) {
-            self::loginForm('Trop de tentatives. Réessayez dans 15 minutes.');
+        if (!RateLimiter::hit('login', [[5, 900], [20, 86400]])) {
+            self::loginForm('Trop de tentatives depuis cette connexion. Réessayez dans 15 minutes.');
         }
+        // Plafond global d'échecs : il ralentit seulement les essais (le bon mot de passe passe toujours),
+        // pour qu'un attaquant ne puisse pas verrouiller l'accès de Claire.
+        $slowed = !RateLimiter::hitGlobal('login-fail', 30, 3600, false);
         $hash = (string) Config::get('ADMIN_PASSWORD_HASH', '');
         if ($hash === '' || !password_verify((string) ($_POST['motdepasse'] ?? ''), $hash)) {
             RateLimiter::hitGlobal('login-fail', 30, 3600);
-            usleep(400000);
+            $slowed ? sleep(self::SLOWDOWN) : usleep(400000);
             self::loginForm('Mot de passe incorrect.');
         }
         session_regenerate_id(true);
@@ -331,7 +336,8 @@ final class Admin
         @set_time_limit(300);
         $r = (new SyncService())->run(20);
         $msg = match ($r['status']) {
-            'ok' => sprintf('Synchronisation terminée : %d ajouté(s), %d modifié(s), %d retiré(s).', $r['ajoutes'], $r['modifies'], $r['desactives']),
+            'ok' => sprintf('Synchronisation terminée : %d ajouté(s), %d modifié(s), %d retiré(s).', $r['ajoutes'], $r['modifies'], $r['desactives'])
+                . (($r['ignores'] ?? 0) > 0 ? sprintf(' %d bien(s) ignoré(s) (référence vide).', $r['ignores']) : ''),
             'disabled' => 'Aucune source de biens n\'est activée (voir la documentation).',
             'busy' => 'Une synchronisation est déjà en cours.',
             default => 'Erreur : ' . ($r['error'] ?? 'inconnue'),
