@@ -5,9 +5,13 @@ require __DIR__ . '/_lib.php';
 
 use App\Properties\ImagePipeline;
 
-foreach (['../../app/src', '..', 'a/b', 'a\\b', '', str_repeat('a', 41), "ab\0c", '.'] as $bad) {
-    check('référence refusée : ' . json_encode($bad), ImagePipeline::safeRef($bad) === null);
+foreach (['../../app/src', '..', 'a/b', 'a\\b', '', str_repeat('a', 41), "ab\0c", '.', "ab\n", 'é/../x'] as $odd) {
+    $dir = ImagePipeline::safeRef($odd);
+    check('nom de dossier sûr pour ' . json_encode($odd), (bool) preg_match('/\A[a-z0-9_-]{1,41}\z/', $dir) && !in_array($dir, ['', '.', '..'], true));
+    check('nom dérivé (suffixe de hash) pour ' . json_encode($odd), (bool) preg_match('/-[0-9a-f]{8}\z/', $dir));
 }
+check('"ab\n" ne se confond pas avec "ab"', ImagePipeline::safeRef("ab\n") !== ImagePipeline::safeRef('ab'));
+check('deux références différentes, deux dossiers', ImagePipeline::safeRef('a/b') !== ImagePipeline::safeRef('ab'));
 check('référence valide mise en minuscules', ImagePipeline::safeRef('AB-12_c') === 'ab-12_c');
 
 $media = PUBLIC_DIR . '/media';

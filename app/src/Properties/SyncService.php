@@ -75,11 +75,11 @@ final class SyncService
             }
 
             $seen = [];
-            $stats = ['ajoutes' => 0, 'modifies' => 0, 'desactives' => 0, 'reactives' => 0, 'supprimes' => 0];
+            $stats = ['ajoutes' => 0, 'modifies' => 0, 'desactives' => 0, 'reactives' => 0, 'supprimes' => 0, 'ignores' => 0];
             foreach ($fresh as $p) {
                 $ref = (string) $p['reference'];
-                if (ImagePipeline::safeRef($ref) === null) {
-                    ($this->log)('bien ignoré : référence invalide');
+                if (trim($ref) === '') {
+                    $stats['ignores']++;
                     continue;
                 }
                 $seen[$ref] = true;

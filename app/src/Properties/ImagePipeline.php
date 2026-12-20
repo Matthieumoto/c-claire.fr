@@ -22,10 +22,18 @@ final class ImagePipeline
         $this->log = $log ?? static fn () => null;
     }
 
-    /** Référence utilisable comme nom de dossier (minuscules), ou null si elle sort de la liste blanche. */
-    public static function safeRef(string $ref): ?string
+    /**
+     * Nom de dossier sûr (minuscules, [a-z0-9_-]) dérivé d'une référence de bien.
+     * Une référence hors liste blanche est nettoyée et reçoit un suffixe court de hash de l'original,
+     * pour que deux références différentes ne partagent jamais le même dossier.
+     */
+    public static function safeRef(string $ref): string
     {
-        return preg_match('/^[A-Za-z0-9_-]{1,40}$/', $ref) ? strtolower($ref) : null;
+        if (preg_match('/\A[A-Za-z0-9_-]{1,40}\z/', $ref)) {
+            return strtolower($ref);
+        }
+        $clean = (string) preg_replace('/[^A-Za-z0-9_-]/', '', $ref);
+        return strtolower(substr($clean !== '' ? $clean : 'ref', 0, 30)) . '-' . substr(sha1($ref), 0, 8);
     }
 
     public static function available(): bool
@@ -46,10 +54,6 @@ final class ImagePipeline
                 continue;
             }
             $safe = self::safeRef((string) $ref);
-            if ($safe === null) {
-                ($this->log)('référence refusée pour les images : ' . substr((string) $ref, 0, 60));
-                continue;
-            }
             $dir = self::DIR . '/' . $safe;
             foreach ($p['images'] as $i => &$img) {
                 if ($i >= self::MAX_PER_PROPERTY || time() > $deadline) {
@@ -118,11 +122,7 @@ final class ImagePipeline
 
     public static function remove(string $ref): void
     {
-        $safe = self::safeRef($ref);
-        if ($safe === null) {
-            return;
-        }
-        $dir = self::DIR . '/' . $safe;
+        $dir = self::DIR . '/' . self::safeRef($ref);
         $base = realpath(self::DIR);
         $real = is_dir($dir) ? realpath($dir) : false;
         if ($base !== false && $real !== false && dirname($real) === $base) {
