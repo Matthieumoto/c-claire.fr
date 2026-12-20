@@ -2,12 +2,12 @@
 use App\Leads\LeadValidator as V;
 
 $d = $lead['data'];
-echo 'Bonjour ' . $d['prenom'] . ",\n\n";
+// Accusé envoyé à une adresse non vérifiée : aucun texte libre du formulaire n'y figure.
+echo "Bonjour,\n\n";
 echo "Votre demande est bien arrivée. Je la lis personnellement et je reviens vers vous "
     . (($d['contactPrefere'] ?? 'email') === 'telephone' ? "par téléphone" : "par e-mail") . ".\n\n";
 echo 'Numéro de demande : ' . $lead['id'] . "\n";
-echo 'Objet : ' . (V::PROJETS[$d['projet']] ?? '') . (!empty($d['typeBien']) ? ' — ' . (V::TYPES[$d['typeBien']] ?? '') : '')
-    . (!empty($d['commune']) ? ' à ' . $d['commune'] : '') . (!empty($d['bienRef']) ? ' (réf. ' . $d['bienRef'] . ')' : '') . "\n\n";
+echo 'Objet : ' . (V::PROJETS[$d['projet']] ?? '') . (!empty($d['typeBien']) ? ' — ' . (V::TYPES[$d['typeBien']] ?? '') : '') . "\n\n";
 echo 'Si votre demande est urgente, vous pouvez m\'appeler au ' . $site['contact']['telephone'] . ".\n\n";
 echo "À bientôt,\nClaire KREMER\nAgent immobilier — réseau Joya\n" . $site['contact']['telephone'] . "\n" . App\Config::url() . "\n\n";
 echo "—\nVous recevez cet e-mail parce qu'une demande a été envoyée depuis c-claire.fr avec votre adresse. "

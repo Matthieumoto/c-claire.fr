@@ -2,8 +2,8 @@
 use App\Leads\LeadValidator as V;
 
 $d = $lead['data'];
-$objet = (V::PROJETS[$d['projet']] ?? '') . (!empty($d['typeBien']) ? ' — ' . (V::TYPES[$d['typeBien']] ?? '') : '')
-    . (!empty($d['commune']) ? ' à ' . $d['commune'] : '') . (!empty($d['bienRef']) ? ' (réf. ' . $d['bienRef'] . ')' : '');
+$objet = (V::PROJETS[$d['projet']] ?? '') . (!empty($d['typeBien']) ? ' — ' . (V::TYPES[$d['typeBien']] ?? '') : '');
+// Accusé envoyé à une adresse non vérifiée : aucun texte libre du formulaire n'y figure.
 ?>
 <!doctype html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Votre demande a bien été reçue</title></head>
@@ -12,7 +12,7 @@ $objet = (V::PROJETS[$d['projet']] ?? '') . (!empty($d['typeBien']) ? ' — ' . 
 <tr><td align="center">
 <table role="presentation" width="560" cellpadding="0" cellspacing="0" style="max-width:560px;width:100%;background:#FBF9F5">
 <tr><td style="padding:32px 32px 0;font-family:Georgia,'Times New Roman',serif;font-size:20px;letter-spacing:.02em;color:#15182A">Claire KREMER</td></tr>
-<tr><td style="padding:8px 32px 0;font-family:Georgia,'Times New Roman',serif;font-size:26px;line-height:1.25">Bonjour <?= e($d['prenom']) ?>,</td></tr>
+<tr><td style="padding:8px 32px 0;font-family:Georgia,'Times New Roman',serif;font-size:26px;line-height:1.25">Bonjour,</td></tr>
 <tr><td style="padding:14px 32px 0;font-size:16px;line-height:1.6">
 Votre demande est bien arrivée. Je la lis personnellement et je reviens vers vous <?= ($d['contactPrefere'] ?? 'email') === 'telephone' ? 'par téléphone' : 'par e-mail' ?>.
 </td></tr>
