@@ -40,7 +40,10 @@ final class LeadService
         if (!$v->validate($input)) {
             return ['ok' => false, 'status' => 422, 'errors' => $v->errors(), 'message' => 'Quelques informations sont à corriger.'];
         }
-        if (!RateLimiter::hit('lead', [[5, 3600], [12, 86400]]) || !RateLimiter::hitGlobal('lead', 200, 86400)) {
+        $email = mb_strtolower((string) ($v->data()['email'] ?? ''));
+        if (!RateLimiter::hit('lead', [[5, 3600], [12, 86400]])
+            || !RateLimiter::hitValue('lead-email', $email, [[2, 3600], [3, 86400]])
+            || !RateLimiter::hitGlobal('lead', 500, 86400)) {
             return ['ok' => false, 'status' => 429, 'message' => 'Trop de demandes envoyées depuis cette connexion. Réessayez plus tard ou appelez directement Claire.'];
         }
 

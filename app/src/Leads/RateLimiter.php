@@ -16,13 +16,29 @@ final class RateLimiter
     /** @param array<int,array{0:int,1:int}> $rules liste de [nombre max, fenêtre en secondes] */
     public static function hit(string $bucket, array $rules, bool $record = true): bool
     {
-        $key = substr(hash_hmac('sha256', $bucket . '|' . client_ip(), Config::secret()), 0, 24);
+        return self::hitValue($bucket, self::network(client_ip()), $rules, $record);
+    }
+
+    /** Limite par valeur arbitraire (ex. adresse e-mail), stockée sous forme d'empreinte. */
+    public static function hitValue(string $bucket, string $value, array $rules, bool $record = true): bool
+    {
+        $key = substr(hash_hmac('sha256', $bucket . '|' . $value, Config::secret()), 0, 24);
         return self::hitKey($bucket . '-' . $key, $rules, $record);
     }
 
-    public static function hitGlobal(string $bucket, int $max, int $window): bool
+    /** Une adresse IPv6 est regroupée sur son préfixe /64 (les clients en possèdent des milliards). */
+    public static function network(string $ip): string
     {
-        return self::hitKey($bucket . '-global', [[$max, $window]], true);
+        $bin = @inet_pton($ip);
+        if ($bin !== false && strlen($bin) === 16) {
+            return bin2hex(substr($bin, 0, 8)) . '::/64';
+        }
+        return $ip;
+    }
+
+    public static function hitGlobal(string $bucket, int $max, int $window, bool $record = true): bool
+    {
+        return self::hitKey($bucket . '-global', [[$max, $window]], $record);
     }
 
     private static function hitKey(string $key, array $rules, bool $record): bool
