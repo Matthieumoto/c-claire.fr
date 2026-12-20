@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 $bad = 0;
 foreach (glob(__DIR__ . '/*.php') as $f) {
-    if (in_array(basename($f), ['run.php', '_lib.php'], true)) {
+    if ($f !== '' && (basename($f) === 'run.php' || str_starts_with(basename($f), '_'))) {
         continue;
     }
     echo '== ' . basename($f) . "\n";
