@@ -18,9 +18,19 @@ final class Router
         $this->routes[] = ['POST', $pattern, $handler];
     }
 
+    /** Refuse les chemins qu'un navigateur pourrait lire comme une autre origine (\\, //, caractères de contrôle). */
+    public static function isSafePath(string $decoded): bool
+    {
+        return !preg_match('#[\\\\\x00-\x1f\x7f]#', $decoded) && !str_starts_with($decoded, '//');
+    }
+
     public function dispatch(string $method, string $path): void
     {
         $path = '/' . trim(rawurldecode($path), '/');
+        if (!self::isSafePath($path)) {
+            Pages::notFound();
+            return;
+        }
         // Les URL avec slash final redirigent vers la forme canonique.
         if ($path !== '/' && str_ends_with((string) parse_url($_SERVER['REQUEST_URI'] ?? '', PHP_URL_PATH), '/')) {
             $qs = $_SERVER['QUERY_STRING'] ?? '';
