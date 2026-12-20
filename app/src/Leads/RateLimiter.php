@@ -31,6 +31,9 @@ final class RateLimiter
     {
         $bin = @inet_pton($ip);
         if ($bin !== false && strlen($bin) === 16) {
+            if (str_starts_with($bin, str_repeat("\0", 10) . "\xff\xff")) { // IPv4 mappée ::ffff:a.b.c.d
+                return (string) inet_ntop(substr($bin, 12));
+            }
             return bin2hex(substr($bin, 0, 8)) . '::/64';
         }
         return $ip;

@@ -7,6 +7,8 @@ use App\Leads\RateLimiter;
 
 check('deux IPv6 du même /64 ont la même clé', RateLimiter::network('2001:db8:1:2:aaaa::1') === RateLimiter::network('2001:db8:1:2:bbbb::9'));
 check('deux /64 différents ont des clés différentes', RateLimiter::network('2001:db8:1:2::1') !== RateLimiter::network('2001:db8:1:3::1'));
+check('IPv4 mappée : clé = l\'IPv4', RateLimiter::network('::ffff:203.0.113.7') === '203.0.113.7');
+check('IPv4 mappées différentes : clés différentes', RateLimiter::network('::ffff:203.0.113.7') !== RateLimiter::network('::ffff:203.0.113.8'));
 check('une IPv4 reste telle quelle', RateLimiter::network('203.0.113.7') === '203.0.113.7');
 
 $id = bin2hex(random_bytes(6));

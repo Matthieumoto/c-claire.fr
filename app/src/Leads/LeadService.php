@@ -40,19 +40,23 @@ final class LeadService
         if (!$v->validate($input)) {
             return ['ok' => false, 'status' => 422, 'errors' => $v->errors(), 'message' => 'Quelques informations sont à corriger.'];
         }
-        $email = mb_strtolower((string) ($v->data()['email'] ?? ''));
-        if (!RateLimiter::hit('lead', [[5, 3600], [12, 86400]])
-            || !RateLimiter::hitValue('lead-email', $email, [[2, 3600], [3, 86400]])
-            || !RateLimiter::hitGlobal('lead', 500, 86400)) {
+        // Plafond d'enregistrement : par adresse IP (/64 en IPv6) et global. Au-delà, la demande est refusée.
+        if (!RateLimiter::hit('lead', [[5, 3600], [12, 86400]]) || !RateLimiter::hitGlobal('lead', 2000, 86400)) {
             return ['ok' => false, 'status' => 429, 'message' => 'Trop de demandes envoyées depuis cette connexion. Réessayez plus tard ou appelez directement Claire.'];
         }
 
         $data = $v->data();
+        // Plafonds d'envoi : au-delà, la demande est enregistrée (visible dans l'espace admin) mais sans e-mail.
+        $ackAllowed = RateLimiter::hitValue('lead-email', self::emailKey((string) ($data['email'] ?? '')), [[2, 3600], [3, 86400]]);
+        $mailAllowed = RateLimiter::hitGlobal('lead-mail', 200, 86400);
+        if (!$ackAllowed || !$mailAllowed) {
+            log_line('leads', 'plafond d\'envoi atteint : ' . ($mailAllowed ? 'accusé non envoyé' : 'aucun e-mail envoyé'));
+        }
         $lead = [
             'id' => self::newId(),
             'createdAt' => date('c'),
             'data' => $data,
-            'mail' => ['claire' => 'pending', 'ack' => Config::bool('MAIL_ACK', true) ? 'pending' : 'off', 'attempts' => 0, 'error' => null],
+            'mail' => ['claire' => 'pending', 'ack' => Config::bool('MAIL_ACK', true) && $ackAllowed && $mailAllowed ? 'pending' : 'off', 'attempts' => 0, 'error' => null],
             'traitee' => false,
         ];
         try {
@@ -63,11 +67,25 @@ final class LeadService
         if (($data['consentEmail'] ?? false) || ($data['consentTel'] ?? false)) {
             $this->recordConsent($lead);
         }
-        $sent = $this->deliver($lead);
+        $sent = $mailAllowed ? $this->deliver($lead) : true;
         if (!$sent && !is_file(self::DIR . '/' . $lead['id'] . '.json')) {
             return ['ok' => false, 'status' => 500, 'message' => 'Votre demande n\'a pas pu être transmise.'];
         }
         return ['ok' => true, 'status' => 200, 'id' => $lead['id'], 'data' => $data];
+    }
+
+    /** Adresse normalisée pour le quota : minuscules, sans +tag, sans points pour Gmail. */
+    public static function emailKey(string $email): string
+    {
+        [$local, $domain] = array_pad(explode('@', mb_strtolower(trim($email)), 2), 2, '');
+        $local = explode('+', $local, 2)[0];
+        if ($domain === 'googlemail.com') {
+            $domain = 'gmail.com';
+        }
+        if ($domain === 'gmail.com') {
+            $local = str_replace('.', '', $local);
+        }
+        return $local . '@' . $domain;
     }
 
     /** Envoie (ou renvoie) les e-mails d'une demande et met à jour son statut. */
