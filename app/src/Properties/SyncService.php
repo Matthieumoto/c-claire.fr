@@ -78,6 +78,10 @@ final class SyncService
             $stats = ['ajoutes' => 0, 'modifies' => 0, 'desactives' => 0, 'reactives' => 0, 'supprimes' => 0];
             foreach ($fresh as $p) {
                 $ref = (string) $p['reference'];
+                if (ImagePipeline::safeRef($ref) === null) {
+                    ($this->log)('bien ignoré : référence invalide');
+                    continue;
+                }
                 $seen[$ref] = true;
                 $hash = md5(json_encode(array_diff_key($p, array_flip(['images', 'createdAt', 'updatedAt', 'syncedAt', 'active', 'deactivatedAt', 'hash']))) . json_encode(array_column($p['images'] ?? [], 'src')));
                 $old = $items[$ref] ?? null;

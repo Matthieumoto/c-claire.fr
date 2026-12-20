@@ -22,6 +22,12 @@ final class ImagePipeline
         $this->log = $log ?? static fn () => null;
     }
 
+    /** Référence utilisable comme nom de dossier (minuscules), ou null si elle sort de la liste blanche. */
+    public static function safeRef(string $ref): ?string
+    {
+        return preg_match('/^[A-Za-z0-9_-]{1,40}$/', $ref) ? strtolower($ref) : null;
+    }
+
     public static function available(): bool
     {
         return function_exists('imagecreatefromstring') && function_exists('imagewebp');
@@ -39,7 +45,12 @@ final class ImagePipeline
             if (!($p['active'] ?? false)) {
                 continue;
             }
-            $dir = self::DIR . '/' . strtolower((string) $ref);
+            $safe = self::safeRef((string) $ref);
+            if ($safe === null) {
+                ($this->log)('référence refusée pour les images : ' . substr((string) $ref, 0, 60));
+                continue;
+            }
+            $dir = self::DIR . '/' . $safe;
             foreach ($p['images'] as $i => &$img) {
                 if ($i >= self::MAX_PER_PROPERTY || time() > $deadline) {
                     break 2;
@@ -73,9 +84,9 @@ final class ImagePipeline
                     imagecopyresampled($dst, $im, 0, 0, 0, 0, $tw, $th, $w0, $h0);
                     $base = $dir . '/' . $key . '-' . $tw;
                     imagewebp($dst, $base . '.webp', 74);
-                    $variants['webp'][$tw] = '/media/biens/' . strtolower((string) $ref) . '/' . $key . '-' . $tw . '.webp';
+                    $variants['webp'][$tw] = '/media/biens/' . $safe . '/' . $key . '-' . $tw . '.webp';
                     if ($avif && @imageavif($dst, $base . '.avif', 52, 6)) {
-                        $variants['avif'][$tw] = '/media/biens/' . strtolower((string) $ref) . '/' . $key . '-' . $tw . '.avif';
+                        $variants['avif'][$tw] = '/media/biens/' . $safe . '/' . $key . '-' . $tw . '.avif';
                     }
                     imagedestroy($dst);
                 }
@@ -107,12 +118,18 @@ final class ImagePipeline
 
     public static function remove(string $ref): void
     {
-        $dir = self::DIR . '/' . strtolower($ref);
-        if (is_dir($dir)) {
-            foreach (glob($dir . '/*') ?: [] as $f) {
+        $safe = self::safeRef($ref);
+        if ($safe === null) {
+            return;
+        }
+        $dir = self::DIR . '/' . $safe;
+        $base = realpath(self::DIR);
+        $real = is_dir($dir) ? realpath($dir) : false;
+        if ($base !== false && $real !== false && dirname($real) === $base) {
+            foreach (glob($real . '/*') ?: [] as $f) {
                 @unlink($f);
             }
-            @rmdir($dir);
+            @rmdir($real);
         }
     }
 }
