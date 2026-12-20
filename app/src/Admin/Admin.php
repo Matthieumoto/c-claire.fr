@@ -19,6 +19,7 @@ use App\View;
 final class Admin
 {
     private const IDLE = 7200;
+    private const LIFETIME = 43200; // durée absolue d'une session : 12 h
 
     // ── session & sécurité ──────────────────────────────────────────────────
     private static function start(): void
@@ -40,12 +41,28 @@ final class Admin
     private static function requireAuth(): void
     {
         self::start();
-        $ok = !empty($_SESSION['auth']) && (time() - ($_SESSION['seen'] ?? 0)) < self::IDLE;
+        $ok = self::sessionValid($_SESSION, (string) Config::get('ADMIN_PASSWORD_HASH', ''), time());
         if (!$ok) {
             $_SESSION = [];
             Http::redirect('/admin/connexion');
         }
         $_SESSION['seen'] = time();
+    }
+
+    /** Empreinte du mot de passe courant : changer le mot de passe invalide les sessions ouvertes. */
+    public static function fingerprint(string $hash): string
+    {
+        return hash_hmac('sha256', 'admin-session', $hash);
+    }
+
+    /** @param array<string,mixed> $session */
+    public static function sessionValid(array $session, string $hash, int $now): bool
+    {
+        return !empty($session['auth'])
+            && $hash !== ''
+            && hash_equals(self::fingerprint($hash), (string) ($session['bind'] ?? ''))
+            && ($now - (int) ($session['seen'] ?? 0)) < self::IDLE
+            && ($now - (int) ($session['login'] ?? 0)) < self::LIFETIME;
     }
 
     private static function csrf(): string
@@ -91,17 +108,19 @@ final class Admin
     {
         self::start();
         self::checkCsrf();
-        if (!RateLimiter::hit('login', [[5, 900], [20, 86400]])) {
+        if (!RateLimiter::hit('login', [[5, 900], [20, 86400]]) || !RateLimiter::hitGlobal('login-fail', 30, 3600, false)) {
             self::loginForm('Trop de tentatives. Réessayez dans 15 minutes.');
         }
         $hash = (string) Config::get('ADMIN_PASSWORD_HASH', '');
         if ($hash === '' || !password_verify((string) ($_POST['motdepasse'] ?? ''), $hash)) {
+            RateLimiter::hitGlobal('login-fail', 30, 3600);
             usleep(400000);
             self::loginForm('Mot de passe incorrect.');
         }
         session_regenerate_id(true);
         $_SESSION['auth'] = true;
-        $_SESSION['seen'] = time();
+        $_SESSION['seen'] = $_SESSION['login'] = time();
+        $_SESSION['bind'] = self::fingerprint($hash);
         $_SESSION['csrf'] = bin2hex(random_bytes(32));
         Http::redirect('/admin', 303);
     }
