@@ -1,0 +1,70 @@
+{
+  "titre": "Promesse unilatérale ou compromis : que choisir en 2026 ?",
+  "description": "Promesse unilatérale ou compromis de vente : indemnité d'immobilisation, rétractation de 10 jours, durée de l'option. Les règles en décembre 2026.",
+  "date": "2026-12-22",
+  "publie": true,
+  "image": {
+    "stem": "blog/dossier-maisons-miniatures",
+    "alt": "Un classeur noir ouvert contenant des feuilles avec des dessins de maisons et des clés, posé parmi de petites maisons miniatures"
+  },
+  "intro": [
+    "En décembre 2026, la promesse unilatérale engage seulement le vendeur : l'acheteur garde le choix d'acheter ou non. Le compromis engage les deux parties à conclure la vente."
+  ],
+  "sources": [
+    {
+      "titre": "Service-Public : promesse de vente d'un logement existant",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2965"
+    },
+    {
+      "titre": "ANIL : acheter un logement ancien",
+      "url": "https://www.anil.org/votre-besoin/acheter/types-dachat/logement-existant/"
+    },
+    {
+      "titre": "Service-Public : condition suspensive de prêt",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F188"
+    }
+  ],
+  "questions": [
+    {
+      "question": "Quelle différence entre promesse unilatérale et compromis ?",
+      "reponse": [
+        "Dans une promesse unilatérale, seul le vendeur s'engage. Dans un compromis, le vendeur et l'acheteur s'engagent tous les deux.",
+        "Avec la promesse, l'acheteur dispose d'un droit d'option. Pendant un délai fixé, il décide d'acheter ou non. Le bien et le prix sont déjà fixés.",
+        "Avec le compromis, l'acheteur s'est déjà engagé à acheter. Il ne peut sortir que par les conditions suspensives prévues, comme le refus de prêt, ou par le délai de rétractation.",
+        "Dans les deux cas, le vendeur est définitivement engagé. Il ne peut pas se rétracter, sauf clause de dédit.",
+        "Le délai de rétractation de 10 jours s'applique aux deux contrats. Pour le détail, lisez [le compromis de vente et ses délais](/blog/compromis-de-vente-delais)."
+      ]
+    },
+    {
+      "question": "Qu'est-ce qu'une indemnité d'immobilisation ?",
+      "reponse": [
+        "C'est la somme que l'acheteur verse au vendeur, en pratique via le notaire, pour réserver le bien pendant la promesse unilatérale. Elle rémunère l'exclusivité : le vendeur ne peut pas vendre à un autre.",
+        "Elle n'est pas obligatoire en principe. Service-Public indique qu'elle se situe en pratique entre 5 % et 10 % du prix de vente. Elle est d'usage placée sur le compte séquestre du notaire.",
+        "Exemple : pour une maison à 120 000 €, elle va de 6 000 € à 12 000 €.",
+        "Voici ce qu'elle devient :",
+        "- vous achetez : elle est déduite du prix ;\n- une condition suspensive échoue, comme le refus de prêt : elle vous est rendue en totalité ;\n- vous renoncez sans motif légitime : le vendeur la garde.",
+        "Pour le prêt, une offre ferme et sans réserve de la banque est exigée. Un simple accord de principe ne suffit pas. Le montant exact dépend de votre acte : demandez-le au notaire avant de signer."
+      ]
+    },
+    {
+      "question": "Pourquoi faire une promesse de vente plutôt qu'un compromis ?",
+      "reponse": [
+        "La promesse laisse du temps à l'acheteur sans l'obliger. C'est utile quand un point doit encore être éclairci avant de s'engager.",
+        "Par exemple, vous attendez un devis de travaux ou une réponse sur un permis. La promesse bloque le bien le temps nécessaire. Vous ne perdez que l'indemnité si vous renoncez sans motif légitime.",
+        "Le compromis, lui, fixe la vente dès la signature pour les deux parties.",
+        "Le choix dépend de votre situation. Si tout est déjà clair pour vous, le compromis fixe la vente plus simplement.",
+        "Ces points se négocient. Un notaire ou [l'ADIL de l'Aube](https://www.anil.org/adil-10/) peut vous conseiller sur votre cas."
+      ]
+    },
+    {
+      "question": "Quelle durée et quelles formalités pour une promesse unilatérale ?",
+      "reponse": [
+        "La durée de l'option est libre : une date limite ou un délai chiffré à partir de la signature. Les parties fixent aussi le délai de l'acte de vente.",
+        "Un vendeur particulier doit passer par un acte authentique si la durée dépasse 18 mois. L'indemnité devient alors obligatoire, avec un minimum de 5 % du prix.",
+        "Sous signature privée, la promesse doit être enregistrée dans les 10 jours suivant l'acceptation de l'acquéreur. Service-Public indique que cet enregistrement coûte 125 €. Sans lui, la promesse est nulle.",
+        "La condition de prêt laisse au moins un mois à l'acheteur. En général, le délai est de 45 à 60 jours après la signature.",
+        "Faites rédiger l'acte par un notaire pour éviter ces pièges. Pour préparer votre projet, voyez aussi [l'offre d'achat](/blog/offre-achat-maison) ou [contactez Claire](/contact)."
+      ]
+    }
+  ]
+}

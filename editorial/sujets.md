@@ -18,8 +18,9 @@ Une question n'est traitée que par un seul article (évite que deux pages se co
 | 12 | 2026-11-17 | vendre-lot-copropriete | vendre en copropriété | documents à fournir, loi Carrez, état daté et charges | publié (2026-12-15) |
 | 13 | 2026-11-20 | acheter-en-copropriete | acheter en copropriété | vérifications, documents à recevoir, fonds de travaux, rétractation | publié (2026-12-15) |
 | 14 | 2026-12-18 | offre-achat-maison | offre d'achat immobilier | ce qu'elle engage, durée de validité, réponses du vendeur, somme à ne pas verser, délai avant compromis | publié (2026-12-18) |
+| 15 | 2026-12-22 | promesse-unilaterale-ou-compromis | promesse unilatérale ou compromis | différence, indemnité d'immobilisation, pourquoi une promesse, durée et formalités | publié (2026-12-22) |
 
 ## Idées suivantes
 - Habiter à Nogent-sur-Seine.
 - Vivre à Romilly-sur-Seine.
-- Promesse unilatérale ou compromis : indemnité d'immobilisation et choix pour l'acheteur.
+- Condition suspensive de prêt : délais, offre ferme et preuve du refus.

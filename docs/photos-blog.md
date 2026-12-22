@@ -31,3 +31,4 @@ Toutes en CC0 ou domaine public, trouvées via Openverse (filtre licence CC0 / P
 Les photos `signature`, `cle-porte`, `troyes-place` et `lieux/romilly-villas` restent en place. Les anciennes photos `calculatrice`, `tableau-electrique`, `plan-maison`, `travaux` et `maison-brique` ne sont plus utilisées par un article.
 | immeuble-balcons | acheter-en-copropriete | https://unsplash.com/photos/yellow-apartment-building-with-balconies-and-windows-PGgb87xbdPQ (licence Unsplash) |
 | maison-bois-cle | offre-achat-maison | https://unsplash.com/photos/wooden-family-figures-and-house-with-keys-on-table-TdwYsTmA2Bc (licence Unsplash) |
+| dossier-maisons-miniatures | promesse-unilaterale-ou-compromis | https://unsplash.com/photos/folder-with-house-drawings-and-keys-miniature-houses-sCV3336RlIw (licence Unsplash) |

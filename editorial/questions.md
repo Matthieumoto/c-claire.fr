@@ -99,7 +99,7 @@ Les questions sur la sécurité ou la pauvreté des villes sont écartées (voir
 | Pourquoi attendre 3 mois après le compromis de vente ? | |
 | Quelle est la durée de validité d'un compromis de vente immobilière ? | |
 | Quelles sont les conditions suspensives d'un compromis de vente ? | compromis-de-vente-delais |
-| Pourquoi faire une promesse de vente plutôt qu'un compromis ? | |
+| Pourquoi faire une promesse de vente plutôt qu'un compromis ? | promesse-unilaterale-ou-compromis |
 
 ## diagnostic immobilier
 
@@ -424,5 +424,10 @@ Les questions sur la sécurité ou la pauvreté des villes sont écartées (voir
 | Quelle est la durée de validité d'une offre d'achat immobilier ? *(recherche)* | offre-achat-maison |
 | Que se passe-t-il si le vendeur fait une contre-proposition à mon offre ? *(recherche)* | offre-achat-maison |
 | Sous quel délai déposer sa demande de prêt après le compromis ? *(recherche)* | |
-| Qu'est-ce qu'une indemnité d'immobilisation dans une promesse unilatérale ? *(recherche)* | |
-| Quelle différence entre promesse unilatérale et compromis de vente pour l'acheteur ? *(recherche)* | |
+| Qu'est-ce qu'une indemnité d'immobilisation dans une promesse unilatérale ? *(recherche)* | promesse-unilaterale-ou-compromis |
+| Quelle différence entre promesse unilatérale et compromis de vente pour l'acheteur ? *(recherche)* | promesse-unilaterale-ou-compromis |
+| Quelle somme l'acheteur peut-il perdre s'il renonce après le délai de rétractation ? *(recherche)* | |
+| Une offre de prêt doit-elle être ferme pour lever la condition suspensive ? *(recherche)* | |
+| Combien de temps faut-il pour obtenir un accord de prêt après la promesse ? *(recherche)* | |
+| Faut-il enregistrer une promesse de vente signée sous seing privé ? *(recherche)* | |
+| Peut-on vendre à un autre acheteur pendant une promesse unilatérale ? *(recherche)* | |
