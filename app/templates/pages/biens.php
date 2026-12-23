@@ -82,8 +82,8 @@ $sel = fn ($k, $v) => (string) ($q[$k] ?? '') === (string) $v ? ' selected' : ''
 
 <section class="listing wrap" aria-label="Résultats">
   <div class="listing__grid" data-listing>
-    <?php foreach ($ordered as $i => $p): ?>
-      <?= App\View::partial('partials/property-card', ['p' => $p, 'h' => 'h2', 'sizes' => '(min-width: 1520px) 680px, (min-width: 720px) calc(50vw - 80px), calc(100vw - 40px)', 'eager' => $i < 2, 'priority' => $i === 0, 'filtered' => !isset($matched[$p->ref()])]) ?>
+    <?php $visible = 0; foreach ($ordered as $i => $p): $isFiltered = !isset($matched[$p->ref()]); $offset = !$isFiltered && $visible++ % 2 === 1; ?>
+      <?= App\View::partial('partials/property-card', ['p' => $p, 'h' => 'h2', 'sizes' => '(min-width: 1520px) 680px, (min-width: 720px) calc(50vw - 80px), calc(100vw - 40px)', 'eager' => $i < 2, 'priority' => $i === 0, 'filtered' => $isFiltered, 'offset' => $offset]) ?>
     <?php endforeach; ?>
   </div>
   <div class="listing__empty" data-listing-empty<?= $count ? ' hidden' : '' ?>>

@@ -13,7 +13,7 @@ $img = $p->mainImage();
 $dpe = $p->dpe();
 $name = $p->name();
 ?>
-<article class="pcard<?= $variant ? ' pcard--' . e($variant) : '' ?><?= !empty($filtered) ? ' is-filtered' : '' ?>"
+<article class="pcard<?= $variant ? ' pcard--' . e($variant) : '' ?><?= !empty($filtered) ? ' is-filtered' : '' ?><?= !empty($offset) ? ' is-offset' : '' ?>"
   data-pcard data-ref="<?= e(strtolower($p->ref())) ?>" data-type="<?= e($p->d['type']) ?>" data-commune="<?= e(slugify($p->city())) ?>"
   data-prix="<?= (int) $p->d['price'] ?>" data-surface="<?= (int) ($p->d['surface'] ?? 0) ?>" data-chambres="<?= (int) ($p->d['bedrooms'] ?? 0) ?>" data-date="<?= (int) ($p->d['publishedAt'] ?? 0) ?>">
   <a class="pcard__link" href="<?= e($p->url()) ?>">

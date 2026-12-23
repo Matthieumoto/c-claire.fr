@@ -1509,7 +1509,8 @@ fieldset.filters__group { border: 0; padding: 0; margin: 0; min-width: 0; }
 
   .listing__grid { column-gap: calc(var(--gutter) * 2.5); }
 
-  .listing__grid > .pcard:nth-child(2n) { transform: translateY(var(--s-9)); }
+  .listing__grid:not([data-listing]) > .pcard:nth-child(2n),
+  .listing__grid[data-listing] > .pcard.is-offset { transform: translateY(var(--s-9)); }
 
   .listing__grid { padding-bottom: var(--s-9); }
 

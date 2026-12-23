@@ -36,7 +36,10 @@ if (form && grid) {
         c.classList.toggle('is-filtered', !ok);
         if (ok) n++;
       });
-      [...cards].sort(sorters[q.tri] || sorters.recent).forEach((c) => grid.append(c));
+      const sorted = [...cards].sort(sorters[q.tri] || sorters.recent);
+      sorted.forEach((c) => grid.append(c));
+      // Décalage d'une carte sur deux, calculé sur les cartes visibles (les masquées faussent nth-child).
+      sorted.filter((c) => !c.classList.contains('is-filtered')).forEach((c, i) => c.classList.toggle('is-offset', i % 2 === 1));
       count.innerHTML = `<strong>${n}</strong> bien${n > 1 ? 's' : ''}`;
       empty.hidden = n > 0;
     };
