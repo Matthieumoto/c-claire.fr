@@ -318,6 +318,28 @@ function tour_embed(?string $url): ?string
     return null;
 }
 
+/**
+ * Maquette 3D d'un bien, rangée par référence dans content/visites-3d.json (la synchronisation Netty n'y touche pas).
+ * Une entrée incomplète, une adresse non https ou une image absente : le bloc ne s'affiche pas.
+ *
+ * @return array{url: string, image: string}|null
+ */
+function visite_3d(string $ref, mixed $list = null): ?array
+{
+    // Une faute de frappe dans le fichier ne doit jamais casser les fiches.
+    $list ??= json_read(CONTENT . '/visites-3d.json', []);
+    $v = is_array($list) ? array_change_key_case($list, CASE_UPPER)[strtoupper($ref)] ?? null : null;
+    if (!is_array($v) || !is_string($v['url'] ?? null) || !is_string($v['image'] ?? null)) {
+        return null;
+    }
+    $url = http_url($v['url']);
+    $image = $v['image'];
+    if (!str_starts_with($url, 'https://') || !preg_match('#^img/[\w/-]+\.webp$#', $image) || !is_file(PUBLIC_DIR . '/assets/' . $image)) {
+        return null;
+    }
+    return ['url' => $url, 'image' => $image];
+}
+
 /** Couleurs de l'étiquette climat (GES). */
 function ges_color(?string $letter): string
 {

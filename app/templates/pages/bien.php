@@ -13,6 +13,7 @@ if ($e && $e['dpe']) { $facts[] = ['DPE', '<span class="dpe-chip"><i style="back
 elseif ($e && $e['status']) { $facts[] = ['DPE', e($e['status']), true]; }
 $video = youtube_embed($p->d['video'] ?? null);
 $tour = tour_embed($p->d['virtualTour'] ?? null);
+$visite3d = $p->isActive() ? visite_3d($p->ref()) : null;
 $galleryData = array_map(fn ($img, $i) => [
     'src' => $img['variants']['webp'][max(array_keys($img['variants']['webp'] ?? [0 => 0]))] ?? $img['src'],
     'thumb' => $img['small'] ?? $img['large'] ?? $img['src'],
@@ -41,8 +42,9 @@ $scale = ['A', 'B', 'C', 'D', 'E', 'F', 'G'];
     </div>
     <?php endif; ?>
     <button class="gallery__open" type="button" data-gallery-open="0"><?= icon('grid') ?><span>Les <?= count($imgs) ?> photos</span></button>
-    <?php if ($tour || $video): ?>
+    <?php if ($tour || $video || $visite3d): ?>
     <div class="gallery__media-btns">
+      <?php if ($visite3d): ?><a href="#maquette-3d"><?= icon('cube') ?><span>En 3D</span></a><?php endif; ?>
       <?php if ($tour): ?><a href="#visite-virtuelle"><?= icon('cube') ?><span>Visite virtuelle</span></a><?php endif; ?>
       <?php if ($video): ?><a href="#video"><?= icon('play') ?><span>Vidéo</span></a><?php endif; ?>
     </div>
@@ -103,6 +105,20 @@ $scale = ['A', 'B', 'C', 'D', 'E', 'F', 'G'];
             <?php endforeach; ?>
           </tbody>
         </table>
+      </div>
+    </section>
+    <?php endif; ?>
+
+    <?php if ($visite3d): ?>
+    <section class="bien-block" id="maquette-3d" aria-labelledby="t-3d">
+      <h2 class="bien-block__title" id="t-3d">La maison en 3D</h2>
+      <div class="visite3d">
+        <a class="visite3d__image" href="<?= e($visite3d['url']) ?>" rel="noopener" target="_blank" tabindex="-1" aria-hidden="true"><img src="<?= e(asset($visite3d['image'])) ?>" alt="" width="2000" height="1250" loading="lazy" decoding="async"></a>
+        <div class="visite3d__texte">
+          <p>Passez les portes, montez à l'étage, changez les meubles et la couleur des murs, puis envoyez votre version à vos proches.</p>
+          <a class="btn" href="<?= e($visite3d['url']) ?>" rel="noopener" target="_blank"><span>Entrer dans la maison</span><?= icon('arrow-out') ?><span class="visually-hidden"> (nouvel onglet)</span></a>
+          <p class="visite3d__note">Images de synthèse : meubles, décoration et jardin sont des propositions. Maquette indicative, non contractuelle.</p>
+        </div>
       </div>
     </section>
     <?php endif; ?>

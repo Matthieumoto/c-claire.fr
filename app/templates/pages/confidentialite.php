@@ -42,7 +42,7 @@ $l = $legal;
     </ul>
 
     <h2>Contenus de tiers</h2>
-    <p>Les vidéos (YouTube) et les visites virtuelles (Giraffe360) des biens ne se chargent que si vous cliquez pour les lancer. Ces services appliquent alors leur propre politique de confidentialité et peuvent déposer des cookies. Le lien « Prendre rendez-vous » ouvre Google Agenda dans un nouvel onglet : les informations que vous y saisissez sont traitées par Google.</p>
+    <p>Les vidéos (YouTube) et les visites virtuelles (Giraffe360) des biens ne se chargent que si vous cliquez pour les lancer. Ces services appliquent alors leur propre politique de confidentialité et peuvent déposer des cookies. La maquette 3D d'un bien s'ouvre dans un nouvel onglet, sur un site hébergé par GitHub : elle ne dépose pas de cookie et garde votre aménagement dans votre navigateur seulement. Le lien « Prendre rendez-vous » ouvre Google Agenda dans un nouvel onglet : les informations que vous y saisissez sont traitées par Google.</p>
 
     <h2>Vos droits</h2>
     <p>Vous pouvez demander l'accès à vos données, leur rectification, leur effacement, la limitation de leur traitement, leur portabilité, vous opposer à leur traitement et retirer à tout moment votre consentement, sans conséquence sur la réponse à votre demande. Vous pouvez aussi définir des directives sur le sort de vos données après votre décès.</p>

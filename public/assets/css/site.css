@@ -1755,6 +1755,20 @@ fieldset.filters__group { border: 0; padding: 0; margin: 0; min-width: 0; }
 
 @media (min-width: 960px) { .embeds--2 { grid-template-columns: 1fr 1fr; column-gap: var(--gutter); } }
 
+/* Trois raccourcis sur la photo : sur téléphone, les icônes laissent la place aux mots. */
+.gallery__media-btns { flex-wrap: wrap; right: var(--s-3); pointer-events: none; }
+.gallery__media-btns > * { pointer-events: auto; white-space: nowrap; }
+@media (max-width: 480px) { .gallery__media-btns:has(> :nth-child(3)) .icon { display: none; } }
+
+/* Maquette 3D du bien : l'image du séjour meublé, puis l'invitation à entrer. */
+.visite3d { background: var(--ink); color: var(--chalk); border-radius: 10px; overflow: hidden; }
+.visite3d__image { display: block; overflow: hidden; }
+.visite3d__image img { display: block; width: 100%; height: auto; transition: transform var(--d-2) var(--ease); }
+.visite3d__image:hover img { transform: scale(1.02); }
+.visite3d__texte { display: grid; justify-items: start; gap: var(--s-4); padding: var(--s-6); }
+.visite3d__texte .btn { --btn-bg: var(--chalk); --btn-fg: var(--ink); }
+.visite3d__note { font-size: .875rem; color: var(--on-ink-muted); }
+
 .inactive-note { background: var(--ink); color: var(--chalk); padding: var(--s-5) var(--s-6); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s-4); }
 
 .related { padding-block: var(--section); border-top: 1px solid var(--line); }
